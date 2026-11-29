@@ -6841,19 +6841,39 @@
  },
  "T1|2026-11-30|Besiktas|Galatasaray": {
   "ai": {
-   "at": "2026-11-29T19:42Z",
+   "at": "2026-11-29T22:13Z",
    "away": {
-    "eksikler": [],
-    "ozet": "Galatasaray'da derbi öncesi kadroda yer almayacağı kesinleşen veya durumu belirsiz olan önemli bir eksik bulunmamaktadır."
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "Victor Osimhen"
+     }
+    ],
+    "ozet": "Galatasaray'da derbi öncesi en büyük eksik, sakatlığı nedeniyle kadroda yer almayan yıldız golcü Victor Osimhen."
    },
-   "hash": "6cd81f7189d7",
+   "hash": "7924cedaf2b3",
    "home": {
     "eksikler": [],
-    "ozet": "Beşiktaş'ta derbi öncesi resmi olarak açıklanan önemli bir eksik veya sakat oyuncu bulunmamaktadır."
+    "ozet": "Beşiktaş'ta derbi öncesi resmi olarak açıklanan önemli bir eksik bulunmuyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2026-11-29T20:42Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMEtxT01rck1XYU1oUmNFS0RxY3NWeUdCX2ptQnVFak13VWZva3FTY0NxOG5rUFBhZDFHaG5weWF1QWZyZDA3UlY2TGFYYTdxNWVmNnlNZDREbTBQTHB1QW9yMjlPXzFIYzBUX2NrYzBNM2dMUTk0aVY3MjdkSkVTTWtucUVDSnZvMVE?oc=5",
+    "source": "Ege Telgraf",
+    "title": "Galatasaray'a derbi öncesi şok! Osimhen neden kadroda yok?"
+   },
+   {
+    "at": "2026-11-29T20:29Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjk4MmVoc3Q2MWhKS2lrZmdHZzA4cDhSUDJ2TXJ1dGp2b3p3a0paVDNkQ0xUZVJZbVpLWUgtOTRLdjdOaWQ1LXJEMUZMckw4ampWOWdmT3NxTzNhR3lncVZQUWJZWXBYVk5sRTFHTkRGNUY4bzVMMGNUMDVqcUtXV3dLRHd6TmxFYkRfZzYzMUtMN0NQUzBZNXhXeEtQUQ?oc=5",
+    "source": "Gerçek Gündem",
+    "title": "Galatasaray'a Derbi Öncesi Kötü Haber: Osimhen Kadroda Yok"
+   },
    {
     "at": "2026-11-29T19:22Z",
     "eksik": false,
@@ -6874,24 +6894,17 @@
     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
     "source": "CNN Türk",
     "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler"
-   },
-   {
-    "at": "2026-11-29T14:37Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnhYZU9uRHJUZng1S3ZDakZCUkIwVmxTeFZjRExPdE5QTHBPN2NndTJmNzlwd0Qwdk53YXV1LTFYdjJGbzhCckhtNXJPRkVyQzFYakE5NW5EWVM5T3U4Vm9USTZjVlYtbDFPMm9kcG12WjZqMGl1Q1FrYzRjYkVucEZYQ2lkU01vTXk0Rmx1bmpKRkwtWkE2OEs0RkxZWVptVkdHSXVVYWVRUjhEQlNV0gGyAUFVX3lxTE0zcU9CZTZWeWo0b0hldHJFVWU0bjRhdkR5ajdxQVltVkhaSEdYZFdvZXV4YllwRGJlQlA0azVZZ3o2dklLcWtPSXZ1YWppQW5GUm5mWkw1VHEtNDRVUnpxeWZXeDJjZk9IU09GSU12UGYtN0NuaFE5cnNMYXQ2aGF6ZzRmNjZnS0RzejB2M05nRjZfQjU0cnEtSnloaVEtTy1mQTZhOWM1LXhkelJOV0pJQVE?oc=5",
-    "source": "AKŞAM",
-    "title": "Beşiktaş-Galatasaray maç kadrosu ve muhtemel ilk 11'ler belli oldu! BJK-GS derbisi!"
-   },
-   {
-    "at": "2026-11-29T14:32Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVotdzBlcjJ1T3NneTk5MEtxUlNMTG1KelpxSlNaLW95dEFCQUFvT2lpSWZsUFhqaXZDeGhKNHlzZWZDSG5EX21PLXNtUlB6bDY4bDNQQUU3LWw4MHVQeFh2MmdrdDBMbW14b1dnQzNXam1fUmZJRlhiV3lCM3BQc01XZDE1V3psLTFKM1gyaXpMUQ?oc=5",
-    "source": "politikam.com",
-    "title": "Osimhen Derbide Oynayacak Mı? Okan Buruk'tan Karar!"
    }
   ],
-  "fetched_at": "2026-11-29T19:42Z",
+  "fetched_at": "2026-11-29T22:13Z",
   "home": [
+   {
+    "at": "2026-11-29T20:29Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjk4MmVoc3Q2MWhKS2lrZmdHZzA4cDhSUDJ2TXJ1dGp2b3p3a0paVDNkQ0xUZVJZbVpLWUgtOTRLdjdOaWQ1LXJEMUZMckw4ampWOWdmT3NxTzNhR3lncVZQUWJZWXBYVk5sRTFHTkRGNUY4bzVMMGNUMDVqcUtXV3dLRHd6TmxFYkRfZzYzMUtMN0NQUzBZNXhXeEtQUQ?oc=5",
+    "source": "Gerçek Gündem",
+    "title": "Galatasaray'a Derbi Öncesi Kötü Haber: Osimhen Kadroda Yok"
+   },
    {
     "at": "2026-11-29T16:12Z",
     "eksik": true,
@@ -6919,28 +6932,21 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnhYZU9uRHJUZng1S3ZDakZCUkIwVmxTeFZjRExPdE5QTHBPN2NndTJmNzlwd0Qwdk53YXV1LTFYdjJGbzhCckhtNXJPRkVyQzFYakE5NW5EWVM5T3U4Vm9USTZjVlYtbDFPMm9kcG12WjZqMGl1Q1FrYzRjYkVucEZYQ2lkU01vTXk0Rmx1bmpKRkwtWkE2OEs0RkxZWVptVkdHSXVVYWVRUjhEQlNV0gGyAUFVX3lxTE0zcU9CZTZWeWo0b0hldHJFVWU0bjRhdkR5ajdxQVltVkhaSEdYZFdvZXV4YllwRGJlQlA0azVZZ3o2dklLcWtPSXZ1YWppQW5GUm5mWkw1VHEtNDRVUnpxeWZXeDJjZk9IU09GSU12UGYtN0NuaFE5cnNMYXQ2aGF6ZzRmNjZnS0RzejB2M05nRjZfQjU0cnEtSnloaVEtTy1mQTZhOWM1LXhkelJOV0pJQVE?oc=5",
     "source": "AKŞAM",
     "title": "Beşiktaş-Galatasaray maç kadrosu ve muhtemel ilk 11'ler belli oldu! BJK-GS derbisi!"
-   },
-   {
-    "at": "2026-11-29T14:32Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVotdzBlcjJ1T3NneTk5MEtxUlNMTG1KelpxSlNaLW95dEFCQUFvT2lpSWZsUFhqaXZDeGhKNHlzZWZDSG5EX21PLXNtUlB6bDY4bDNQQUU3LWw4MHVQeFh2MmdrdDBMbW14b1dnQzNXam1fUmZJRlhiV3lCM3BQc01XZDE1V3psLTFKM1gyaXpMUQ?oc=5",
-    "source": "politikam.com",
-    "title": "Osimhen Derbide Oynayacak Mı? Okan Buruk'tan Karar!"
    }
   ],
   "kickoff": "2026-11-30T18:00Z"
  },
  "T1|2026-11-30|Goztep|Trabzonspor": {
   "ai": {
-   "at": "2026-11-29T19:42Z",
+   "at": "2026-11-29T22:13Z",
    "away": {
     "eksikler": [],
-    "ozet": "Trabzonspor'da kamp kadrosu açıklanmış olup, son günlerde sakatlığı bulunan bazı isimlerin durumuna dair detaylar kulüp tarafından paylaşılmıştır."
+    "ozet": "Trabzonspor'un İzmir kafilesi açıklandı, kampta önemli bir eksik rapor edilmedi."
    },
-   "hash": "2c9841b5ef83",
+   "hash": "6ce8863f215d",
    "home": {
     "eksikler": [],
-    "ozet": "Göztepe'de maç öncesi resmi ve güncel eksik raporu bulunmuyor."
+    "ozet": "Göztepe'de Trabzonspor maçı öncesinde resmi kaynaklara yansıyan önemli bir eksik bulunmuyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
@@ -6967,22 +6973,36 @@
     "title": "Trabzonspor Göztepe maçı için İzmir'e gitti: Malinovskyi kadroda"
    },
    {
-    "at": "2026-11-29T11:30Z",
+    "at": "2026-11-29T10:27Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObHN0NnlZckdmSFA2V2hodEVlZGs5bUNXNER3cXFmRHZsWnQzbmNyZFRwVTNKaDRGM0tCTnZpU1dQUTJnWjg1RE9KM3pZRm92OURQdEk2S2hIVnlaVWplVnhiNTdpODVrWkNvMlhLeE9jLUJNNXNBcnIwcXljc1hMRWUtMTQ?oc=5",
-    "source": "Yirmidort.tv",
-    "title": "Süper Lig'de kritik randevu: Dev maç kapıda"
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSaVJtQVprUGtKSGw3TEN1UENRWVkxX2JuQ2F4S05DRUZXVGYyNy1RR1FZVmpxRWxmV21FVmw3YzkzS01ReUNBcWpiS2pkT0R2UTg5T3B0MEJDVGlDMV83ZW9hT1l1U2QzWW9RN1ZjV3VXSk1fQkMzeWZkRjNqZw?oc=5",
+    "source": "61SAAT",
+    "title": "Trabzonspor maçı sonrası iki isim gözden çıkarıldı"
    },
    {
-    "at": "2026-11-29T11:00Z",
+    "at": "2026-11-29T07:59Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5weEtQam52UUwyZzhNMEsyWFpOLWVweDVobXNLbG9TTG1QZjZIWVpEOWNtZFEwNmlOOV9mR2V2VjlPOTZvSVQ3MW9fQlUySk1kTzRKY2d4UVBGb0hoWmlqVWJTVXRSeEZTUGRWcWtrTWVxZk1rdFFOTEtzSQ?oc=5",
-    "source": "61SAAT",
-    "title": "Trabzonspor maçı öncesi Kızılyıldız'da kötü haber!"
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1ZMSmJwVTd0b3l5a0wwSFlmdnhRQ3MxMDlvdmJLdk5oWEhtNmlwRDQzYnFmVWxXejlxbTdJOVEwWjB6bHJzZjVtYndVd0Nkd0c5VnphLV9NajBGcHBiVi1lenpqeERGb2xSRGRoeXR3clRIMVhKeFZLMnBBUGlWOEl3Wms5UkRuVWZyd2IxdnRmTEVsekVqekZoQzE?oc=5",
+    "source": "Canlı Gaste",
+    "title": "Göztepe, Süper Lig’in 13. haftasında Trabzonspor’u konuk edecek"
    }
   ],
-  "fetched_at": "2026-11-29T19:42Z",
+  "fetched_at": "2026-11-29T22:13Z",
   "home": [
+   {
+    "at": "2026-11-29T20:26Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0V2b21oclU4d29mM2tQU2xDY2gtcHRXdUpfd0VPOFVXZXEzTzg4eHo5YjlOdEVCbk53dC02eDJlQWVHelhJOEFrbV9JVTZ6OWNHZlA4ODRPbXhNLU5BQlUtLWZxaG9RbDI0Y1lfU20xeC05WTQwU0w0bEtyOXBackFPZU9QWThxZkRidA?oc=5",
+    "source": "Canlı Gaste",
+    "title": "Göztepe, Trabzonspor maçı hazırlıklarını tamamladı"
+   },
+   {
+    "at": "2026-11-29T20:26Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15MzRjRDNaV282NDZ5MVlNRUxZdzlQWUtzU09zbkNZQm9LX2gzZ0w3TkZEbVhQNEhwUkhLWndZZ19ZZEZJdnRvZzRIOWdPT3JsTHR0c2U1Z2JUdlZiYVlKZFhhUl9CM095RUEtNXc0NHJyTGRWQ1E?oc=5",
+    "source": "Canlı Gaste",
+    "title": "Göztepe, Trabzonspor maçına hazır"
+   },
    {
     "at": "2026-11-29T17:23Z",
     "eksik": false,
@@ -6991,11 +7011,11 @@
     "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı"
    },
    {
-    "at": "2026-11-29T14:52Z",
+    "at": "2026-11-29T14:44Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1NCXzkwZDQ2NEhFRkRfaEctOHNpVVVZT2dsamZOQlZSbmhjbjZmbldNSWstZi14YzhwdnFGNy1PV2ZBRHMxWWlFQ1JoSFVlUzd4dzBMcWkxUFNCSXM0cndrR0pjX3VLb0R2RUVKeU9NZU9IYWF4Y0FidlFsclUzemdrODlYVmliUnlocDdvcVdaTjRfczlqaWRKYw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjdnYTBMbi16cmR3NHFOc09kZlNrRW9YV2l3cFZsRmMyVHFVZ2s0R2RVUEtmM0YwR1dwd3E4Ym5MWld4cUgzdVR2NDhzWVZkWWs2RVdJTVJabUN4M0EtblE2bkVib0J6NG1teXJiNUdGOVJWYkZhQVhRTm5maVhiX01ac0JhdDdhSzE2a29ZUnI3TDJYeXYwX2gxTDFCQnhDUTM0Rw?oc=5",
     "source": "Sporx.com",
-    "title": "Fenerbahçe Göztepe maçı şifresiz canlı beIN Sports 1 izle"
+    "title": "SON DAKİKA: Fenerbahçe Göztepe maçı ŞİFRESİZ İZLE, FB Göztepe link"
    },
    {
     "at": "2026-11-29T13:36Z",
@@ -7003,20 +7023,6 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY1N1emVqX0RseXhwZjRUOE9hcTZxS0dKWlFkNnpiZTlZTkF2TWRUX085ME1hVmlzQTlaUFIyRGF2aTlQN1Q2QXNOUF95SllZeFVVYTJBS3h5a0huWXFsZkZWSEt4bS1ON0lXSjd4U3JJcXZ2VHF4RjhEUXJPLTIzZk9XZkJPWktJSk1KekVzTHk?oc=5",
     "source": "Gözlem Gazetesi",
     "title": "Trabzonspor'un Göztepe maçı kamp kadrosu belli oldu"
-   },
-   {
-    "at": "2026-11-29T13:03Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlJZZjFJTDRFSDFydjN6azVaUWJmRl9vZUQ2WkF6SVpCcjZKY0dFNEZHM09qRzJTdUxNbVdqNDluV2hsWllYUHdGU1NwUGdtS0dRVldUZnhCNF9lajJQQ0NPejd6Q0kzX3N5d0x5ZlJBOC1pYzdUYXdIZ3BiMUtwQkM5V29RWWtyMzdpSURDVHpPUW43cGppa3loNS1Bb1Y5cExGaG5Vbw?oc=5",
-    "source": "Havadis",
-    "title": "Trabzonspor'da İzmir yolculuğu öncesi sürpriz dönüş: Hasret sona erdi"
-   },
-   {
-    "at": "2026-11-29T13:00Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVRvRXdBZ3MyTFRxRHNFbHJuMjJNMFJKcjA3UzR4Zm1hR2ROTlA5UUZFU2FXUHFkWXU5SXAxdF9hd2d5akhvVm9nWndmNFlIdVpBdFptZlJYVU9sS2YwQUhmUS1CMjR4LTFaOHhQck4wODFNSVlSczFWdlRadTFjLW9pblB3cWdNU1laLWRXZW1sR28?oc=5",
-    "source": "Haber Kenti",
-    "title": "Trabzonspor Göztepe maçı için İzmir'e gitti: Malinovskyi kadroda"
    }
   ],
   "kickoff": "2026-11-30T16:00Z"
