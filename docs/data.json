@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T22:13Z",
+ "updated_at": "2026-11-29T23:52Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11383,7 +11383,7 @@
    "odds_d": 3.67,
    "odds_a": 2.0,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-11-29T22:13Z",
+   "predicted_at": "2026-11-29T23:52Z",
    "p_o25": 0.6173,
    "p_kg": 0.6311,
    "odds_o25": 1.57,
@@ -11431,7 +11431,7 @@
    "odds_d": 3.72,
    "odds_a": 3.13,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-11-29T22:13Z",
+   "predicted_at": "2026-11-29T23:52Z",
    "p_o25": 0.6497,
    "p_kg": 0.6679,
    "odds_o25": 1.46,
@@ -21129,7 +21129,7 @@
    "kickoff": "2026-11-29T16:00Z"
   },
   "T1|2026-11-30|Besiktas|Galatasaray": {
-   "fetched_at": "2026-11-29T22:13Z",
+   "fetched_at": "2026-11-29T23:52Z",
    "kickoff": "2026-11-30T18:00Z",
    "home": [
     {
@@ -21206,29 +21206,36 @@
     }
    ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Beşiktaş'ta derbi öncesi resmi olarak açıklanan önemli bir eksik bulunmuyor."
-    },
+    "at": "2026-11-29T22:13Z",
     "away": {
      "eksikler": [
       {
-       "oyuncu": "Victor Osimhen",
        "neden": "sakat",
-       "onem": "kilit"
+       "onem": "kilit",
+       "oyuncu": "Victor Osimhen"
       }
      ],
      "ozet": "Galatasaray'da derbi öncesi en büyük eksik, sakatlığı nedeniyle kadroda yer almayan yıldız golcü Victor Osimhen."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-11-29T22:13Z",
-    "hash": "7924cedaf2b3"
+    "hash": "7924cedaf2b3",
+    "home": {
+     "eksikler": [],
+     "ozet": "Beşiktaş'ta derbi öncesi resmi olarak açıklanan önemli bir eksik bulunmuyor."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
    }
   },
   "T1|2026-11-30|Goztep|Trabzonspor": {
-   "fetched_at": "2026-11-29T22:13Z",
+   "fetched_at": "2026-11-29T23:52Z",
    "kickoff": "2026-11-30T16:00Z",
    "home": [
+    {
+     "title": "İzmir’de ambulans şoförünü darbeden şüpheli yakalandı",
+     "source": "Canlı Gaste",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMjU4aHFiWjlsWEpiUUdOdXdvS2hseVVLb1Y2YUxpTEJ3VnIzemVlOXB0Qm1odjJJYUhHYVpRRjJrNk9OVGxyMDlqZW1qaEhqUXROYW82d3dpS2c4Tk10dlVBQXJ6QXZ2aGQ0SGFDTnlOeEVYOV85bjVBcGVEckdMd2dBc21uVUlJWTRPMFV1aWV4Zw?oc=5",
+     "at": "2026-11-29T21:03Z",
+     "eksik": false
+    },
     {
      "title": "Göztepe, Trabzonspor maçı hazırlıklarını tamamladı",
      "source": "Canlı Gaste",
@@ -21244,28 +21251,28 @@
      "eksik": false
     },
     {
+     "title": "Trabzonspor’da Göztepe Maçı Öncesi Kart Alarmı: İki Yıldız Sınırda, Nwaiwu Dönüyor!",
+     "source": "Günebakış Gazetesi Trabzon",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeENTQS1XQlBZTU92YzJUcjNQTEVwaXZ2akx4UkYxbE1jUVF3TTdnZDlKcTdiQmdzMGhxR3dCOXpKMFdmR0NFcm90SGE1MVNZQ2x2ZklmdmtXWGlWcE1Wa3gzYnhoZ2lkQVp2VkhnQnB6QWZPX2pMcjdCNjY3U1JMSlZzYmdaVlN1LUNLaXMxd0FkdTYxc2FyTmZZRFRKQkxiMnpxZzNZb0JFaG9SRWt1Y3M4SW4yYTA2MWpob1VB0gG-AUFVX3lxTE14Q1NBLVdCUFlNT3ZjMlRyM1BMRXBpdnZqTHhSRjFsTWNRUXdNN2dkOUpxN2JCZ3MwaHFHd0I5ekowV2ZHQ0Vyb3RIYTUxU1lDbHZmSWZ2a1dYaVZwTVZreDNieGhnaWRBWnZWSGdCcHpBZk9fakxyN0I2NjdTUkxKVnNiZ1pWU3UtQ0tpczF3QWR1NjFzYXJOZllEVEpCTGIyenFnM1lvQkVob1JFa3VjczhJbjJhMDYxamhvVUE?oc=5",
+     "at": "2026-11-29T19:25Z",
+     "eksik": false
+    },
+    {
      "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı",
      "source": "Haber Gündemim",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGRjLUU1WUl1VEtBWjJMYmJaT1hKUjFoQ3RMWWdzbmE4QUJKUjZKNDh5VFBRVEt3V3hnb1ViVlpSaTNMN2N4VkZ4dG9kSDUxQmFtcGNtdWltcE5vVWI0Znh4Ny1haTY2RTFrNHU0ck8wbkMtZGd1X0VLTzcxNDB3SmxleHI3ZlB0Snk0OW5SWV9XRVlpampmLXpRNlNTMl95d1dldHBiSUk?oc=5",
      "at": "2026-11-29T17:23Z",
      "eksik": false
-    },
-    {
-     "title": "SON DAKİKA: Fenerbahçe Göztepe maçı ŞİFRESİZ İZLE, FB Göztepe link",
-     "source": "Sporx.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjdnYTBMbi16cmR3NHFOc09kZlNrRW9YV2l3cFZsRmMyVHFVZ2s0R2RVUEtmM0YwR1dwd3E4Ym5MWld4cUgzdVR2NDhzWVZkWWs2RVdJTVJabUN4M0EtblE2bkVib0J6NG1teXJiNUdGOVJWYkZhQVhRTm5maVhiX01ac0JhdDdhSzE2a29ZUnI3TDJYeXYwX2gxTDFCQnhDUTM0Rw?oc=5",
-     "at": "2026-11-29T14:44Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor'un Göztepe maçı kamp kadrosu belli oldu",
-     "source": "Gözlem Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY1N1emVqX0RseXhwZjRUOE9hcTZxS0dKWlFkNnpiZTlZTkF2TWRUX085ME1hVmlzQTlaUFIyRGF2aTlQN1Q2QXNOUF95SllZeFVVYTJBS3h5a0huWXFsZkZWSEt4bS1ON0lXSjd4U3JJcXZ2VHF4RjhEUXJPLTIzZk9XZkJPWktJSk1KekVzTHk?oc=5",
-     "at": "2026-11-29T13:36Z",
-     "eksik": false
     }
    ],
    "away": [
+    {
+     "title": "Süper Lig ekibinden Trabzonspor’a transfer kancası! İki yıldız için harekete geçtiler",
+     "source": "Kuzey Ekspres",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeEhzb0dUWWZReDh2VDFRcGdEdHU1NXdrWXUwV3BDY3FoVV9WWjFSLTFEOVRWU01LclQ1TmpkOXgzUzFwTmZxakdvYXNNQmpBSExYUFNObmh2aEFxcjdrLTlJY1pHbGpPdWc4cFdnSW85eE83REtseGtqTll2SFJQRFF3TzJXZ0RiSENxQm4zZXFSTVF3SzZKZXE0bEoyb2ltWk1qSkN2b1pLWEZzQ1JJcXoxQm1fYV81UFhhd3FPbjA0UjJGdzcyYnhR?oc=5",
+     "at": "2026-11-29T20:35Z",
+     "eksik": false
+    },
     {
      "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı",
      "source": "Haber Gündemim",
@@ -21288,32 +21295,25 @@
      "eksik": false
     },
     {
-     "title": "Trabzonspor maçı sonrası iki isim gözden çıkarıldı",
-     "source": "61SAAT",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSaVJtQVprUGtKSGw3TEN1UENRWVkxX2JuQ2F4S05DRUZXVGYyNy1RR1FZVmpxRWxmV21FVmw3YzkzS01ReUNBcWpiS2pkT0R2UTg5T3B0MEJDVGlDMV83ZW9hT1l1U2QzWW9RN1ZjV3VXSk1fQkMzeWZkRjNqZw?oc=5",
-     "at": "2026-11-29T10:27Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe, Süper Lig’in 13. haftasında Trabzonspor’u konuk edecek",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1ZMSmJwVTd0b3l5a0wwSFlmdnhRQ3MxMDlvdmJLdk5oWEhtNmlwRDQzYnFmVWxXejlxbTdJOVEwWjB6bHJzZjVtYndVd0Nkd0c5VnphLV9NajBGcHBiVi1lenpqeERGb2xSRGRoeXR3clRIMVhKeFZLMnBBUGlWOEl3Wms5UkRuVWZyd2IxdnRmTEVsekVqekZoQzE?oc=5",
-     "at": "2026-11-29T07:59Z",
+     "title": "Süper Lig'de kritik randevu: Dev maç kapıda",
+     "source": "Yirmidort.tv",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObHN0NnlZckdmSFA2V2hodEVlZGs5bUNXNER3cXFmRHZsWnQzbmNyZFRwVTNKaDRGM0tCTnZpU1dQUTJnWjg1RE9KM3pZRm92OURQdEk2S2hIVnlaVWplVnhiNTdpODVrWkNvMlhLeE9jLUJNNXNBcnIwcXljc1hMRWUtMTQ?oc=5",
+     "at": "2026-11-29T11:30Z",
      "eksik": false
     }
    ],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Göztepe'de Trabzonspor maçı öncesinde resmi kaynaklara yansıyan önemli bir eksik bulunmuyor."
+     "ozet": "Göztepe'de Trabzonspor maçı öncesinde resmi açıklamalara göre önemli bir eksik bulunmuyor, takım hazırlıklarını tamamladı."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Trabzonspor'un İzmir kafilesi açıklandı, kampta önemli bir eksik rapor edilmedi."
+     "ozet": "Trabzonspor'da Malinovskyi kadroya dönerken, İzmir'e giden 22 kişilik kafilede eksik oyuncularla ilgili güncel bir sakatlık veya ceza raporu yer almadı."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-11-29T22:13Z",
-    "hash": "6ce8863f215d"
+    "at": "2026-11-29T23:52Z",
+    "hash": "c448d7bed646"
    }
   }
  },
@@ -21358,9 +21358,9 @@
  },
  "coupons": [
   {
-   "id": "dusuk-202611292213",
+   "id": "dusuk-202611292352",
    "type": "dusuk",
-   "created_at": "2026-11-29T22:13Z",
+   "created_at": "2026-11-29T23:52Z",
    "status": "bekliyor",
    "backfill": false,
    "odds": 1.59,
@@ -23316,9 +23316,9 @@
    ]
   },
   {
-   "id": "orta-202611292213",
+   "id": "orta-202611292352",
    "type": "orta",
-   "created_at": "2026-11-29T22:13Z",
+   "created_at": "2026-11-29T23:52Z",
    "status": "bekliyor",
    "backfill": false,
    "odds": 2.29,
@@ -24493,9 +24493,9 @@
    ]
   },
   {
-   "id": "riskli-202611292213",
+   "id": "riskli-202611292352",
    "type": "riskli",
-   "created_at": "2026-11-29T22:13Z",
+   "created_at": "2026-11-29T23:52Z",
    "status": "bekliyor",
    "backfill": false,
    "odds": 4.0,
