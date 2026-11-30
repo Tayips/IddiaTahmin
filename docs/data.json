@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T16:42Z",
+ "updated_at": "2026-11-30T23:04Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -49,13 +49,13 @@
    }
   },
   "son_30_gun": {
-   "n": 64,
-   "correct": 38,
-   "accuracy": 0.5938,
-   "rps": 0.2029,
-   "brier": 0.5544,
-   "log_loss": 0.9354,
-   "odds_accuracy": 0.5938
+   "n": 62,
+   "correct": 37,
+   "accuracy": 0.5968,
+   "rps": 0.2057,
+   "brier": 0.5558,
+   "log_loss": 0.9373,
+   "odds_accuracy": 0.5968
   },
   "guven": {
    "50%+": {
@@ -11421,7 +11421,7 @@
    "date": "2026-11-30",
    "home": "Besiktas",
    "away": "Galatasaray",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-11-30T18:00Z",
    "p_h": 0.4332,
    "p_d": 0.2657,
@@ -11451,7 +11451,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "H",
    "odds_correct": null,
@@ -21129,95 +21129,95 @@
    "kickoff": "2026-11-29T16:00Z"
   },
   "T1|2026-11-30|Besiktas|Galatasaray": {
-   "fetched_at": "2026-11-30T16:42Z",
-   "kickoff": "2026-11-30T18:00Z",
-   "home": [
-    {
-     "title": "Osimhen Beşiktaş maçında ilk 11'de mi, yedek mi? Nijeryalı golcünün derbi öncesindeki son sağlık durumu",
-     "source": "Milli Gazete",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGhyNHZsT05POERESkRjRV9CMTJ5Y3d1bFZjYUo1QWVBSXI5Z0lUXzBmSjJjRmNHU0RGOEt3Ymx5OE1leWFOYWZZUHRRVU5yRl9yQ2pyZm1mQ1hSdUxVSm5KUGF5TGZWajBQSEktS19VZ0c4STNnelU5d2x1aUVENW1zQnMxQ09CSHRrRms0dnN4WWEyMEYwbXREdHNsVUIyVG9kdmdFUTJncnVoVVFkTW5DV3IyUFZhOFduak9VclpqNHc0Y19tSFBwYw?oc=5",
-     "at": "2026-11-30T15:39Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş-Galatasaray maç kadrosu: Beşiktaş-Galatasaray maçı ilk 11'ler belli oldu mu?",
-     "source": "Haber32",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lrMDV1NmwzeFlCWVM2VWdRX0o3UTQ0XzVNaVh1bFFZWG1xMjdUNDFEbFJDeHE3MGNteHhsWi12LUxlZWp5R19sU05DMVEyYVBTYUp5YXlPS2hzZUlvV0gycXJNMlg1cXBMb00yaERISzRwWEVVdEdpV1UxSXB1Y0tIQy11WGF4SEdDeUJKdC13Z3c4cGdkRUpMZUxCczd1aVJ5TGZTaDloLXZETWc?oc=5",
-     "at": "2026-11-30T14:51Z",
-     "eksik": false
-    },
-    {
-     "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
-     "at": "2026-11-30T14:48Z",
-     "eksik": false
-    },
-    {
-     "title": "OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnAwTUlBYjVFTDV6bDNnTEQtT3prdzl0ZkM1b0N2cTNoaHNpSVhaVzdYVVg5em8wemtvSFBZeXlOWFJDdUg4Rm5MQmlnX1ZIVE5ZREFqaGJrWkduOGpJLW9EUUlyMXl0SC00cGI4TVdILUZXZ05WZlF2RTN3bkVTVXpNd3ZIMXp0OGhxTGpNRGNKbVRpVU1FUkJLUzZvam53OG5zdEUzaUVPS2txMnR1dW5STlZsZ3NKOWo5QnB3V29hN19JQ3oyWjZOTzRSbWxPRE9uT21ORUFtdkxvc3M5RjQ3bWhiNE11QktZWHlwNA?oc=5",
-     "at": "2026-11-30T14:48Z",
-     "eksik": false
-    },
-    {
-     "title": "Okan Buruk cezalı: Galatasaray'ı derbide kim yönetecek?",
-     "source": "Haberci TV",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUwyT3p4Vm1LaFpqX3VkNE8zTF9oNk43eE5RN2paWC0yZHM0TEZqcUlRWC1CZllqUHoxN1F3QlNCZF8tdWEyb1hQNUtMak9EWnNDbXVWX1VXQXE4aWdtV1FVNmQ3YThGNUs3bU5FVkNYdmlUWE11cDlpZm9tdV90NkE4RE1Lc0ZE?oc=5",
-     "at": "2026-11-30T14:44Z",
-     "eksik": true
-    }
-   ],
-   "away": [
-    {
-     "title": "Beşiktaş-Galatasaray maç kadrosu: Beşiktaş-Galatasaray maçı ilk 11'ler belli oldu mu?",
-     "source": "Haber32",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lrMDV1NmwzeFlCWVM2VWdRX0o3UTQ0XzVNaVh1bFFZWG1xMjdUNDFEbFJDeHE3MGNteHhsWi12LUxlZWp5R19sU05DMVEyYVBTYUp5YXlPS2hzZUlvV0gycXJNMlg1cXBMb00yaERISzRwWEVVdEdpV1UxSXB1Y0tIQy11WGF4SEdDeUJKdC13Z3c4cGdkRUpMZUxCczd1aVJ5TGZTaDloLXZETWc?oc=5",
-     "at": "2026-11-30T14:51Z",
-     "eksik": false
-    },
-    {
-     "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
-     "at": "2026-11-30T14:48Z",
-     "eksik": false
-    },
-    {
-     "title": "OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnAwTUlBYjVFTDV6bDNnTEQtT3prdzl0ZkM1b0N2cTNoaHNpSVhaVzdYVVg5em8wemtvSFBZeXlOWFJDdUg4Rm5MQmlnX1ZIVE5ZREFqaGJrWkduOGpJLW9EUUlyMXl0SC00cGI4TVdILUZXZ05WZlF2RTN3bkVTVXpNd3ZIMXp0OGhxTGpNRGNKbVRpVU1FUkJLUzZvam53OG5zdEUzaUVPS2txMnR1dW5STlZsZ3NKOWo5QnB3V29hN19JQ3oyWjZOTzRSbWxPRE9uT21ORUFtdkxvc3M5RjQ3bWhiNE11QktZWHlwNA?oc=5",
-     "at": "2026-11-30T14:48Z",
-     "eksik": false
-    },
-    {
-     "title": "Okan Buruk cezalı: Galatasaray'ı derbide kim yönetecek?",
-     "source": "Haberci TV",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUwyT3p4Vm1LaFpqX3VkNE8zTF9oNk43eE5RN2paWC0yZHM0TEZqcUlRWC1CZllqUHoxN1F3QlNCZF8tdWEyb1hQNUtMak9EWnNDbXVWX1VXQXE4aWdtV1FVNmQ3YThGNUs3bU5FVkNYdmlUWE11cDlpZm9tdV90NkE4RE1Lc0ZE?oc=5",
-     "at": "2026-11-30T14:44Z",
-     "eksik": true
-    },
-    {
-     "title": "Dolmabahçe'de dev derbiye geri sayım! Beşiktaş tam kadro, Galatasaray'da kritik eksikler",
-     "source": "A Haber",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOFVaVmZtLW12Q2dxVm5MM0wzREFXVjdvbF9tN3l5WEVFMlEwVUgwd0R4MlkwODFwRDU2NXJTUXdqcFpiTmZLRXZPS29JT3duNWNVRkdPTUsxUmR6TmRXT0N0WmhWaWRaeWt1RGpxdFk1OFFoMTNXNVR5a3VaSkptdHNpMkJic3VDZEJwaWhETmExWWNJd1loRC1sUGdxOF9HeGEyNGxSeW9FZHpiVmZiVTF6S3RIUUF5UEdDSGtxNzJib1ZkTk9HYm00MA?oc=5",
-     "at": "2026-11-30T14:42Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Beşiktaş bu derbi öncesinde tam kadro olarak sahaya çıkmaya hazırlanıyor, takımda önemli bir eksik bulunmuyor."
-    },
+    "at": "2026-11-30T16:42Z",
     "away": {
      "eksikler": [],
      "ozet": "Galatasaray cephesinde maç kadrosunu etkileyecek resmi olarak açıklanmış net bir eksik oyuncu bilgisi yer almıyor."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-11-30T16:42Z",
-    "hash": "3ac090756ea2"
-   }
+    "hash": "3ac090756ea2",
+    "home": {
+     "eksikler": [],
+     "ozet": "Beşiktaş bu derbi öncesinde tam kadro olarak sahaya çıkmaya hazırlanıyor, takımda önemli bir eksik bulunmuyor."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-11-30T14:51Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lrMDV1NmwzeFlCWVM2VWdRX0o3UTQ0XzVNaVh1bFFZWG1xMjdUNDFEbFJDeHE3MGNteHhsWi12LUxlZWp5R19sU05DMVEyYVBTYUp5YXlPS2hzZUlvV0gycXJNMlg1cXBMb00yaERISzRwWEVVdEdpV1UxSXB1Y0tIQy11WGF4SEdDeUJKdC13Z3c4cGdkRUpMZUxCczd1aVJ5TGZTaDloLXZETWc?oc=5",
+     "source": "Haber32",
+     "title": "Beşiktaş-Galatasaray maç kadrosu: Beşiktaş-Galatasaray maçı ilk 11'ler belli oldu mu?"
+    },
+    {
+     "at": "2026-11-30T14:48Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
+     "source": "CNN Türk",
+     "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler"
+    },
+    {
+     "at": "2026-11-30T14:48Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnAwTUlBYjVFTDV6bDNnTEQtT3prdzl0ZkM1b0N2cTNoaHNpSVhaVzdYVVg5em8wemtvSFBZeXlOWFJDdUg4Rm5MQmlnX1ZIVE5ZREFqaGJrWkduOGpJLW9EUUlyMXl0SC00cGI4TVdILUZXZ05WZlF2RTN3bkVTVXpNd3ZIMXp0OGhxTGpNRGNKbVRpVU1FUkJLUzZvam53OG5zdEUzaUVPS2txMnR1dW5STlZsZ3NKOWo5QnB3V29hN19JQ3oyWjZOTzRSbWxPRE9uT21ORUFtdkxvc3M5RjQ3bWhiNE11QktZWHlwNA?oc=5",
+     "source": "CNN Türk",
+     "title": "OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi"
+    },
+    {
+     "at": "2026-11-30T14:44Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUwyT3p4Vm1LaFpqX3VkNE8zTF9oNk43eE5RN2paWC0yZHM0TEZqcUlRWC1CZllqUHoxN1F3QlNCZF8tdWEyb1hQNUtMak9EWnNDbXVWX1VXQXE4aWdtV1FVNmQ3YThGNUs3bU5FVkNYdmlUWE11cDlpZm9tdV90NkE4RE1Lc0ZE?oc=5",
+     "source": "Haberci TV",
+     "title": "Okan Buruk cezalı: Galatasaray'ı derbide kim yönetecek?"
+    },
+    {
+     "at": "2026-11-30T14:42Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOFVaVmZtLW12Q2dxVm5MM0wzREFXVjdvbF9tN3l5WEVFMlEwVUgwd0R4MlkwODFwRDU2NXJTUXdqcFpiTmZLRXZPS29JT3duNWNVRkdPTUsxUmR6TmRXT0N0WmhWaWRaeWt1RGpxdFk1OFFoMTNXNVR5a3VaSkptdHNpMkJic3VDZEJwaWhETmExWWNJd1loRC1sUGdxOF9HeGEyNGxSeW9FZHpiVmZiVTF6S3RIUUF5UEdDSGtxNzJib1ZkTk9HYm00MA?oc=5",
+     "source": "A Haber",
+     "title": "Dolmabahçe'de dev derbiye geri sayım! Beşiktaş tam kadro, Galatasaray'da kritik eksikler"
+    }
+   ],
+   "fetched_at": "2026-11-30T16:42Z",
+   "home": [
+    {
+     "at": "2026-11-30T15:39Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGhyNHZsT05POERESkRjRV9CMTJ5Y3d1bFZjYUo1QWVBSXI5Z0lUXzBmSjJjRmNHU0RGOEt3Ymx5OE1leWFOYWZZUHRRVU5yRl9yQ2pyZm1mQ1hSdUxVSm5KUGF5TGZWajBQSEktS19VZ0c4STNnelU5d2x1aUVENW1zQnMxQ09CSHRrRms0dnN4WWEyMEYwbXREdHNsVUIyVG9kdmdFUTJncnVoVVFkTW5DV3IyUFZhOFduak9VclpqNHc0Y19tSFBwYw?oc=5",
+     "source": "Milli Gazete",
+     "title": "Osimhen Beşiktaş maçında ilk 11'de mi, yedek mi? Nijeryalı golcünün derbi öncesindeki son sağlık durumu"
+    },
+    {
+     "at": "2026-11-30T14:51Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lrMDV1NmwzeFlCWVM2VWdRX0o3UTQ0XzVNaVh1bFFZWG1xMjdUNDFEbFJDeHE3MGNteHhsWi12LUxlZWp5R19sU05DMVEyYVBTYUp5YXlPS2hzZUlvV0gycXJNMlg1cXBMb00yaERISzRwWEVVdEdpV1UxSXB1Y0tIQy11WGF4SEdDeUJKdC13Z3c4cGdkRUpMZUxCczd1aVJ5TGZTaDloLXZETWc?oc=5",
+     "source": "Haber32",
+     "title": "Beşiktaş-Galatasaray maç kadrosu: Beşiktaş-Galatasaray maçı ilk 11'ler belli oldu mu?"
+    },
+    {
+     "at": "2026-11-30T14:48Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
+     "source": "CNN Türk",
+     "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler"
+    },
+    {
+     "at": "2026-11-30T14:48Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnAwTUlBYjVFTDV6bDNnTEQtT3prdzl0ZkM1b0N2cTNoaHNpSVhaVzdYVVg5em8wemtvSFBZeXlOWFJDdUg4Rm5MQmlnX1ZIVE5ZREFqaGJrWkduOGpJLW9EUUlyMXl0SC00cGI4TVdILUZXZ05WZlF2RTN3bkVTVXpNd3ZIMXp0OGhxTGpNRGNKbVRpVU1FUkJLUzZvam53OG5zdEUzaUVPS2txMnR1dW5STlZsZ3NKOWo5QnB3V29hN19JQ3oyWjZOTzRSbWxPRE9uT21ORUFtdkxvc3M5RjQ3bWhiNE11QktZWHlwNA?oc=5",
+     "source": "CNN Türk",
+     "title": "OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi"
+    },
+    {
+     "at": "2026-11-30T14:44Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUwyT3p4Vm1LaFpqX3VkNE8zTF9oNk43eE5RN2paWC0yZHM0TEZqcUlRWC1CZllqUHoxN1F3QlNCZF8tdWEyb1hQNUtMak9EWnNDbXVWX1VXQXE4aWdtV1FVNmQ3YThGNUs3bU5FVkNYdmlUWE11cDlpZm9tdV90NkE4RE1Lc0ZE?oc=5",
+     "source": "Haberci TV",
+     "title": "Okan Buruk cezalı: Galatasaray'ı derbide kim yönetecek?"
+    }
+   ],
+   "kickoff": "2026-11-30T18:00Z"
   },
   "T1|2026-11-30|Goztep|Trabzonspor": {
    "ai": {
