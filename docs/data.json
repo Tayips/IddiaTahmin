@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-11-29T23:52Z",
+ "updated_at": "2026-11-30T16:42Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
   "E0": "Premier Lig"
  },
  "data_through": {
-  "E0": "2026-11-23",
-  "T1": "2026-11-23"
+  "E0": "2026-11-29",
+  "T1": "2026-11-29"
  },
  "stats": {
   "genel": {
-   "n": 228,
-   "correct": 114,
-   "accuracy": 0.5,
-   "rps": 0.2169,
-   "brier": 0.6051,
-   "log_loss": 1.0116,
-   "odds_accuracy": 0.5351
+   "n": 235,
+   "correct": 119,
+   "accuracy": 0.5064,
+   "rps": 0.2159,
+   "brier": 0.5999,
+   "log_loss": 1.0044,
+   "odds_accuracy": 0.5404
   },
   "canli": {
-   "n": 77,
-   "correct": 44,
-   "accuracy": 0.5714,
-   "rps": 0.2091,
-   "brier": 0.5784,
-   "log_loss": 0.9723,
-   "odds_accuracy": 0.5714
+   "n": 84,
+   "correct": 49,
+   "accuracy": 0.5833,
+   "rps": 0.2071,
+   "brier": 0.5662,
+   "log_loss": 0.9555,
+   "odds_accuracy": 0.5833
   },
   "lig": {
    "T1": {
-    "n": 108,
-    "correct": 57,
-    "accuracy": 0.5278,
-    "rps": 0.2159,
-    "brier": 0.5734,
-    "log_loss": 0.9674,
-    "odds_accuracy": 0.5926
+    "n": 115,
+    "correct": 62,
+    "accuracy": 0.5391,
+    "rps": 0.214,
+    "brier": 0.5648,
+    "log_loss": 0.9554,
+    "odds_accuracy": 0.6
    },
    "E0": {
     "n": 120,
@@ -49,41 +49,41 @@
    }
   },
   "son_30_gun": {
-   "n": 66,
-   "correct": 36,
-   "accuracy": 0.5455,
-   "rps": 0.2159,
-   "brier": 0.5925,
-   "log_loss": 0.9921,
-   "odds_accuracy": 0.5455
+   "n": 64,
+   "correct": 38,
+   "accuracy": 0.5938,
+   "rps": 0.2029,
+   "brier": 0.5544,
+   "log_loss": 0.9354,
+   "odds_accuracy": 0.5938
   },
   "guven": {
    "50%+": {
-    "n": 101,
-    "correct": 60,
-    "accuracy": 0.5941,
-    "rps": 0.1901,
-    "brier": 0.536,
-    "log_loss": 0.9143,
-    "odds_accuracy": 0.5941
+    "n": 106,
+    "correct": 64,
+    "accuracy": 0.6038,
+    "rps": 0.1886,
+    "brier": 0.5281,
+    "log_loss": 0.9033,
+    "odds_accuracy": 0.6038
    },
    "60%+": {
-    "n": 49,
-    "correct": 36,
-    "accuracy": 0.7347,
-    "rps": 0.1497,
-    "brier": 0.4106,
-    "log_loss": 0.7349,
-    "odds_accuracy": 0.7347
+    "n": 51,
+    "correct": 38,
+    "accuracy": 0.7451,
+    "rps": 0.1456,
+    "brier": 0.3989,
+    "log_loss": 0.7181,
+    "odds_accuracy": 0.7451
    },
    "70%+": {
-    "n": 18,
-    "correct": 17,
-    "accuracy": 0.9444,
-    "rps": 0.045,
-    "brier": 0.1513,
-    "log_loss": 0.3471,
-    "odds_accuracy": 0.9444
+    "n": 19,
+    "correct": 18,
+    "accuracy": 0.9474,
+    "rps": 0.0437,
+    "brier": 0.1462,
+    "log_loss": 0.3397,
+    "odds_accuracy": 0.9474
    }
   }
  },
@@ -10584,21 +10584,21 @@
    "f_a_sot": 3.52,
    "f_h_rest": 5.0,
    "f_a_rest": 5.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 2.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.3517,
    "mk_d": 0.3021,
    "mk_a": 0.3462,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.62,
+   "close_d": 3.05,
+   "close_a": 2.66
   },
   {
    "league": "T1",
@@ -10632,21 +10632,21 @@
    "f_a_sot": 4.12,
    "f_h_rest": 6.0,
    "f_a_rest": 5.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 3.0,
+   "ftag": 2.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.4977,
    "mk_d": 0.25,
    "mk_a": 0.2523,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.91,
+   "close_d": 3.61,
+   "close_a": 3.5
   },
   {
    "league": "E0",
@@ -10692,9 +10692,9 @@
    "mk_h": 0.3904,
    "mk_d": 0.2695,
    "mk_a": 0.34,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.4,
+   "close_d": 3.47,
+   "close_a": 2.81
   },
   {
    "league": "T1",
@@ -10728,21 +10728,21 @@
    "f_a_sot": 3.53,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 3.0,
+   "ftag": 1.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.5082,
    "mk_d": 0.2579,
    "mk_a": 0.2339,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.77,
+   "close_d": 3.59,
+   "close_a": 4.12
   },
   {
    "league": "E0",
@@ -10788,9 +10788,9 @@
    "mk_h": 0.6575,
    "mk_d": 0.2085,
    "mk_a": 0.1339,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.44,
+   "close_d": 4.42,
+   "close_a": 6.75
   },
   {
    "league": "E0",
@@ -10836,9 +10836,9 @@
    "mk_h": 0.4234,
    "mk_d": 0.2507,
    "mk_a": 0.3259,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.24,
+   "close_d": 3.68,
+   "close_a": 2.87
   },
   {
    "league": "T1",
@@ -10872,21 +10872,21 @@
    "f_a_sot": 5.68,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 2.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.2946,
    "mk_d": 0.2741,
    "mk_a": 0.4313,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.98,
+   "close_d": 3.26,
+   "close_a": 2.25
   },
   {
    "league": "E0",
@@ -10932,9 +10932,9 @@
    "mk_h": 0.2765,
    "mk_d": 0.2502,
    "mk_a": 0.4733,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.25,
+   "close_d": 3.66,
+   "close_a": 2.09
   },
   {
    "league": "T1",
@@ -10968,21 +10968,21 @@
    "f_a_sot": 4.08,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 0.0,
+   "ftag": 1.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 1.0,
+   "kg_correct": 0.0,
    "mk_h": 0.4987,
    "mk_d": 0.2643,
    "mk_a": 0.2371,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.98,
+   "close_d": 3.33,
+   "close_a": 3.58
   },
   {
    "league": "E0",
@@ -11028,9 +11028,9 @@
    "mk_h": 0.2117,
    "mk_d": 0.2447,
    "mk_a": 0.5437,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 4.37,
+   "close_d": 3.99,
+   "close_a": 1.71
   },
   {
    "league": "T1",
@@ -11064,21 +11064,21 @@
    "f_a_sot": 5.03,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 5.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.1405,
    "mk_d": 0.1966,
    "mk_a": 0.6628,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 8.33,
+   "close_d": 5.49,
+   "close_a": 1.28
   },
   {
    "league": "E0",
@@ -11124,9 +11124,9 @@
    "mk_h": 0.6091,
    "mk_d": 0.2156,
    "mk_a": 0.1753,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.6,
+   "close_d": 4.31,
+   "close_a": 4.91
   },
   {
    "league": "E0",
@@ -11172,9 +11172,9 @@
    "mk_h": 0.5077,
    "mk_d": 0.2554,
    "mk_a": 0.2369,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.88,
+   "close_d": 3.66,
+   "close_a": 3.89
   },
   {
    "league": "E0",
@@ -11220,9 +11220,9 @@
    "mk_h": 0.329,
    "mk_d": 0.2764,
    "mk_a": 0.3946,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.8,
+   "close_d": 3.36,
+   "close_a": 2.43
   },
   {
    "league": "E0",
@@ -11268,9 +11268,9 @@
    "mk_h": 0.2413,
    "mk_d": 0.2724,
    "mk_a": 0.4863,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.73,
+   "close_d": 3.43,
+   "close_a": 2.0
   },
   {
    "league": "T1",
@@ -11304,21 +11304,21 @@
    "f_a_sot": 3.57,
    "f_h_rest": 8.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 3.0,
+   "ftag": 0.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.7885,
    "mk_d": 0.1424,
    "mk_a": 0.0692,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.22,
+   "close_d": 5.9,
+   "close_a": 10.68
   },
   {
    "league": "E0",
@@ -11364,16 +11364,16 @@
    "mk_h": 0.4856,
    "mk_d": 0.2546,
    "mk_a": 0.2598,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.03,
+   "close_d": 3.71,
+   "close_a": 3.36
   },
   {
    "league": "T1",
    "date": "2026-11-30",
    "home": "Goztep",
    "away": "Trabzonspor",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-11-30T16:00Z",
    "p_h": 0.2913,
    "p_d": 0.2619,
@@ -11403,7 +11403,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "A",
    "odds_correct": null,
@@ -11423,21 +11423,21 @@
    "away": "Galatasaray",
    "season": "2627",
    "kickoff": "2026-11-30T18:00Z",
-   "p_h": 0.4969,
-   "p_d": 0.2536,
-   "p_a": 0.2495,
+   "p_h": 0.4332,
+   "p_d": 0.2657,
+   "p_a": 0.3011,
    "pick": "H",
-   "odds_h": 2.0,
-   "odds_d": 3.72,
-   "odds_a": 3.13,
+   "odds_h": 2.3,
+   "odds_d": 3.58,
+   "odds_a": 2.79,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-11-29T23:52Z",
-   "p_o25": 0.6497,
-   "p_kg": 0.6679,
-   "odds_o25": 1.46,
-   "odds_u25": 2.54,
-   "odds_src": "fikstur",
-   "data_through": "2026-11-23",
+   "predicted_at": "2026-11-30T16:42Z",
+   "p_o25": 0.5961,
+   "p_kg": 0.6363,
+   "odds_o25": 1.6,
+   "odds_u25": 2.25,
+   "odds_src": "canli",
+   "data_through": "2026-11-29",
    "features": "f3-12lig",
    "f_elo": -59.0,
    "f_h_gf": 2.19,
@@ -11457,9 +11457,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.4676,
-   "mk_d": 0.2414,
-   "mk_a": 0.2909,
+   "mk_h": 0.4092,
+   "mk_d": 0.2566,
+   "mk_a": 0.3342,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -11468,6 +11468,14 @@
  "teams": {
   "E0|Arsenal": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Man City",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-21",
      "opp": "Newcastle",
@@ -11507,23 +11515,15 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Leeds",
-     "venue": "H",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 5,
-    "b": 0,
+    "b": 1,
     "m": 0,
-    "gf": 10,
-    "ga": 2
+    "gf": 12,
+    "ga": 4
    },
    "dis": {
     "p": 6,
@@ -11536,6 +11536,14 @@
   },
   "E0|Aston Villa": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Ipswich",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-21",
      "opp": "Sunderland",
@@ -11575,14 +11583,6 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Brentford",
-     "venue": "H",
-     "gf": 2,
-     "ga": 2,
-     "res": "B"
     }
    ],
    "ic": {
@@ -11594,16 +11594,24 @@
     "ga": 7
    },
    "dis": {
-    "p": 5,
+    "p": 6,
     "g": 2,
-    "b": 2,
+    "b": 3,
     "m": 1,
-    "gf": 8,
-    "ga": 10
+    "gf": 10,
+    "ga": 12
    }
   },
   "E0|Bournemouth": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Fulham",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Nott'm Forest",
@@ -11643,14 +11651,6 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Chelsea",
-     "venue": "A",
-     "gf": 1,
-     "ga": 5,
-     "res": "M"
     }
    ],
    "ic": {
@@ -11662,16 +11662,24 @@
     "ga": 4
    },
    "dis": {
-    "p": 5,
-    "g": 2,
+    "p": 6,
+    "g": 3,
     "b": 1,
     "m": 2,
-    "gf": 9,
-    "ga": 10
+    "gf": 11,
+    "ga": 11
    }
   },
   "E0|Brentford": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Man United",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-23",
      "opp": "Everton",
@@ -11711,14 +11719,6 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Aston Villa",
-     "venue": "A",
-     "gf": 2,
-     "ga": 2,
-     "res": "B"
     }
    ],
    "ic": {
@@ -11730,16 +11730,24 @@
     "ga": 3
    },
    "dis": {
-    "p": 5,
-    "g": 0,
+    "p": 6,
+    "g": 1,
     "b": 4,
     "m": 1,
-    "gf": 6,
+    "gf": 10,
     "ga": 8
    }
   },
   "E0|Brighton": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Newcastle",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "M"
+    },
     {
      "date": "2026-11-22",
      "opp": "Hull",
@@ -11779,23 +11787,15 @@
      "gf": 5,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Sunderland",
-     "venue": "A",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 4,
     "b": 1,
-    "m": 0,
+    "m": 1,
     "gf": 15,
-    "ga": 1
+    "ga": 2
    },
    "dis": {
     "p": 6,
@@ -11808,6 +11808,14 @@
   },
   "E0|Chelsea": {
    "son": [
+    {
+     "date": "2026-11-27",
+     "opp": "Nott'm Forest",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-21",
      "opp": "Leeds",
@@ -11847,14 +11855,6 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Bournemouth",
-     "venue": "H",
-     "gf": 5,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
@@ -11866,16 +11866,24 @@
     "ga": 12
    },
    "dis": {
-    "p": 5,
+    "p": 6,
     "g": 2,
     "b": 0,
-    "m": 3,
-    "gf": 6,
-    "ga": 8
+    "m": 4,
+    "gf": 8,
+    "ga": 11
    }
   },
   "E0|Coventry": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Leeds",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-21",
      "opp": "Crystal Palace",
@@ -11915,14 +11923,6 @@
      "gf": 1,
      "ga": 3,
      "res": "M"
-    },
-    {
-     "date": "2026-10-12",
-     "opp": "Newcastle",
-     "venue": "H",
-     "gf": 4,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
@@ -11934,16 +11934,24 @@
     "ga": 11
    },
    "dis": {
-    "p": 5,
+    "p": 6,
     "g": 1,
     "b": 0,
-    "m": 4,
+    "m": 5,
     "gf": 3,
-    "ga": 10
+    "ga": 13
    }
   },
   "E0|Crystal Palace": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Hull",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-21",
      "opp": "Coventry",
@@ -11983,23 +11991,15 @@
      "gf": 0,
      "ga": 5,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Nott'm Forest",
-     "venue": "H",
-     "gf": 3,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 1,
     "b": 0,
-    "m": 4,
-    "gf": 7,
-    "ga": 13
+    "m": 5,
+    "gf": 9,
+    "ga": 16
    },
    "dis": {
     "p": 6,
@@ -12012,6 +12012,14 @@
   },
   "E0|Everton": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Liverpool",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-23",
      "opp": "Brentford",
@@ -12051,23 +12059,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Hull",
-     "venue": "A",
-     "gf": 2,
-     "ga": 2,
-     "res": "B"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 3,
-    "b": 1,
+    "b": 2,
     "m": 1,
-    "gf": 8,
-    "ga": 5
+    "gf": 9,
+    "ga": 6
    },
    "dis": {
     "p": 6,
@@ -12080,6 +12080,14 @@
   },
   "E0|Fulham": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Bournemouth",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-21",
      "opp": "Man City",
@@ -12119,23 +12127,15 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Ipswich",
-     "venue": "A",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 1,
     "b": 2,
-    "m": 2,
-    "gf": 7,
-    "ga": 8
+    "m": 3,
+    "gf": 8,
+    "ga": 10
    },
    "dis": {
     "p": 6,
@@ -12148,6 +12148,14 @@
   },
   "E0|Hull": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Crystal Palace",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "G"
+    },
     {
      "date": "2026-11-22",
      "opp": "Brighton",
@@ -12187,14 +12195,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Everton",
-     "venue": "H",
-     "gf": 2,
-     "ga": 2,
-     "res": "B"
     }
    ],
    "ic": {
@@ -12206,16 +12206,24 @@
     "ga": 5
    },
    "dis": {
-    "p": 5,
-    "g": 1,
+    "p": 6,
+    "g": 2,
     "b": 1,
     "m": 3,
-    "gf": 4,
-    "ga": 6
+    "gf": 7,
+    "ga": 8
    }
   },
   "E0|Ipswich": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Aston Villa",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-21",
      "opp": "Tottenham",
@@ -12255,23 +12263,15 @@
      "gf": 2,
      "ga": 3,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Fulham",
-     "venue": "H",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 2,
-    "b": 1,
+    "b": 2,
     "m": 2,
-    "gf": 6,
-    "ga": 7
+    "gf": 8,
+    "ga": 9
    },
    "dis": {
     "p": 6,
@@ -12284,6 +12284,14 @@
   },
   "E0|Leeds": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Coventry",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Chelsea",
@@ -12323,22 +12331,14 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Arsenal",
-     "venue": "A",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 5,
-    "g": 2,
+    "p": 6,
+    "g": 3,
     "b": 3,
     "m": 0,
-    "gf": 7,
+    "gf": 10,
     "ga": 3
    },
    "dis": {
@@ -12353,6 +12353,14 @@
   "E0|Liverpool": {
    "son": [
     {
+     "date": "2026-11-29",
+     "opp": "Everton",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
+    {
      "date": "2026-11-22",
      "opp": "Man United",
      "venue": "H",
@@ -12391,14 +12399,6 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Man City",
-     "venue": "H",
-     "gf": 0,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
@@ -12410,16 +12410,24 @@
     "ga": 6
    },
    "dis": {
-    "p": 5,
+    "p": 6,
     "g": 4,
-    "b": 1,
+    "b": 2,
     "m": 0,
-    "gf": 10,
-    "ga": 4
+    "gf": 11,
+    "ga": 5
    }
   },
   "E0|Man City": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Arsenal",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-21",
      "opp": "Fulham",
@@ -12459,14 +12467,6 @@
      "gf": 3,
      "ga": 2,
      "res": "G"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Liverpool",
-     "venue": "A",
-     "gf": 3,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -12478,16 +12478,24 @@
     "ga": 8
    },
    "dis": {
-    "p": 5,
+    "p": 6,
     "g": 3,
-    "b": 0,
+    "b": 1,
     "m": 2,
-    "gf": 10,
-    "ga": 6
+    "gf": 12,
+    "ga": 8
    }
   },
   "E0|Man United": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Brentford",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "M"
+    },
     {
      "date": "2026-11-22",
      "opp": "Liverpool",
@@ -12527,23 +12535,15 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Tottenham",
-     "venue": "H",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 1,
     "b": 2,
-    "m": 2,
+    "m": 3,
     "gf": 10,
-    "ga": 11
+    "ga": 15
    },
    "dis": {
     "p": 6,
@@ -12556,6 +12556,14 @@
   },
   "E0|Newcastle": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Brighton",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Arsenal",
@@ -12595,14 +12603,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-12",
-     "opp": "Coventry",
-     "venue": "A",
-     "gf": 1,
-     "ga": 4,
-     "res": "M"
     }
    ],
    "ic": {
@@ -12614,16 +12614,24 @@
     "ga": 9
    },
    "dis": {
-    "p": 5,
-    "g": 2,
+    "p": 6,
+    "g": 3,
     "b": 1,
     "m": 2,
-    "gf": 7,
+    "gf": 8,
     "ga": 9
    }
   },
   "E0|Nott'm Forest": {
    "son": [
+    {
+     "date": "2026-11-27",
+     "opp": "Chelsea",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Bournemouth",
@@ -12663,23 +12671,15 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Crystal Palace",
-     "venue": "A",
-     "gf": 1,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 5,
-    "g": 1,
+    "p": 6,
+    "g": 2,
     "b": 1,
     "m": 3,
-    "gf": 3,
-    "ga": 4
+    "gf": 6,
+    "ga": 6
    },
    "dis": {
     "p": 6,
@@ -12692,6 +12692,14 @@
   },
   "E0|Sunderland": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Tottenham",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-21",
      "opp": "Aston Villa",
@@ -12731,23 +12739,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Brighton",
-     "venue": "H",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 2,
     "b": 1,
-    "m": 2,
+    "m": 3,
     "gf": 2,
-    "ga": 4
+    "ga": 6
    },
    "dis": {
     "p": 6,
@@ -12760,6 +12760,14 @@
   },
   "E0|Tottenham": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Sunderland",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Ipswich",
@@ -12799,14 +12807,6 @@
      "gf": 3,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Man United",
-     "venue": "A",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
@@ -12818,16 +12818,24 @@
     "ga": 6
    },
    "dis": {
-    "p": 5,
-    "g": 1,
+    "p": 6,
+    "g": 2,
     "b": 2,
     "m": 2,
-    "gf": 3,
+    "gf": 5,
     "ga": 5
    }
   },
   "T1|Alanyaspor": {
    "son": [
+    {
+     "date": "2026-11-27",
+     "opp": "Konyaspor",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-22",
      "opp": "Kasimpasa",
@@ -12867,23 +12875,15 @@
      "gf": 0,
      "ga": 3,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Erzurumspor",
-     "venue": "H",
-     "gf": 0,
-     "ga": 0,
-     "res": "B"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 1,
     "b": 2,
-    "m": 2,
-    "gf": 4,
-    "ga": 6
+    "m": 3,
+    "gf": 5,
+    "ga": 8
    },
    "dis": {
     "p": 7,
@@ -12896,6 +12896,14 @@
   },
   "T1|Amedspor": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Gaziantep",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Rizespor",
@@ -12935,14 +12943,6 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Genclerbirligi",
-     "venue": "A",
-     "gf": 2,
-     "ga": 2,
-     "res": "B"
     }
    ],
    "ic": {
@@ -12954,12 +12954,12 @@
     "ga": 6
    },
    "dis": {
-    "p": 5,
-    "g": 1,
+    "p": 6,
+    "g": 2,
     "b": 2,
     "m": 2,
-    "gf": 9,
-    "ga": 11
+    "gf": 11,
+    "ga": 12
    }
   },
   "T1|Besiktas": {
@@ -13033,6 +13033,14 @@
   "T1|Buyuksehyr": {
    "son": [
     {
+     "date": "2026-11-29",
+     "opp": "Eyupspor",
+     "venue": "A",
+     "gf": 5,
+     "ga": 1,
+     "res": "G"
+    },
+    {
      "date": "2026-11-23",
      "opp": "Corum",
      "venue": "H",
@@ -13071,14 +13079,6 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Konyaspor",
-     "venue": "A",
-     "gf": 0,
-     "ga": 0,
-     "res": "B"
     }
    ],
    "ic": {
@@ -13090,16 +13090,24 @@
     "ga": 9
    },
    "dis": {
-    "p": 5,
-    "g": 1,
+    "p": 6,
+    "g": 2,
     "b": 1,
     "m": 3,
-    "gf": 3,
-    "ga": 10
+    "gf": 8,
+    "ga": 11
    }
   },
   "T1|Corum": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Kocaelispor",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "M"
+    },
     {
      "date": "2026-11-23",
      "opp": "Buyuksehyr",
@@ -13139,23 +13147,15 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Gaziantep",
-     "venue": "A",
-     "gf": 3,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 5,
+    "p": 6,
     "g": 2,
     "b": 0,
-    "m": 3,
+    "m": 4,
     "gf": 6,
-    "ga": 9
+    "ga": 10
    },
    "dis": {
     "p": 7,
@@ -13168,6 +13168,14 @@
   },
   "T1|Erzurumspor": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Fenerbahce",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-22",
      "opp": "Goztep",
@@ -13207,14 +13215,6 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Alanyaspor",
-     "venue": "A",
-     "gf": 0,
-     "ga": 0,
-     "res": "B"
     }
    ],
    "ic": {
@@ -13226,16 +13226,24 @@
     "ga": 8
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 2,
-    "m": 3,
+    "m": 4,
     "gf": 5,
-    "ga": 10
+    "ga": 13
    }
   },
   "T1|Eyupspor": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Buyuksehyr",
+     "venue": "H",
+     "gf": 1,
+     "ga": 5,
+     "res": "M"
+    },
     {
      "date": "2026-11-22",
      "opp": "Trabzonspor",
@@ -13275,23 +13283,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-12",
-     "opp": "Goztep",
-     "venue": "H",
-     "gf": 0,
-     "ga": 4,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 0,
-    "m": 5,
-    "gf": 2,
-    "ga": 11
+    "m": 6,
+    "gf": 3,
+    "ga": 16
    },
    "dis": {
     "p": 6,
@@ -13304,6 +13304,14 @@
   },
   "T1|Fenerbahce": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Erzurumspor",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Kocaelispor",
@@ -13343,22 +13351,14 @@
      "gf": 3,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Rizespor",
-     "venue": "A",
-     "gf": 3,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 5,
-    "g": 3,
+    "p": 6,
+    "g": 4,
     "b": 0,
     "m": 2,
-    "gf": 17,
+    "gf": 20,
     "ga": 6
    },
    "dis": {
@@ -13441,6 +13441,14 @@
   "T1|Gaziantep": {
    "son": [
     {
+     "date": "2026-11-28",
+     "opp": "Amedspor",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
+    {
      "date": "2026-11-21",
      "opp": "Genclerbirligi",
      "venue": "A",
@@ -13479,23 +13487,15 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Corum",
-     "venue": "H",
-     "gf": 0,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 0,
     "b": 2,
-    "m": 4,
-    "gf": 3,
-    "ga": 11
+    "m": 5,
+    "gf": 4,
+    "ga": 13
    },
    "dis": {
     "p": 6,
@@ -13508,6 +13508,14 @@
   },
   "T1|Genclerbirligi": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Samsunspor",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-21",
      "opp": "Gaziantep",
@@ -13547,14 +13555,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Amedspor",
-     "venue": "H",
-     "gf": 2,
-     "ga": 2,
-     "res": "B"
     }
    ],
    "ic": {
@@ -13566,12 +13566,12 @@
     "ga": 7
    },
    "dis": {
-    "p": 5,
+    "p": 6,
     "g": 1,
     "b": 0,
-    "m": 4,
-    "gf": 1,
-    "ga": 14
+    "m": 5,
+    "gf": 2,
+    "ga": 17
    }
   },
   "T1|Goztep": {
@@ -13645,6 +13645,14 @@
   "T1|Kasimpasa": {
    "son": [
     {
+     "date": "2026-11-27",
+     "opp": "Rizespor",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "M"
+    },
+    {
      "date": "2026-11-22",
      "opp": "Alanyaspor",
      "venue": "H",
@@ -13683,14 +13691,6 @@
      "gf": 4,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-09",
-     "opp": "Galatasaray",
-     "venue": "A",
-     "gf": 1,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13702,16 +13702,24 @@
     "ga": 7
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 4,
     "b": 1,
-    "m": 1,
-    "gf": 8,
-    "ga": 5
+    "m": 2,
+    "gf": 10,
+    "ga": 8
    }
   },
   "T1|Kocaelispor": {
    "son": [
+    {
+     "date": "2026-11-29",
+     "opp": "Corum",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Fenerbahce",
@@ -13751,14 +13759,6 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Besiktas",
-     "venue": "A",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13770,16 +13770,24 @@
     "ga": 4
    },
    "dis": {
-    "p": 6,
-    "g": 3,
+    "p": 7,
+    "g": 4,
     "b": 0,
     "m": 3,
-    "gf": 7,
+    "gf": 8,
     "ga": 7
    }
   },
   "T1|Konyaspor": {
    "son": [
+    {
+     "date": "2026-11-27",
+     "opp": "Alanyaspor",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-22",
      "opp": "Besiktas",
@@ -13819,14 +13827,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-11",
-     "opp": "Buyuksehyr",
-     "venue": "H",
-     "gf": 0,
-     "ga": 0,
-     "res": "B"
     }
    ],
    "ic": {
@@ -13838,16 +13838,24 @@
     "ga": 11
    },
    "dis": {
-    "p": 5,
-    "g": 0,
+    "p": 6,
+    "g": 1,
     "b": 1,
     "m": 4,
-    "gf": 2,
-    "ga": 7
+    "gf": 4,
+    "ga": 8
    }
   },
   "T1|Rizespor": {
    "son": [
+    {
+     "date": "2026-11-27",
+     "opp": "Kasimpasa",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Amedspor",
@@ -13887,23 +13895,15 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Fenerbahce",
-     "venue": "H",
-     "gf": 0,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 5,
-    "g": 1,
+    "p": 6,
+    "g": 2,
     "b": 0,
     "m": 4,
-    "gf": 5,
-    "ga": 11
+    "gf": 8,
+    "ga": 13
    },
    "dis": {
     "p": 7,
@@ -13916,6 +13916,14 @@
   },
   "T1|Samsunspor": {
    "son": [
+    {
+     "date": "2026-11-28",
+     "opp": "Genclerbirligi",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-21",
      "opp": "Galatasaray",
@@ -13955,23 +13963,15 @@
      "gf": 1,
      "ga": 4,
      "res": "M"
-    },
-    {
-     "date": "2026-10-10",
-     "opp": "Trabzonspor",
-     "venue": "H",
-     "gf": 0,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 1,
+    "p": 7,
+    "g": 2,
     "b": 1,
     "m": 4,
-    "gf": 6,
-    "ga": 15
+    "gf": 9,
+    "ga": 16
    },
    "dis": {
     "p": 6,
@@ -21129,192 +21129,186 @@
    "kickoff": "2026-11-29T16:00Z"
   },
   "T1|2026-11-30|Besiktas|Galatasaray": {
-   "fetched_at": "2026-11-29T23:52Z",
+   "fetched_at": "2026-11-30T16:42Z",
    "kickoff": "2026-11-30T18:00Z",
    "home": [
     {
-     "title": "Galatasaray'a Derbi Öncesi Kötü Haber: Osimhen Kadroda Yok",
-     "source": "Gerçek Gündem",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjk4MmVoc3Q2MWhKS2lrZmdHZzA4cDhSUDJ2TXJ1dGp2b3p3a0paVDNkQ0xUZVJZbVpLWUgtOTRLdjdOaWQ1LXJEMUZMckw4ampWOWdmT3NxTzNhR3lncVZQUWJZWXBYVk5sRTFHTkRGNUY4bzVMMGNUMDVqcUtXV3dLRHd6TmxFYkRfZzYzMUtMN0NQUzBZNXhXeEtQUQ?oc=5",
-     "at": "2026-11-29T20:29Z",
-     "eksik": true
+     "title": "Osimhen Beşiktaş maçında ilk 11'de mi, yedek mi? Nijeryalı golcünün derbi öncesindeki son sağlık durumu",
+     "source": "Milli Gazete",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGhyNHZsT05POERESkRjRV9CMTJ5Y3d1bFZjYUo1QWVBSXI5Z0lUXzBmSjJjRmNHU0RGOEt3Ymx5OE1leWFOYWZZUHRRVU5yRl9yQ2pyZm1mQ1hSdUxVSm5KUGF5TGZWajBQSEktS19VZ0c4STNnelU5d2x1aUVENW1zQnMxQ09CSHRrRms0dnN4WWEyMEYwbXREdHNsVUIyVG9kdmdFUTJncnVoVVFkTW5DV3IyUFZhOFduak9VclpqNHc0Y19tSFBwYw?oc=5",
+     "at": "2026-11-30T15:39Z",
+     "eksik": false
     },
     {
-     "title": "Victor Osimhen Beşiktaş derbisinde oynayacak mı? Sakatlık ve kadro",
-     "source": "Haber Gündemim",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3lGZUFGWHZYRGFoMmJxbjlFM0tfN3g0T2VsdC04WGYzZWIwQnd6TTloY3AxRnVETzVCbWJQeUJxa0lWYjhvWWt1VmR3bmRkUVZtbjB6ZTJXcXNraHB1WTFabE54UUdnNVF4d1I5OXFTOG5kN0RNLWVxcjFaZjFhOVhSQ2RWc1puYnp5Sy1HbVhIcHN1dEpwV240VWxhekI4Smd2X2gzMnFHamEzV01ZcXZwekU?oc=5",
-     "at": "2026-11-29T16:12Z",
-     "eksik": true
-    },
-    {
-     "title": "Beşiktaş'ın yenecek kadro",
-     "source": "Sporx.com",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53eG85NHB3M19OLUgyU09RRnBrZGEzY3ZtYm1BZkJLQktpYUZNbFBXMGtxM2dZTVBLWFZXWjhyS1Z6d0dRbFZqZVNJZXBjXzFVT1pVRnFhUlk3SVZOeHFObnlUM1FSQlc0RVVsVHplZUZaQQ?oc=5",
-     "at": "2026-11-29T15:17Z",
+     "title": "Beşiktaş-Galatasaray maç kadrosu: Beşiktaş-Galatasaray maçı ilk 11'ler belli oldu mu?",
+     "source": "Haber32",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lrMDV1NmwzeFlCWVM2VWdRX0o3UTQ0XzVNaVh1bFFZWG1xMjdUNDFEbFJDeHE3MGNteHhsWi12LUxlZWp5R19sU05DMVEyYVBTYUp5YXlPS2hzZUlvV0gycXJNMlg1cXBMb00yaERISzRwWEVVdEdpV1UxSXB1Y0tIQy11WGF4SEdDeUJKdC13Z3c4cGdkRUpMZUxCczd1aVJ5TGZTaDloLXZETWc?oc=5",
+     "at": "2026-11-30T14:51Z",
      "eksik": false
     },
     {
      "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler",
      "source": "CNN Türk",
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
-     "at": "2026-11-29T14:55Z",
+     "at": "2026-11-30T14:48Z",
      "eksik": false
     },
     {
-     "title": "Beşiktaş-Galatasaray maç kadrosu ve muhtemel ilk 11'ler belli oldu! BJK-GS derbisi!",
-     "source": "AKŞAM",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnhYZU9uRHJUZng1S3ZDakZCUkIwVmxTeFZjRExPdE5QTHBPN2NndTJmNzlwd0Qwdk53YXV1LTFYdjJGbzhCckhtNXJPRkVyQzFYakE5NW5EWVM5T3U4Vm9USTZjVlYtbDFPMm9kcG12WjZqMGl1Q1FrYzRjYkVucEZYQ2lkU01vTXk0Rmx1bmpKRkwtWkE2OEs0RkxZWVptVkdHSXVVYWVRUjhEQlNV0gGyAUFVX3lxTE0zcU9CZTZWeWo0b0hldHJFVWU0bjRhdkR5ajdxQVltVkhaSEdYZFdvZXV4YllwRGJlQlA0azVZZ3o2dklLcWtPSXZ1YWppQW5GUm5mWkw1VHEtNDRVUnpxeWZXeDJjZk9IU09GSU12UGYtN0NuaFE5cnNMYXQ2aGF6ZzRmNjZnS0RzejB2M05nRjZfQjU0cnEtSnloaVEtTy1mQTZhOWM1LXhkelJOV0pJQVE?oc=5",
-     "at": "2026-11-29T14:37Z",
+     "title": "OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi",
+     "source": "CNN Türk",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnAwTUlBYjVFTDV6bDNnTEQtT3prdzl0ZkM1b0N2cTNoaHNpSVhaVzdYVVg5em8wemtvSFBZeXlOWFJDdUg4Rm5MQmlnX1ZIVE5ZREFqaGJrWkduOGpJLW9EUUlyMXl0SC00cGI4TVdILUZXZ05WZlF2RTN3bkVTVXpNd3ZIMXp0OGhxTGpNRGNKbVRpVU1FUkJLUzZvam53OG5zdEUzaUVPS2txMnR1dW5STlZsZ3NKOWo5QnB3V29hN19JQ3oyWjZOTzRSbWxPRE9uT21ORUFtdkxvc3M5RjQ3bWhiNE11QktZWHlwNA?oc=5",
+     "at": "2026-11-30T14:48Z",
      "eksik": false
+    },
+    {
+     "title": "Okan Buruk cezalı: Galatasaray'ı derbide kim yönetecek?",
+     "source": "Haberci TV",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUwyT3p4Vm1LaFpqX3VkNE8zTF9oNk43eE5RN2paWC0yZHM0TEZqcUlRWC1CZllqUHoxN1F3QlNCZF8tdWEyb1hQNUtMak9EWnNDbXVWX1VXQXE4aWdtV1FVNmQ3YThGNUs3bU5FVkNYdmlUWE11cDlpZm9tdV90NkE4RE1Lc0ZE?oc=5",
+     "at": "2026-11-30T14:44Z",
+     "eksik": true
     }
    ],
    "away": [
     {
-     "title": "Galatasaray'a derbi öncesi şok! Osimhen neden kadroda yok?",
-     "source": "Ege Telgraf",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMEtxT01rck1XYU1oUmNFS0RxY3NWeUdCX2ptQnVFak13VWZva3FTY0NxOG5rUFBhZDFHaG5weWF1QWZyZDA3UlY2TGFYYTdxNWVmNnlNZDREbTBQTHB1QW9yMjlPXzFIYzBUX2NrYzBNM2dMUTk0aVY3MjdkSkVTTWtucUVDSnZvMVE?oc=5",
-     "at": "2026-11-29T20:42Z",
-     "eksik": true
-    },
-    {
-     "title": "Galatasaray'a Derbi Öncesi Kötü Haber: Osimhen Kadroda Yok",
-     "source": "Gerçek Gündem",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjk4MmVoc3Q2MWhKS2lrZmdHZzA4cDhSUDJ2TXJ1dGp2b3p3a0paVDNkQ0xUZVJZbVpLWUgtOTRLdjdOaWQ1LXJEMUZMckw4ampWOWdmT3NxTzNhR3lncVZQUWJZWXBYVk5sRTFHTkRGNUY4bzVMMGNUMDVqcUtXV3dLRHd6TmxFYkRfZzYzMUtMN0NQUzBZNXhXeEtQUQ?oc=5",
-     "at": "2026-11-29T20:29Z",
-     "eksik": true
-    },
-    {
-     "title": "Osimhen derbide ilk 11'de mi, Galatasaray'ın eksikleri kimler? Okan Buruk'un kadro planı",
-     "source": "Milli Gazete",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTk9sNTd3OWJkazVqVTd1NUNfeUpkS3BZdS04ZThYQ2gwclFQWURDajZQU1JfR282VEhja2NCX2F3RWtxbGdTc0JDd2d3ajJuZlNMcXFNbGRCRDlOU1l6N19TMExMSGQtZHAwcm1HcE9ydWFld1NsVW1aMGFIeF91aW9saTg4WVN2c1NkdkxGQUp3N0gwMWZXcUpHR0NJenJqaDJYdS1UR1VpbjlVSjZjblVtNXE?oc=5",
-     "at": "2026-11-29T19:22Z",
+     "title": "Beşiktaş-Galatasaray maç kadrosu: Beşiktaş-Galatasaray maçı ilk 11'ler belli oldu mu?",
+     "source": "Haber32",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1lrMDV1NmwzeFlCWVM2VWdRX0o3UTQ0XzVNaVh1bFFZWG1xMjdUNDFEbFJDeHE3MGNteHhsWi12LUxlZWp5R19sU05DMVEyYVBTYUp5YXlPS2hzZUlvV0gycXJNMlg1cXBMb00yaERISzRwWEVVdEdpV1UxSXB1Y0tIQy11WGF4SEdDeUJKdC13Z3c4cGdkRUpMZUxCczd1aVJ5TGZTaDloLXZETWc?oc=5",
+     "at": "2026-11-30T14:51Z",
      "eksik": false
-    },
-    {
-     "title": "Victor Osimhen Beşiktaş derbisinde oynayacak mı? Sakatlık ve kadro",
-     "source": "Haber Gündemim",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3lGZUFGWHZYRGFoMmJxbjlFM0tfN3g0T2VsdC04WGYzZWIwQnd6TTloY3AxRnVETzVCbWJQeUJxa0lWYjhvWWt1VmR3bmRkUVZtbjB6ZTJXcXNraHB1WTFabE54UUdnNVF4d1I5OXFTOG5kN0RNLWVxcjFaZjFhOVhSQ2RWc1puYnp5Sy1HbVhIcHN1dEpwV240VWxhekI4Smd2X2gzMnFHamEzV01ZcXZwekU?oc=5",
-     "at": "2026-11-29T16:12Z",
-     "eksik": true
     },
     {
      "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler",
      "source": "CNN Türk",
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1puMGJyMlhYdGppNVlVcUYzMlJBb0xJR2pVaktIOTI0YnQ4eHVFSE1tamJUZFlLSWoyWnU4TTMyMm5HTENNb2VtYWRCWFMwODZFUTdQY1lXUmFfMFcxUnpsWjVldF8tdEtvdXlXTDBxeGVJeHFZZTN0NTQ2OGRUc0xRek12UGFDajhQS1lSRTRWNmhTanZZMnFHQU9YSTJHQkN1SzZQejBiLWNXcGJGSnpmNng5S1lRVGszZjlROUxGWFlkWmpLZl82aEJTcnF2S212eC01Zk1BQy1DdkVPVi1GcERqWFEydVI2b2txMHhGZ2E0Ums5SUNrZDBTY2hvWGc?oc=5",
-     "at": "2026-11-29T14:55Z",
+     "at": "2026-11-30T14:48Z",
+     "eksik": false
+    },
+    {
+     "title": "OSIMHEN BEŞİKTAŞ MAÇINDA OYNAYACAK MI? Victor Osimhen Derbide Oynayacak Mı? Beşiktaş Derbisinde Forma Giyebilecek Mi? Galatasaray'da Osimhen ve Sallai Mesaisi",
+     "source": "CNN Türk",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnAwTUlBYjVFTDV6bDNnTEQtT3prdzl0ZkM1b0N2cTNoaHNpSVhaVzdYVVg5em8wemtvSFBZeXlOWFJDdUg4Rm5MQmlnX1ZIVE5ZREFqaGJrWkduOGpJLW9EUUlyMXl0SC00cGI4TVdILUZXZ05WZlF2RTN3bkVTVXpNd3ZIMXp0OGhxTGpNRGNKbVRpVU1FUkJLUzZvam53OG5zdEUzaUVPS2txMnR1dW5STlZsZ3NKOWo5QnB3V29hN19JQ3oyWjZOTzRSbWxPRE9uT21ORUFtdkxvc3M5RjQ3bWhiNE11QktZWHlwNA?oc=5",
+     "at": "2026-11-30T14:48Z",
+     "eksik": false
+    },
+    {
+     "title": "Okan Buruk cezalı: Galatasaray'ı derbide kim yönetecek?",
+     "source": "Haberci TV",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUwyT3p4Vm1LaFpqX3VkNE8zTF9oNk43eE5RN2paWC0yZHM0TEZqcUlRWC1CZllqUHoxN1F3QlNCZF8tdWEyb1hQNUtMak9EWnNDbXVWX1VXQXE4aWdtV1FVNmQ3YThGNUs3bU5FVkNYdmlUWE11cDlpZm9tdV90NkE4RE1Lc0ZE?oc=5",
+     "at": "2026-11-30T14:44Z",
+     "eksik": true
+    },
+    {
+     "title": "Dolmabahçe'de dev derbiye geri sayım! Beşiktaş tam kadro, Galatasaray'da kritik eksikler",
+     "source": "A Haber",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOFVaVmZtLW12Q2dxVm5MM0wzREFXVjdvbF9tN3l5WEVFMlEwVUgwd0R4MlkwODFwRDU2NXJTUXdqcFpiTmZLRXZPS29JT3duNWNVRkdPTUsxUmR6TmRXT0N0WmhWaWRaeWt1RGpxdFk1OFFoMTNXNVR5a3VaSkptdHNpMkJic3VDZEJwaWhETmExWWNJd1loRC1sUGdxOF9HeGEyNGxSeW9FZHpiVmZiVTF6S3RIUUF5UEdDSGtxNzJib1ZkTk9HYm00MA?oc=5",
+     "at": "2026-11-30T14:42Z",
      "eksik": false
     }
    ],
    "ai": {
-    "at": "2026-11-29T22:13Z",
-    "away": {
-     "eksikler": [
-      {
-       "neden": "sakat",
-       "onem": "kilit",
-       "oyuncu": "Victor Osimhen"
-      }
-     ],
-     "ozet": "Galatasaray'da derbi öncesi en büyük eksik, sakatlığı nedeniyle kadroda yer almayan yıldız golcü Victor Osimhen."
-    },
-    "hash": "7924cedaf2b3",
     "home": {
      "eksikler": [],
-     "ozet": "Beşiktaş'ta derbi öncesi resmi olarak açıklanan önemli bir eksik bulunmuyor."
+     "ozet": "Beşiktaş bu derbi öncesinde tam kadro olarak sahaya çıkmaya hazırlanıyor, takımda önemli bir eksik bulunmuyor."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)"
+    "away": {
+     "eksikler": [],
+     "ozet": "Galatasaray cephesinde maç kadrosunu etkileyecek resmi olarak açıklanmış net bir eksik oyuncu bilgisi yer almıyor."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)",
+    "at": "2026-11-30T16:42Z",
+    "hash": "3ac090756ea2"
    }
   },
   "T1|2026-11-30|Goztep|Trabzonspor": {
-   "fetched_at": "2026-11-29T23:52Z",
-   "kickoff": "2026-11-30T16:00Z",
-   "home": [
-    {
-     "title": "İzmir’de ambulans şoförünü darbeden şüpheli yakalandı",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMjU4aHFiWjlsWEpiUUdOdXdvS2hseVVLb1Y2YUxpTEJ3VnIzemVlOXB0Qm1odjJJYUhHYVpRRjJrNk9OVGxyMDlqZW1qaEhqUXROYW82d3dpS2c4Tk10dlVBQXJ6QXZ2aGQ0SGFDTnlOeEVYOV85bjVBcGVEckdMd2dBc21uVUlJWTRPMFV1aWV4Zw?oc=5",
-     "at": "2026-11-29T21:03Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe, Trabzonspor maçı hazırlıklarını tamamladı",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0V2b21oclU4d29mM2tQU2xDY2gtcHRXdUpfd0VPOFVXZXEzTzg4eHo5YjlOdEVCbk53dC02eDJlQWVHelhJOEFrbV9JVTZ6OWNHZlA4ODRPbXhNLU5BQlUtLWZxaG9RbDI0Y1lfU20xeC05WTQwU0w0bEtyOXBackFPZU9QWThxZkRidA?oc=5",
-     "at": "2026-11-29T20:26Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe, Trabzonspor maçına hazır",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15MzRjRDNaV282NDZ5MVlNRUxZdzlQWUtzU09zbkNZQm9LX2gzZ0w3TkZEbVhQNEhwUkhLWndZZ19ZZEZJdnRvZzRIOWdPT3JsTHR0c2U1Z2JUdlZiYVlKZFhhUl9CM095RUEtNXc0NHJyTGRWQ1E?oc=5",
-     "at": "2026-11-29T20:26Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor’da Göztepe Maçı Öncesi Kart Alarmı: İki Yıldız Sınırda, Nwaiwu Dönüyor!",
-     "source": "Günebakış Gazetesi Trabzon",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeENTQS1XQlBZTU92YzJUcjNQTEVwaXZ2akx4UkYxbE1jUVF3TTdnZDlKcTdiQmdzMGhxR3dCOXpKMFdmR0NFcm90SGE1MVNZQ2x2ZklmdmtXWGlWcE1Wa3gzYnhoZ2lkQVp2VkhnQnB6QWZPX2pMcjdCNjY3U1JMSlZzYmdaVlN1LUNLaXMxd0FkdTYxc2FyTmZZRFRKQkxiMnpxZzNZb0JFaG9SRWt1Y3M4SW4yYTA2MWpob1VB0gG-AUFVX3lxTE14Q1NBLVdCUFlNT3ZjMlRyM1BMRXBpdnZqTHhSRjFsTWNRUXdNN2dkOUpxN2JCZ3MwaHFHd0I5ekowV2ZHQ0Vyb3RIYTUxU1lDbHZmSWZ2a1dYaVZwTVZreDNieGhnaWRBWnZWSGdCcHpBZk9fakxyN0I2NjdTUkxKVnNiZ1pWU3UtQ0tpczF3QWR1NjFzYXJOZllEVEpCTGIyenFnM1lvQkVob1JFa3VjczhJbjJhMDYxamhvVUE?oc=5",
-     "at": "2026-11-29T19:25Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı",
-     "source": "Haber Gündemim",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGRjLUU1WUl1VEtBWjJMYmJaT1hKUjFoQ3RMWWdzbmE4QUJKUjZKNDh5VFBRVEt3V3hnb1ViVlpSaTNMN2N4VkZ4dG9kSDUxQmFtcGNtdWltcE5vVWI0Znh4Ny1haTY2RTFrNHU0ck8wbkMtZGd1X0VLTzcxNDB3SmxleHI3ZlB0Snk0OW5SWV9XRVlpampmLXpRNlNTMl95d1dldHBiSUk?oc=5",
-     "at": "2026-11-29T17:23Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "Süper Lig ekibinden Trabzonspor’a transfer kancası! İki yıldız için harekete geçtiler",
-     "source": "Kuzey Ekspres",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeEhzb0dUWWZReDh2VDFRcGdEdHU1NXdrWXUwV3BDY3FoVV9WWjFSLTFEOVRWU01LclQ1TmpkOXgzUzFwTmZxakdvYXNNQmpBSExYUFNObmh2aEFxcjdrLTlJY1pHbGpPdWc4cFdnSW85eE83REtseGtqTll2SFJQRFF3TzJXZ0RiSENxQm4zZXFSTVF3SzZKZXE0bEoyb2ltWk1qSkN2b1pLWEZzQ1JJcXoxQm1fYV81UFhhd3FPbjA0UjJGdzcyYnhR?oc=5",
-     "at": "2026-11-29T20:35Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı",
-     "source": "Haber Gündemim",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGRjLUU1WUl1VEtBWjJMYmJaT1hKUjFoQ3RMWWdzbmE4QUJKUjZKNDh5VFBRVEt3V3hnb1ViVlpSaTNMN2N4VkZ4dG9kSDUxQmFtcGNtdWltcE5vVWI0Znh4Ny1haTY2RTFrNHU0ck8wbkMtZGd1X0VLTzcxNDB3SmxleHI3ZlB0Snk0OW5SWV9XRVlpampmLXpRNlNTMl95d1dldHBiSUk?oc=5",
-     "at": "2026-11-29T17:23Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor İzmir'e hareket etti: Malinovskyi kadroya döndü, birkaç isim sakat",
-     "source": "Aksiyon.com.TR",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUhkTjdEWE40anlKbzQ1Tm5QbnozeUJWVGUtakFDWEhRVms1VlpMVkttcFdWOERuUGY2bFVCVkdUcG51MmtjNzl0OWFCLWNzTnZfZUtEMTE2OE41bVh4YTA0THJCeTdnUjhvRUI5SFM5UGMtc0YtcTJKWFRYTlFSSUFOcXB5SXotZG1xRy1VRkdRd1l6UFhGTjhIblNuN3hXeHZ1UWhEQUhnZHdlNDhzcFNvU2PSAbQBQVVfeXFMTlFIZE43RFhONGp5Sm80NU5uUG56M3lCVlRlLWpBQ1hIUVZrNVZaTFZLbXBXVjhEblBmNmxVQlZHVHBudTJrYzc5dDlhQi1jc052X2VLRDExNjhONW1YeGEwNExyQnk3Z1I4b0VCOUhTOVBjLXNGLXEySlhUWE5RUklBTnFweUl6LWRtcUctVUZHUXdZelBYRk44SG5Tbjd4V3h2dVFoREFIZ2R3ZTQ4c3BTb1Nj?oc=5",
-     "at": "2026-11-29T13:00Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor Göztepe maçı için İzmir'e gitti: Malinovskyi kadroda",
-     "source": "Haber Kenti",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVRvRXdBZ3MyTFRxRHNFbHJuMjJNMFJKcjA3UzR4Zm1hR2ROTlA5UUZFU2FXUHFkWXU5SXAxdF9hd2d5akhvVm9nWndmNFlIdVpBdFptZlJYVU9sS2YwQUhmUS1CMjR4LTFaOHhQck4wODFNSVlSczFWdlRadTFjLW9pblB3cWdNU1laLWRXZW1sR28?oc=5",
-     "at": "2026-11-29T13:00Z",
-     "eksik": false
-    },
-    {
-     "title": "Süper Lig'de kritik randevu: Dev maç kapıda",
-     "source": "Yirmidort.tv",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObHN0NnlZckdmSFA2V2hodEVlZGs5bUNXNER3cXFmRHZsWnQzbmNyZFRwVTNKaDRGM0tCTnZpU1dQUTJnWjg1RE9KM3pZRm92OURQdEk2S2hIVnlaVWplVnhiNTdpODVrWkNvMlhLeE9jLUJNNXNBcnIwcXljc1hMRWUtMTQ?oc=5",
-     "at": "2026-11-29T11:30Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Göztepe'de Trabzonspor maçı öncesinde resmi açıklamalara göre önemli bir eksik bulunmuyor, takım hazırlıklarını tamamladı."
-    },
+    "at": "2026-11-29T23:52Z",
     "away": {
      "eksikler": [],
      "ozet": "Trabzonspor'da Malinovskyi kadroya dönerken, İzmir'e giden 22 kişilik kafilede eksik oyuncularla ilgili güncel bir sakatlık veya ceza raporu yer almadı."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-11-29T23:52Z",
-    "hash": "c448d7bed646"
-   }
+    "hash": "c448d7bed646",
+    "home": {
+     "eksikler": [],
+     "ozet": "Göztepe'de Trabzonspor maçı öncesinde resmi açıklamalara göre önemli bir eksik bulunmuyor, takım hazırlıklarını tamamladı."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-11-29T20:35Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeEhzb0dUWWZReDh2VDFRcGdEdHU1NXdrWXUwV3BDY3FoVV9WWjFSLTFEOVRWU01LclQ1TmpkOXgzUzFwTmZxakdvYXNNQmpBSExYUFNObmh2aEFxcjdrLTlJY1pHbGpPdWc4cFdnSW85eE83REtseGtqTll2SFJQRFF3TzJXZ0RiSENxQm4zZXFSTVF3SzZKZXE0bEoyb2ltWk1qSkN2b1pLWEZzQ1JJcXoxQm1fYV81UFhhd3FPbjA0UjJGdzcyYnhR?oc=5",
+     "source": "Kuzey Ekspres",
+     "title": "Süper Lig ekibinden Trabzonspor’a transfer kancası! İki yıldız için harekete geçtiler"
+    },
+    {
+     "at": "2026-11-29T17:23Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGRjLUU1WUl1VEtBWjJMYmJaT1hKUjFoQ3RMWWdzbmE4QUJKUjZKNDh5VFBRVEt3V3hnb1ViVlpSaTNMN2N4VkZ4dG9kSDUxQmFtcGNtdWltcE5vVWI0Znh4Ny1haTY2RTFrNHU0ck8wbkMtZGd1X0VLTzcxNDB3SmxleHI3ZlB0Snk0OW5SWV9XRVlpampmLXpRNlNTMl95d1dldHBiSUk?oc=5",
+     "source": "Haber Gündemim",
+     "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı"
+    },
+    {
+     "at": "2026-11-29T13:00Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUhkTjdEWE40anlKbzQ1Tm5QbnozeUJWVGUtakFDWEhRVms1VlpMVkttcFdWOERuUGY2bFVCVkdUcG51MmtjNzl0OWFCLWNzTnZfZUtEMTE2OE41bVh4YTA0THJCeTdnUjhvRUI5SFM5UGMtc0YtcTJKWFRYTlFSSUFOcXB5SXotZG1xRy1VRkdRd1l6UFhGTjhIblNuN3hXeHZ1UWhEQUhnZHdlNDhzcFNvU2PSAbQBQVVfeXFMTlFIZE43RFhONGp5Sm80NU5uUG56M3lCVlRlLWpBQ1hIUVZrNVZaTFZLbXBXVjhEblBmNmxVQlZHVHBudTJrYzc5dDlhQi1jc052X2VLRDExNjhONW1YeGEwNExyQnk3Z1I4b0VCOUhTOVBjLXNGLXEySlhUWE5RUklBTnFweUl6LWRtcUctVUZHUXdZelBYRk44SG5Tbjd4V3h2dVFoREFIZ2R3ZTQ4c3BTb1Nj?oc=5",
+     "source": "Aksiyon.com.TR",
+     "title": "Trabzonspor İzmir'e hareket etti: Malinovskyi kadroya döndü, birkaç isim sakat"
+    },
+    {
+     "at": "2026-11-29T13:00Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVRvRXdBZ3MyTFRxRHNFbHJuMjJNMFJKcjA3UzR4Zm1hR2ROTlA5UUZFU2FXUHFkWXU5SXAxdF9hd2d5akhvVm9nWndmNFlIdVpBdFptZlJYVU9sS2YwQUhmUS1CMjR4LTFaOHhQck4wODFNSVlSczFWdlRadTFjLW9pblB3cWdNU1laLWRXZW1sR28?oc=5",
+     "source": "Haber Kenti",
+     "title": "Trabzonspor Göztepe maçı için İzmir'e gitti: Malinovskyi kadroda"
+    },
+    {
+     "at": "2026-11-29T11:30Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObHN0NnlZckdmSFA2V2hodEVlZGs5bUNXNER3cXFmRHZsWnQzbmNyZFRwVTNKaDRGM0tCTnZpU1dQUTJnWjg1RE9KM3pZRm92OURQdEk2S2hIVnlaVWplVnhiNTdpODVrWkNvMlhLeE9jLUJNNXNBcnIwcXljc1hMRWUtMTQ?oc=5",
+     "source": "Yirmidort.tv",
+     "title": "Süper Lig'de kritik randevu: Dev maç kapıda"
+    }
+   ],
+   "fetched_at": "2026-11-29T23:52Z",
+   "home": [
+    {
+     "at": "2026-11-29T21:03Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMjU4aHFiWjlsWEpiUUdOdXdvS2hseVVLb1Y2YUxpTEJ3VnIzemVlOXB0Qm1odjJJYUhHYVpRRjJrNk9OVGxyMDlqZW1qaEhqUXROYW82d3dpS2c4Tk10dlVBQXJ6QXZ2aGQ0SGFDTnlOeEVYOV85bjVBcGVEckdMd2dBc21uVUlJWTRPMFV1aWV4Zw?oc=5",
+     "source": "Canlı Gaste",
+     "title": "İzmir’de ambulans şoförünü darbeden şüpheli yakalandı"
+    },
+    {
+     "at": "2026-11-29T20:26Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0V2b21oclU4d29mM2tQU2xDY2gtcHRXdUpfd0VPOFVXZXEzTzg4eHo5YjlOdEVCbk53dC02eDJlQWVHelhJOEFrbV9JVTZ6OWNHZlA4ODRPbXhNLU5BQlUtLWZxaG9RbDI0Y1lfU20xeC05WTQwU0w0bEtyOXBackFPZU9QWThxZkRidA?oc=5",
+     "source": "Canlı Gaste",
+     "title": "Göztepe, Trabzonspor maçı hazırlıklarını tamamladı"
+    },
+    {
+     "at": "2026-11-29T20:26Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15MzRjRDNaV282NDZ5MVlNRUxZdzlQWUtzU09zbkNZQm9LX2gzZ0w3TkZEbVhQNEhwUkhLWndZZ19ZZEZJdnRvZzRIOWdPT3JsTHR0c2U1Z2JUdlZiYVlKZFhhUl9CM095RUEtNXc0NHJyTGRWQ1E?oc=5",
+     "source": "Canlı Gaste",
+     "title": "Göztepe, Trabzonspor maçına hazır"
+    },
+    {
+     "at": "2026-11-29T19:25Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeENTQS1XQlBZTU92YzJUcjNQTEVwaXZ2akx4UkYxbE1jUVF3TTdnZDlKcTdiQmdzMGhxR3dCOXpKMFdmR0NFcm90SGE1MVNZQ2x2ZklmdmtXWGlWcE1Wa3gzYnhoZ2lkQVp2VkhnQnB6QWZPX2pMcjdCNjY3U1JMSlZzYmdaVlN1LUNLaXMxd0FkdTYxc2FyTmZZRFRKQkxiMnpxZzNZb0JFaG9SRWt1Y3M4SW4yYTA2MWpob1VB0gG-AUFVX3lxTE14Q1NBLVdCUFlNT3ZjMlRyM1BMRXBpdnZqTHhSRjFsTWNRUXdNN2dkOUpxN2JCZ3MwaHFHd0I5ekowV2ZHQ0Vyb3RIYTUxU1lDbHZmSWZ2a1dYaVZwTVZreDNieGhnaWRBWnZWSGdCcHpBZk9fakxyN0I2NjdTUkxKVnNiZ1pWU3UtQ0tpczF3QWR1NjFzYXJOZllEVEpCTGIyenFnM1lvQkVob1JFa3VjczhJbjJhMDYxamhvVUE?oc=5",
+     "source": "Günebakış Gazetesi Trabzon",
+     "title": "Trabzonspor’da Göztepe Maçı Öncesi Kart Alarmı: İki Yıldız Sınırda, Nwaiwu Dönüyor!"
+    },
+    {
+     "at": "2026-11-29T17:23Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGRjLUU1WUl1VEtBWjJMYmJaT1hKUjFoQ3RMWWdzbmE4QUJKUjZKNDh5VFBRVEt3V3hnb1ViVlpSaTNMN2N4VkZ4dG9kSDUxQmFtcGNtdWltcE5vVWI0Znh4Ny1haTY2RTFrNHU0ck8wbkMtZGd1X0VLTzcxNDB3SmxleHI3ZlB0Snk0OW5SWV9XRVlpampmLXpRNlNTMl95d1dldHBiSUk?oc=5",
+     "source": "Haber Gündemim",
+     "title": "Göztepe maçına giden Trabzonspor İzmir'de: 22 kişilik kadro açıklandı"
+    }
+   ],
+   "kickoff": "2026-11-30T16:00Z"
   }
  },
  "coupon_types": {
@@ -21324,14 +21318,14 @@
  },
  "coupon_stats": {
   "dusuk": {
-   "n": 17,
-   "won": 9,
-   "net": -4.79
+   "n": 18,
+   "won": 10,
+   "net": -4.6
   },
   "orta": {
-   "n": 11,
-   "won": 4,
-   "net": -1.75
+   "n": 12,
+   "won": 5,
+   "net": -0.28
   },
   "riskli": {
    "n": 17,
@@ -21430,7 +21424,7 @@
      "market": "CS",
      "prob": 0.9386,
      "odds": 1.02,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -21452,7 +21446,7 @@
      "market": "CS",
      "prob": 0.8495,
      "odds": 1.08,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -21474,7 +21468,7 @@
      "market": "CS",
      "prob": 0.9307,
      "odds": 1.01,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -21482,7 +21476,7 @@
    "id": "dusuk-202611281359",
    "type": "dusuk",
    "created_at": "2026-11-28T13:59Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 1.19,
    "prob": 0.7175,
@@ -21507,7 +21501,7 @@
      "market": "CS",
      "prob": 0.8652,
      "odds": 1.07,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -21518,7 +21512,7 @@
      "market": "CS",
      "prob": 0.9397,
      "odds": 1.01,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -23377,7 +23371,7 @@
      "market": "1X2",
      "prob": 0.8135,
      "odds": 1.22,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -23410,7 +23404,7 @@
      "market": "1X2",
      "prob": 0.6644,
      "odds": 1.43,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -23421,7 +23415,7 @@
      "market": "1X2",
      "prob": 0.7952,
      "odds": 1.23,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -23440,7 +23434,7 @@
    "id": "orta-202611281359",
    "type": "orta",
    "created_at": "2026-11-28T13:59Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 2.47,
    "prob": 0.3824,
@@ -23465,7 +23459,7 @@
      "market": "1X2",
      "prob": 0.6915,
      "odds": 1.39,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -23476,7 +23470,7 @@
      "market": "1X2",
      "prob": 0.8162,
      "odds": 1.21,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -24598,7 +24592,7 @@
      "market": "1X2",
      "prob": 0.5094,
      "odds": 1.88,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
@@ -24708,7 +24702,7 @@
      "market": "1X2",
      "prob": 0.5281,
      "odds": 1.85,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -24763,7 +24757,7 @@
      "market": "1X2",
      "prob": 0.5246,
      "odds": 1.9,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -24774,7 +24768,7 @@
      "market": "1X2",
      "prob": 0.5362,
      "odds": 1.83,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
