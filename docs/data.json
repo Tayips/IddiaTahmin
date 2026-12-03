@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-03T04:45Z",
+ "updated_at": "2026-12-03T12:14Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
   "E0": "Premier Lig"
  },
  "data_through": {
-  "E0": "2026-11-29",
+  "E0": "2026-12-02",
   "T1": "2026-11-30"
  },
  "stats": {
@@ -11508,9 +11508,9 @@
    "mk_h": 0.6032,
    "mk_d": 0.2118,
    "mk_a": 0.185,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.63,
+   "close_d": 4.29,
+   "close_a": 4.65
   },
   {
    "league": "E0",
@@ -11556,9 +11556,9 @@
    "mk_h": 0.2377,
    "mk_d": 0.2703,
    "mk_a": 0.4919,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 4.31,
+   "close_d": 3.57,
+   "close_a": 1.82
   },
   {
    "league": "E0",
@@ -11604,9 +11604,9 @@
    "mk_h": 0.7511,
    "mk_d": 0.162,
    "mk_a": 0.087,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.31,
+   "close_d": 5.51,
+   "close_a": 8.93
   },
   {
    "league": "E0",
@@ -11652,9 +11652,9 @@
    "mk_h": 0.5875,
    "mk_d": 0.226,
    "mk_a": 0.1865,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.53,
+   "close_d": 4.37,
+   "close_a": 5.58
   },
   {
    "league": "E0",
@@ -11700,9 +11700,9 @@
    "mk_h": 0.4945,
    "mk_d": 0.2578,
    "mk_a": 0.2477,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.88,
+   "close_d": 3.67,
+   "close_a": 3.9
   },
   {
    "league": "E0",
@@ -11748,9 +11748,9 @@
    "mk_h": 0.4498,
    "mk_d": 0.2637,
    "mk_a": 0.2865,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.38,
+   "close_d": 3.45,
+   "close_a": 2.86
   },
   {
    "league": "E0",
@@ -11796,9 +11796,9 @@
    "mk_h": 0.2463,
    "mk_d": 0.2584,
    "mk_a": 0.4953,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.55,
+   "close_d": 3.57,
+   "close_a": 2.01
   },
   {
    "league": "E0",
@@ -11844,9 +11844,9 @@
    "mk_h": 0.4029,
    "mk_d": 0.2518,
    "mk_a": 0.3453,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.34,
+   "close_d": 3.71,
+   "close_a": 2.75
   },
   {
    "league": "E0",
@@ -11855,21 +11855,21 @@
    "away": "Fulham",
    "season": "2627",
    "kickoff": "2026-12-03T20:00Z",
-   "p_h": 0.5733,
-   "p_d": 0.2482,
-   "p_a": 0.1784,
+   "p_h": 0.5656,
+   "p_d": 0.2543,
+   "p_a": 0.1801,
    "pick": "H",
-   "odds_h": 1.71,
-   "odds_d": 3.79,
-   "odds_a": 4.5,
+   "odds_h": 1.76,
+   "odds_d": 3.74,
+   "odds_a": 4.62,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-03T04:45Z",
-   "p_o25": 0.5587,
-   "p_kg": 0.5515,
-   "odds_o25": 1.73,
-   "odds_u25": 2.03,
-   "odds_src": "fikstur",
-   "data_through": "2026-11-29",
+   "predicted_at": "2026-12-03T12:14Z",
+   "p_o25": 0.5204,
+   "p_kg": 0.5283,
+   "odds_o25": 1.88,
+   "odds_u25": 1.93,
+   "odds_src": "canli",
+   "data_through": "2026-12-02",
    "features": "f3-12lig",
    "f_elo": 80.0,
    "f_h_gf": 1.31,
@@ -11889,9 +11889,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.5573,
-   "mk_d": 0.2418,
-   "mk_a": 0.2009,
+   "mk_h": 0.5481,
+   "mk_d": 0.2511,
+   "mk_a": 0.2008,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -11900,6 +11900,14 @@
  "teams": {
   "E0|Arsenal": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Brentford",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Man City",
@@ -11939,14 +11947,6 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Nott'm Forest",
-     "venue": "A",
-     "gf": 1,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -11958,16 +11958,24 @@
     "ga": 4
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 4,
-    "b": 1,
+    "b": 2,
     "m": 1,
-    "gf": 7,
-    "ga": 5
+    "gf": 8,
+    "ga": 6
    }
   },
   "E0|Aston Villa": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Everton",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-28",
      "opp": "Ipswich",
@@ -12007,23 +12015,15 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Newcastle",
-     "venue": "A",
-     "gf": 1,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 1,
+    "p": 7,
+    "g": 2,
     "b": 3,
     "m": 2,
-    "gf": 6,
-    "ga": 7
+    "gf": 8,
+    "ga": 8
    },
    "dis": {
     "p": 6,
@@ -12036,6 +12036,14 @@
   },
   "E0|Bournemouth": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Brighton",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Fulham",
@@ -12075,20 +12083,12 @@
      "gf": 3,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Sunderland",
-     "venue": "H",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 3,
-    "b": 2,
+    "b": 3,
     "m": 1,
     "gf": 9,
     "ga": 4
@@ -12104,6 +12104,14 @@
   },
   "E0|Brentford": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Arsenal",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-28",
      "opp": "Man United",
@@ -12143,23 +12151,15 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Liverpool",
-     "venue": "H",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 4,
-    "b": 1,
+    "b": 2,
     "m": 1,
-    "gf": 14,
-    "ga": 3
+    "gf": 15,
+    "ga": 4
    },
    "dis": {
     "p": 6,
@@ -12172,6 +12172,14 @@
   },
   "E0|Brighton": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Bournemouth",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Newcastle",
@@ -12211,14 +12219,6 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Crystal Palace",
-     "venue": "H",
-     "gf": 5,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -12230,9 +12230,9 @@
     "ga": 2
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 3,
-    "b": 0,
+    "b": 1,
     "m": 3,
     "gf": 11,
     "ga": 8
@@ -12240,6 +12240,14 @@
   },
   "E0|Chelsea": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Crystal Palace",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-27",
      "opp": "Nott'm Forest",
@@ -12279,23 +12287,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Everton",
-     "venue": "A",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 3,
+    "p": 7,
+    "g": 4,
     "b": 1,
     "m": 2,
-    "gf": 14,
-    "ga": 12
+    "gf": 16,
+    "ga": 13
    },
    "dis": {
     "p": 6,
@@ -12308,6 +12308,14 @@
   },
   "E0|Coventry": {
    "son": [
+    {
+     "date": "2026-12-01",
+     "opp": "Ipswich",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-28",
      "opp": "Leeds",
@@ -12347,22 +12355,14 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-19",
-     "opp": "Tottenham",
-     "venue": "A",
-     "gf": 1,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 3,
+    "p": 7,
+    "g": 4,
     "b": 0,
     "m": 3,
-    "gf": 10,
+    "gf": 12,
     "ga": 11
    },
    "dis": {
@@ -12376,6 +12376,14 @@
   },
   "E0|Crystal Palace": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Chelsea",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-29",
      "opp": "Hull",
@@ -12415,14 +12423,6 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Brighton",
-     "venue": "A",
-     "gf": 0,
-     "ga": 5,
-     "res": "M"
     }
    ],
    "ic": {
@@ -12434,16 +12434,24 @@
     "ga": 16
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 1,
-    "m": 4,
-    "gf": 5,
-    "ga": 14
+    "m": 5,
+    "gf": 6,
+    "ga": 16
    }
   },
   "E0|Everton": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Aston Villa",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-29",
      "opp": "Liverpool",
@@ -12483,14 +12491,6 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Chelsea",
-     "venue": "H",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -12502,12 +12502,12 @@
     "ga": 6
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 3,
-    "m": 2,
-    "gf": 4,
-    "ga": 9
+    "m": 3,
+    "gf": 5,
+    "ga": 11
    }
   },
   "E0|Fulham": {
@@ -12581,6 +12581,14 @@
   "E0|Hull": {
    "son": [
     {
+     "date": "2026-12-02",
+     "opp": "Nott'm Forest",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
+    {
      "date": "2026-11-29",
      "opp": "Crystal Palace",
      "venue": "A",
@@ -12619,23 +12627,15 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Fulham",
-     "venue": "A",
-     "gf": 0,
-     "ga": 1,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 2,
-    "b": 4,
+    "b": 5,
     "m": 0,
-    "gf": 9,
-    "ga": 5
+    "gf": 10,
+    "ga": 6
    },
    "dis": {
     "p": 6,
@@ -12648,6 +12648,14 @@
   },
   "E0|Ipswich": {
    "son": [
+    {
+     "date": "2026-12-01",
+     "opp": "Coventry",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-28",
      "opp": "Aston Villa",
@@ -12687,14 +12695,6 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Man City",
-     "venue": "A",
-     "gf": 2,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
@@ -12706,16 +12706,24 @@
     "ga": 9
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 1,
-    "m": 4,
+    "m": 5,
     "gf": 9,
-    "ga": 15
+    "ga": 17
    }
   },
   "E0|Leeds": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Man City",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-28",
      "opp": "Coventry",
@@ -12755,14 +12763,6 @@
      "gf": 0,
      "ga": 0,
      "res": "B"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Man United",
-     "venue": "H",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
@@ -12774,16 +12774,24 @@
     "ga": 3
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 2,
     "b": 2,
-    "m": 2,
+    "m": 3,
     "gf": 7,
-    "ga": 6
+    "ga": 8
    }
   },
   "E0|Liverpool": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Sunderland",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-29",
      "opp": "Everton",
@@ -12823,23 +12831,15 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Brentford",
-     "venue": "A",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 2,
+    "p": 7,
+    "g": 3,
     "b": 2,
     "m": 2,
-    "gf": 8,
-    "ga": 6
+    "gf": 10,
+    "ga": 7
    },
    "dis": {
     "p": 6,
@@ -12852,6 +12852,14 @@
   },
   "E0|Man City": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Leeds",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-29",
      "opp": "Arsenal",
@@ -12891,22 +12899,14 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Ipswich",
-     "venue": "H",
-     "gf": 3,
-     "ga": 2,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 4,
+    "p": 7,
+    "g": 5,
     "b": 1,
     "m": 1,
-    "gf": 12,
+    "gf": 14,
     "ga": 8
    },
    "dis": {
@@ -12920,6 +12920,14 @@
   },
   "E0|Man United": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Newcastle",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-28",
      "opp": "Brentford",
@@ -12959,14 +12967,6 @@
      "gf": 0,
      "ga": 3,
      "res": "M"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Leeds",
-     "venue": "A",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
@@ -12978,16 +12978,24 @@
     "ga": 15
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 0,
     "b": 3,
-    "m": 3,
-    "gf": 4,
-    "ga": 12
+    "m": 4,
+    "gf": 5,
+    "ga": 14
    }
   },
   "E0|Newcastle": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Man United",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-11-29",
      "opp": "Brighton",
@@ -13027,23 +13035,15 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Aston Villa",
-     "venue": "H",
-     "gf": 0,
-     "ga": 1,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 1,
+    "p": 7,
+    "g": 2,
     "b": 3,
     "m": 2,
-    "gf": 8,
-    "ga": 9
+    "gf": 10,
+    "ga": 10
    },
    "dis": {
     "p": 6,
@@ -13056,6 +13056,14 @@
   },
   "E0|Nott'm Forest": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Hull",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-27",
      "opp": "Chelsea",
@@ -13095,14 +13103,6 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Arsenal",
-     "venue": "H",
-     "gf": 0,
-     "ga": 1,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13114,16 +13114,24 @@
     "ga": 6
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
-    "b": 2,
+    "b": 3,
     "m": 3,
-    "gf": 6,
-    "ga": 11
+    "gf": 7,
+    "ga": 12
    }
   },
   "E0|Sunderland": {
    "son": [
+    {
+     "date": "2026-12-02",
+     "opp": "Liverpool",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-29",
      "opp": "Tottenham",
@@ -13163,14 +13171,6 @@
      "gf": 0,
      "ga": 0,
      "res": "B"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Bournemouth",
-     "venue": "A",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13182,12 +13182,12 @@
     "ga": 6
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 0,
     "b": 2,
-    "m": 4,
-    "gf": 6,
-    "ga": 13
+    "m": 5,
+    "gf": 7,
+    "ga": 15
    }
   },
   "E0|Tottenham": {
@@ -19070,105 +19070,94 @@
    "kickoff": "2026-12-02T20:15Z"
   },
   "E0|2026-12-03|Tottenham|Fulham": {
-   "fetched_at": "2026-12-03T04:45Z",
+   "fetched_at": "2026-12-03T12:14Z",
    "kickoff": "2026-12-03T20:00Z",
    "home": [
     {
-     "title": "De Zerbi admits Maddison risk as Tottenham confirm new Mudryk update",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTExbEJ1VkN2MGZpSDlYZ0xDUVVaT29OT25JdnJocTl2WEc5ZG9XbGlFWlNjcmhMV0JwNmU0WXZtMHhhRk9xYmxNVGFvNkxUUGd2NXBZQ19JcmxlVHdqT09KTEJVODM0X05HcWgydzZoX2dScV83Um5SaE5tY2otR2NVNEhOc3dQcXEyVGNtajBqQ1JtOHl2TEZWMFlCMHZUQUQ4?oc=5",
-     "at": "2026-12-03T03:31Z",
+     "title": "Tottenham vs Fulham: Lineups, Prediction, Odds & Bet Builder Tip",
+     "source": "WhoScored.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkJ5bzhtNGk0aXRKeXR2a1FNbEJxaFAtdmlQeklfUEdPWGxUUlJUczE3MnRTcjVxTXpMSm43cDA2dUI5d2xKSnB5NVJkemczOU5CMFpyck9nQmM5TzNNckI1eUVmeFgyX2dZbFZ3UnZKMVhYdzNrNjdMTFZySldWeXNGQm1fWXRJM1BXdUZRQnZKWjNWWVA1UXBuMHc4azlEdkZmX1I5Q3N3a05zWmtWaVBIWVlQblcxWlZTQQ?oc=5",
+     "at": "2026-12-03T12:05Z",
      "eksik": false
     },
     {
-     "title": "Arsenal team news vs Tottenham after Saliba's 90 minutes",
-     "source": "Arsenal Core",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YN2dNcG5mV2EzZDJKNFNyNDFEc3VpM04xODhzQS10M1VuQmVSWnFhV1drOVhpZFBOZlEtUVhLUFRENG5lTzhFWFlOcXl0OVcxUWMyYlhlRmxaOVhEUFdjMUVQcTdOWnBEVDJoXzBxYTNEMlpwVXNOTQ?oc=5",
-     "at": "2026-12-03T03:29Z",
+     "title": "Tottenham vs Fulham: Latest Team News and Predicted Lineups",
+     "source": "Last Word On Sports",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95TjB3QXZmcHluZnVBVVc3dUN0ZDlnMnAyYTZnZ19rcFN1ekRHbTdFOThBX2M3UGIwaGNKal9qd0lRQWxLZXBvQXhrZTE0R3ktX3B0RlYxTml4cjhvR2xrMUNweFpPUU9ZcXFTUFV4aU0tdmx3RTJuUTNDWQ?oc=5",
+     "at": "2026-12-03T12:00Z",
      "eksik": false
     },
     {
-     "title": "Tottenham Hotspur vs Fulham: Premier League preview, team news, stats & head-to-head",
-     "source": "BBC",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94bmFqcFpWQW9uOWljNFlQMW40b0hpNFpiQXc2eFo4N2tHM0lSakZhaWlUaTV6b1VGeVdydnUyMXo1VGFLWEd6NVhpdUxNbFg4T01YeERIWDlzU0hQWkxrVlVWSzlnZw?oc=5",
-     "at": "2026-12-03T01:18Z",
+     "title": "Tottenham vs Fulham – Predicted lineup and team news",
+     "source": "The Football Faithful",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qd1h6bU1QQVh1YzZDZF9YN0pEeHhrTWNFLVVxZC02cG9Pb2xVWkVIN2tjMHpBT1ZqLWZnY2J4anVBVmw5WExRTUwzQklIT0RZSjgxdWRmcG5DWDBJdWt4cHFEQnBPaTR1UmJkY3hQYzlHdExRNlR1Qg?oc=5",
+     "at": "2026-12-03T11:01Z",
      "eksik": false
     },
     {
-     "title": "Tottenham vs Fulham team news: 2 big midfield decisions",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1NW1iX1JUMmZrZWFFMFhWcmVGd0I0QU9DbFhHZjdqVjJvZHBHZFg2RV9rZVlKMS1sZ2MtcjZPOUhGNFI5N2xlNldXa21YMnJ3XzFobnRvN19rcGd6QnJGMGZDaDNJUUN4eE9odUhjUEpFeHJIQzI0?oc=5",
-     "at": "2026-12-03T00:33Z",
-     "eksik": false
-    },
-    {
-     "title": "Roberto De Zerbi explains Tottenham Hotspur squad rotation strategy amid attacking injury pressures",
-     "source": "To The Lane And Back",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXRFdU5uN0JfUDY5aUN6Y3NOVVZVUWlNRWpJbUI3Q2hZTGFLVDloZ05McEQ5RURLRlNtV1YyODYtNHZFZEpWTEpfTC1wR0FQaVM2aW5zUGd6dFNOTTB2Vm81TVR2QWUxcEhSLWhRMnJyUDVxOGlpVFdhLWtjdTl2U0ZpdmtWZkNkS1Bjd1dleVJMU3dvRFVLeTQzWXd5Mnda?oc=5",
-     "at": "2026-12-02T22:36Z",
+     "title": "Why isn’t Sávio playing for Tottenham against Fulham? Spurs forward injury status",
+     "source": "Diario AS",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdS1oT1VsX053c19KVExSWC1RR2hJUnRrekJSMkNVdHlCd25iZXYxc3p4Vm5MRng5U0NLRW15TERRc3BqTmtvemsydGRKNHN0MEFyaDZzVlhvQWVra1JzbV9JRDJmb2NhSUVwMmQ3dkJveWNnR0JWSUhBdjBpZHNiWWhFZnRieGtqY29MRFZ4YVdMd0tSTUE3MVF0RE1jNm93LWxQYTR3dUxaWUZiUGYxUGdjZWw2d9IBygFBVV95cUxQVXpDeW15STVYUncwM1JMc2UwNVR0VkpGZkh3Sm1vX2lQWThDODBnaUV2bUFfcEdFenlhNnctWTBqNTBlSTFrbW9mSTdhdmtGeWNjOTJYYkFvRXpYSEhJRE9oOEtMQXgtdWFZMXV0dG9HV3RpX0lUa296b2QyY0dBZ2lVVzlmWlRoNVdiWDJyb0htMm16ZzJBaFdWWnhueHRad0hod2JoX3UwemN2dV9LVXNueEcwc2dWZDhJLUp0eXNJd2F3dlYxSk9B?oc=5",
+     "at": "2026-12-03T10:49Z",
      "eksik": true
+    },
+    {
+     "title": "Tottenham vs Fulham – Match preview and team news",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3F5Q240S2pvSXF4N2QyRW5XNXNjdTNPbjlaZlZXRXlTWHBiaXE0VVJkZzZFeUh1VURXemlSZGEtM29zWFJwRnFxSTNXb2tTRllqSkxGZ0ctTXpNbW42MXdWYW1UY0xjaDZwdkJWWHR0Y0JnTXowVEtPMjhqd0t0SVFuU1VscmRacHB1aEctS2dRWjg?oc=5",
+     "at": "2026-12-03T09:27Z",
+     "eksik": false
     }
    ],
    "away": [
     {
-     "title": "Tottenham Hotspur vs Fulham: Premier League preview, team news, stats & head-to-head",
-     "source": "BBC",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94bmFqcFpWQW9uOWljNFlQMW40b0hpNFpiQXc2eFo4N2tHM0lSakZhaWlUaTV6b1VGeVdydnUyMXo1VGFLWEd6NVhpdUxNbFg4T01YeERIWDlzU0hQWkxrVlVWSzlnZw?oc=5",
-     "at": "2026-12-03T01:18Z",
+     "title": "Tottenham vs Fulham: Lineups, Prediction, Odds & Bet Builder Tip",
+     "source": "WhoScored.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkJ5bzhtNGk0aXRKeXR2a1FNbEJxaFAtdmlQeklfUEdPWGxUUlJUczE3MnRTcjVxTXpMSm43cDA2dUI5d2xKSnB5NVJkemczOU5CMFpyck9nQmM5TzNNckI1eUVmeFgyX2dZbFZ3UnZKMVhYdzNrNjdMTFZySldWeXNGQm1fWXRJM1BXdUZRQnZKWjNWWVA1UXBuMHc4azlEdkZmX1I5Q3N3a05zWmtWaVBIWVlQblcxWlZTQQ?oc=5",
+     "at": "2026-12-03T12:05Z",
      "eksik": false
     },
     {
-     "title": "Tottenham vs Fulham team news: 2 big midfield decisions",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1NW1iX1JUMmZrZWFFMFhWcmVGd0I0QU9DbFhHZjdqVjJvZHBHZFg2RV9rZVlKMS1sZ2MtcjZPOUhGNFI5N2xlNldXa21YMnJ3XzFobnRvN19rcGd6QnJGMGZDaDNJUUN4eE9odUhjUEpFeHJIQzI0?oc=5",
-     "at": "2026-12-03T00:33Z",
+     "title": "Tottenham vs Fulham: Latest Team News and Predicted Lineups",
+     "source": "Last Word On Sports",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95TjB3QXZmcHluZnVBVVc3dUN0ZDlnMnAyYTZnZ19rcFN1ekRHbTdFOThBX2M3UGIwaGNKal9qd0lRQWxLZXBvQXhrZTE0R3ktX3B0RlYxTml4cjhvR2xrMUNweFpPUU9ZcXFTUFV4aU0tdmx3RTJuUTNDWQ?oc=5",
+     "at": "2026-12-03T12:00Z",
      "eksik": false
     },
     {
-     "title": "Tottenham vs Fulham Premier League Tips, Prediction & Live Stream - Spurs to continue good run of form",
-     "source": "Bets.com.au",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdjlMZTl0Ul9scjczZ1VfQXN4ZGFLeVJWek16NDBnSHpEc3ZJR0lpeXVvY0g4T0VJY3NlcmN3OWxMZE1VOGlaU05nQ2gyWl9rcU5SNlFXUEpLM3E4aTRZdWVNdDYyYUNJQlJqX0t2VkdmUnVyc2tTVjF3WmZSNFZhZ3NPQXE4TWNfR0xmdWFsb3Z2c0N0cW9Kb1dPTF9oVUNTUmhDSFVMakVfcHR3ejlwOV9QSzctOE9tSmhLQ2hnMzczbDBYWGZPLXI4RQ?oc=5",
-     "at": "2026-12-02T22:48Z",
+     "title": "Tottenham vs Fulham – Predicted lineup and team news",
+     "source": "The Football Faithful",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qd1h6bU1QQVh1YzZDZF9YN0pEeHhrTWNFLVVxZC02cG9Pb2xVWkVIN2tjMHpBT1ZqLWZnY2J4anVBVmw5WExRTUwzQklIT0RZSjgxdWRmcG5DWDBJdWt4cHFEQnBPaTR1UmJkY3hQYzlHdExRNlR1Qg?oc=5",
+     "at": "2026-12-03T11:01Z",
      "eksik": false
     },
     {
-     "title": "Tottenham to assess James Maddison before Fulham clash as Mykhailo Mudryk return timeline confirmed",
-     "source": "AOL.co.uk",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0oybS0tTlZmM0pnTmQ0SXd2SnEyNVdfRC1paEl2aDdVY2VZcHV2TmNiLVlmZU9MdEJuTk9XbHFDd09Iem1GTHFwX1FqRnJDV29yVEFDcGtWSWZ6bExOYjdwZS05ZHJPaDRuNW81YlZHQlRBUkw4Qy1WT1F3MnpGLUpHd2hYN0hXbmNiVg?oc=5",
-     "at": "2026-12-02T22:30Z",
-     "eksik": false
+     "title": "Why isn’t Sávio playing for Tottenham against Fulham? Spurs forward injury status",
+     "source": "Diario AS",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdS1oT1VsX053c19KVExSWC1RR2hJUnRrekJSMkNVdHlCd25iZXYxc3p4Vm5MRng5U0NLRW15TERRc3BqTmtvemsydGRKNHN0MEFyaDZzVlhvQWVra1JzbV9JRDJmb2NhSUVwMmQ3dkJveWNnR0JWSUhBdjBpZHNiWWhFZnRieGtqY29MRFZ4YVdMd0tSTUE3MVF0RE1jNm93LWxQYTR3dUxaWUZiUGYxUGdjZWw2d9IBygFBVV95cUxQVXpDeW15STVYUncwM1JMc2UwNVR0VkpGZkh3Sm1vX2lQWThDODBnaUV2bUFfcEdFenlhNnctWTBqNTBlSTFrbW9mSTdhdmtGeWNjOTJYYkFvRXpYSEhJRE9oOEtMQXgtdWFZMXV0dG9HV3RpX0lUa296b2QyY0dBZ2lVVzlmWlRoNVdiWDJyb0htMm16ZzJBaFdWWnhueHRad0hod2JoX3UwemN2dV9LVXNueEcwc2dWZDhJLUp0eXNJd2F3dlYxSk9B?oc=5",
+     "at": "2026-12-03T10:49Z",
+     "eksik": true
     },
     {
-     "title": "Tottenham-Fulham on Thursday: Fulham won 4 of the last 5 meetings",
-     "source": "Tu Futbolero",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3RqLTJrXzVPUUg0SnZXYlZFY2xRZ0E4em5iakNsWEIzM21sQ1pVVmlkaUNxWmJRejY4dlBxNmNtX0xpcG1tZk5fbEp4aUNfcUdZTnRMMlVYTFFxN0t4X202cm53SVV1N29WcHF3UHN0N2xrdUZwaDdmT21CdW5CZnZfSjR1SEhlY0N5bTJvUXNHYjBVNW41N21DSlVlSVE?oc=5",
-     "at": "2026-12-02T22:19Z",
+     "title": "VAR review: Why did Liverpool's goal vs. Sunderland stand?",
+     "source": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
+     "at": "2026-12-03T09:38Z",
      "eksik": false
     }
    ],
    "ai": {
     "home": {
-     "eksikler": [
-      {
-       "oyuncu": "James Maddison",
-       "neden": "belirsiz",
-       "onem": "kilit"
-      },
-      {
-       "oyuncu": "Mykhailo Mudryk",
-       "neden": "sakat",
-       "onem": "ilk11"
-      }
-     ],
-     "ozet": "Tottenham cephesinde James Maddison'ın durumu maç öncesi değerlendirilecek ve Mykhailo Mudryk'ün sahalara dönüş takvimi netleşiyor."
+     "eksikler": [],
+     "ozet": "Tottenham takımında Fulham maçı öncesinde resmi olarak açıklanan önemli bir eksik bulunmamaktadır."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Fulham takımında bu maç öncesi rapor edilen önemli bir eksik bulunmuyor."
+     "ozet": "Fulham cephesinde bu maç öncesi rapse edilen kritik bir sakatlık veya ceza bulunmuyor."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-03T04:45Z",
-    "hash": "d7ff35093586"
+    "at": "2026-12-03T12:14Z",
+    "hash": "ace17073854a"
    }
   },
   "T1|2026-10-26|Besiktas|Buyuksehyr": {
