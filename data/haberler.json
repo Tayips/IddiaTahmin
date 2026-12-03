@@ -4350,55 +4350,97 @@
  },
  "E0|2026-12-03|Tottenham|Fulham": {
   "ai": {
-   "at": "2026-12-03T17:25Z",
+   "at": "2026-12-03T19:25Z",
    "away": {
     "eksikler": [],
-    "ozet": "Fulham cephesinde de maç öncesi rapor edilen önemli bir sakatlık veya ceza yer almıyor."
+    "ozet": "Fulham takımında bu maç öncesi önemli bir eksik bulunmuyor."
    },
-   "hash": "f9a5098de64b",
+   "hash": "c29e08d44ede",
    "home": {
-    "eksikler": [],
-    "ozet": "Tottenham takımında maça saatler kala öne çıkan güncel bir eksik bulunmuyor."
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "James Maddison"
+     }
+    ],
+    "ozet": "Tottenham'da James Maddison sakatlığı nedeniyle Fulham maçında forma giyemiyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
-  "away": [],
-  "fetched_at": "2026-12-03T17:25Z",
+  "away": [
+   {
+    "at": "2026-12-03T18:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeGZpNE5Oc3N2Ym1qQm5FcF84YkxRM0d1QlNJQlEyRFM4SlRrX0pDNXkwUkN2LTA0cGJLMmJ2SWhCUU1YVVZnV0NfMjItQ1M2OXQwSklPZnNtUGZVVlBmX1laUVc2TVZaSkM2VWpGQVBTYkdUcVkxWllMVThRSHBwYzdYdnZGUV83dFVNSm5vdGxPZzdTU2dKRGZzR2gzVXNiYkluSGllWmZWUDRldU1aTW1kanFLRkkwWkNFWWxvXzZBcU9WYnFNRDZFUVpuTDNkTUVoa1B2cm9aMmM1MTZ2eTlwR1JIVU9IN1E?oc=5",
+    "source": "London Evening Standard",
+    "title": "Tottenham XI vs Fulham: Starting lineup and confirmed team news"
+   },
+   {
+    "at": "2026-12-03T18:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUhOenN0QzNJblNuclhabGdWcmZpZHR6dkR3VUt4bVZVb0FKOENnNktWUlZDTmdOaE5PN3VYR25kZzVQQWlsaFloMXY3ZU53R25ERFNDRkNwbnNBLVZ2ZVJSLWpndks1YnppS1FLWnlJQlFwdUJEMjRPc1pMR2liU0VxNXJJUFZHeGNz?oc=5",
+    "source": "The False 9",
+    "title": "Tottenham vs Fulham Lineups: Maddison Out, Van de Ven Starts"
+   },
+   {
+    "at": "2026-12-03T18:56Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2JoZ2ZDRUFPRk5YWDZ3Rmx3Z0RWUFUyZlRISGdLeHN5WGNicGlhVnhmLTQ5SmN3a0JrMWZXZ3A3OEk2NkRRNDk5eF9WdC05NWowblRmLTE2cUc2SEYxaW1WQzN2NFd2eHp5QnEzQnVqZWZkMV9yOTV2SzZrTlhJc2M5UnNnQnJCM0EyazNoZG4yZjktck5BQ1ZEejd6ZVhncWNCMWJ0WDVPSjdUaVN2M0FxTkxKNjRaV3V5V29DNA?oc=5",
+    "source": "WhoScored.com",
+    "title": "Tottenham vs Fulham Confirmed Lineups"
+   },
+   {
+    "at": "2026-12-03T18:53Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wRjdrQjBmQXB2Rng0T09NemRFbk5seHBlNGFob3ZLT0ZhNGVEam94UXE3ZXpRYTl4VE9qZXIwOVRTMUJzcnRmRVZTTU5rRjQ4bGhCUDN5bzlOTl9mWk9UT2x3WlB4U24tbGhMM2ZYVjY?oc=5",
+    "source": "Dave.Sport",
+    "title": "Tottenham Team News for Fulham"
+   },
+   {
+    "at": "2026-12-03T18:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmdyZ2FYc3dHYXZRMV8tOEdnQ1U5cGxXMFJSZHlveTRoTkNXbGtvdmt1SmhSaUY3TUhxWDFodlVNbm01XzVVRGJRQ0gzVWV2dFZnLXYxT3dMQWtVYTBwSXB3dFk1LVhMTVJYYnZYMHY3bEZ2ZlBTT0hpaEl6dVdnZFJoSXA?oc=5",
+    "source": "AOL.co.uk",
+    "title": "Who is Macauley Zepa? Ex-Arsenal and Chelsea starlet in Fulham squad to face Tottenham"
+   }
+  ],
+  "fetched_at": "2026-12-03T19:25Z",
   "home": [
    {
-    "at": "2026-12-03T16:23Z",
+    "at": "2026-12-03T18:57Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUpKYzFqY0hjbXk4RGFHMnJiRHozenJWOGtTaGVqQ0Raam8tMnRHLUY0MWw5Z25uME9qMWIzWFZsSHZUZUhFMmVHYk9jdFcwUGtwYTI0ZHFLS20wVFhxbzh0V19xTmpEejE2dEp4VE9UUmVuTVpfUlo3TGFBYnFHYndCUXJrLUFQYkNmVFFMdGVRZmw3MmNVWWZENjl6Q3hMTlhMaldiU0FZYUE1QTM1bDVEWnF5eGxWTkdF?oc=5",
-    "source": "Tottenham Independent",
-    "title": "Haji Wright eyes Thierry Henry inspiration as Coventry return edges closer"
-   },
-   {
-    "at": "2026-12-03T16:08Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXBveGxDYnA2Wm1zZWk2NkhEc0dPLTUyLUtvQVphU29weXhYcXp4V3kzZ3dhRDlqdmx0SFBGMTBuSGwzcmljQXR0czVISHkwVWdld3lLazd3OFVucXhxS05vMmhNMV9KaDFxaG5IWG1lSHFNX18yM2pRc2RTOFJIaVM1RE9RMC1SNnExYzgwa2VJa0E?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeGZpNE5Oc3N2Ym1qQm5FcF84YkxRM0d1QlNJQlEyRFM4SlRrX0pDNXkwUkN2LTA0cGJLMmJ2SWhCUU1YVVZnV0NfMjItQ1M2OXQwSklPZnNtUGZVVlBmX1laUVc2TVZaSkM2VWpGQVBTYkdUcVkxWllMVThRSHBwYzdYdnZGUV83dFVNSm5vdGxPZzdTU2dKRGZzR2gzVXNiYkluSGllWmZWUDRldU1aTW1kanFLRkkwWkNFWWxvXzZBcU9WYnFNRDZFUVpuTDNkTUVoa1B2cm9aMmM1MTZ2eTlwR1JIVU9IN1E?oc=5",
     "source": "London Evening Standard",
-    "title": "De Zerbi wants ‘long’ Spurs stay - and names star who should join him"
+    "title": "Tottenham XI vs Fulham: Starting lineup and confirmed team news"
    },
    {
-    "at": "2026-12-03T16:04Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTExbEJ1VkN2MGZpSDlYZ0xDUVVaT29OT25JdnJocTl2WEc5ZG9XbGlFWlNjcmhMV0JwNmU0WXZtMHhhRk9xYmxNVGFvNkxUUGd2NXBZQ19JcmxlVHdqT09KTEJVODM0X05HcWgydzZoX2dScV83Um5SaE5tY2otR2NVNEhOc3dQcXEyVGNtajBqQ1JtOHl2TEZWMFlCMHZUQUQ4?oc=5",
-    "source": "London Evening Standard",
-    "title": "De Zerbi admits Maddison risk as Tottenham confirm new Mudryk update"
-   },
-   {
-    "at": "2026-12-03T16:00Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeTlaSkNvaE1iR0ZTQl93QWs4WUpmN0lfbHl0Uk1UOGpGVXMwdGdWUXNpNEttVExKS2NTR3pNSC1WWXREQjduX3IxR1h4YlZaOVQzMG91QkxBZ0Nhd1p0ajAza3phSk9nc29VM3ozT3E2Rmx1QTlYQ0ZPOU9JLXJ5Q2xXdmJKRFc2WnNDaXVraVhOZnl3c21JaHVfbDcwQkZzOU9wRlhkYmU1TTBHRklGb0Vob0lLTDgzWTh2REpPVnpZbnRjcXowUkQ3WUt2dHNKWEdsU1ZGWFl1NXBvWURqVA?oc=5",
-    "source": "Racing Post",
-    "title": "Tottenham vs Fulham predictions: 8-1 Bet Builder tip, team news and odds"
-   },
-   {
-    "at": "2026-12-03T15:41Z",
+    "at": "2026-12-03T18:56Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWZRMGd1SDBJQ0FmTnplT3ZfNlhnSndnR19QZWRBMHY0Z3VLRllFZ1gyRTZ2eWpmbnp3bmpEQ0wxdXR1QWhveU10YU9ERmw3THFXb0tiUDFyNWhxRWFQY3VudWszbHJzNHJpdDZUN3MtN0pFTVh0UFExQmdqdEQwY0dMR2lSdm5uMHkwQmJlQWNRUUViNUdsV2VYcVFqZlRmQXJtaE9oa0loLTl6SFdZ?oc=5",
-    "source": "Goal.com",
-    "title": "Tottenham Hotspur vs Fulham Premier League game preview: Team news and injury latest"
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObk1haWRaOF92cDV1MXQ2dGl2MHd5azBHUFVzcTFEdzQ2ZExOTm5fTXV0UWtpM2t5eEl0Si1TanpsT19tWTJkT2V0NWgzcFY2cmNXMVZJQ21oRUZ1OHBOdmVpbGxwT0lNUmZXZ1ZtUHpwMHlFSk1MR0RXZk9OM2RaU3Z6YTM4VW5ZVFVPTHNtczhGNFVGSExqUFlhSzhhRkla?oc=5",
+    "source": "To The Lane And Back",
+    "title": "Roberto De Zerbi gives fresh injury update on Mykhailo Mudryk"
+   },
+   {
+    "at": "2026-12-03T18:53Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wRjdrQjBmQXB2Rng0T09NemRFbk5seHBlNGFob3ZLT0ZhNGVEam94UXE3ZXpRYTl4VE9qZXIwOVRTMUJzcnRmRVZTTU5rRjQ4bGhCUDN5bzlOTl9mWk9UT2x3WlB4U24tbGhMM2ZYVjY?oc=5",
+    "source": "Dave.Sport",
+    "title": "Tottenham Team News for Fulham"
+   },
+   {
+    "at": "2026-12-03T18:29Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNejc4QjdaelFNRWVQQTNHOEctaEVJOUJ6M0NUemthVFZyRURPc0JqcWZtbmRFZzFzUlRmMEx1cVQ2a1lUV2hUeDNiQW50eFd3emxodkFocDk5aUpnbVpqZktMTFFwcDBBbEQyVWZfZno3TjhnYUY5NTJjQ01CS2dUT0xhN2U0U2pyV3l0YXRUdnVzdi1MMnhLWV92bDNRYVhVUWFrdjZ6N3NzQnRpOEU5Zkg1QXJFZGo0cE5yNEJ4Tm9FdTlDWnVZdnMxWXc0QUlYT2hEWGhKWkdFUFlmLW9CSkVCXzRVeF9qU2RB?oc=5",
+    "source": "Sky Sports",
+    "title": "Spurs vs Fulham LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream"
+   },
+   {
+    "at": "2026-12-03T18:15Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd3RFQWd1QXhaQ2prTnNpcUhzWFdIZFpZZTRtSkpGNXNJVkR5SVQtS0JUVVlJV0hXN1lZSklaRXhuRDZOVUE0SDNCV0MyQ1ZvTEJKRjFrNURvb0Zkc3JHT2VtTmVWQ3lLeURMeDVzbWprbTA2bldud0Z1d3R0VFBVWjViWEtZSkNGTzVDdk1reHQ?oc=5",
+    "source": "Last Word On Sports",
+    "title": "Tottenham vs Fulham Confirmed Lineups for December 3"
    }
   ],
   "kickoff": "2026-12-03T20:00Z"
