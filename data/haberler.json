@@ -4445,6 +4445,966 @@
   ],
   "kickoff": "2026-12-03T20:00Z"
  },
+ "E0|2026-12-05|Aston Villa|Crystal Palace": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Crystal Palace cephesinde maç öncesi öne çıkan resmi bir eksik raporu bulunmuyor."
+   },
+   "hash": "9d5fe95ca62f",
+   "home": {
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "Boubacar Kamara"
+     },
+     {
+      "neden": "sakat",
+      "onem": "ilk11",
+      "oyuncu": "Matteo Ruggeri"
+     },
+     {
+      "neden": "belirsiz",
+      "onem": "ilk11",
+      "oyuncu": "Aaron Wan-Bissaka"
+     }
+    ],
+    "ozet": "Aston Villa'da orta sahanın önemli ismi Kamara ve defanstan Ruggeri sakatlıkları nedeniyle forma giyemeyecek. Wan-Bissaka'nın durumu ise maç saatinde netleşecek."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T17:32Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0VBQkl2YUtDX1BVWGpySU5PWWRwZWxnaUtEWURqcEc4NEpVbmNrVlQ2d1RqeHNCRmctc05BQ3V2T2dWV1RqUWs3OEUwTFAwTmtsVmFpRFhjM3g2UWpBMTNacklnV3VLYWZVTjVyVThyX0RlTl84YjBObVhRUkFzMnhNcS1IVmJBVXV2ZDZacEpCa0JBYWdxZkZqWENCSEhkQUY2eXJR?oc=5",
+    "source": "Tu Futbolero",
+    "title": "Aston Villa-Crystal Palace, Saturday: Palace have four players out"
+   },
+   {
+    "at": "2026-12-04T17:32Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeHgtYVJSSlB2bnpfMHV3eDBlSXM2MVNYSlVocEVMUWxxbW1rVzVZYnA3MzVZMHdDOWdkaE5XdjJIdGJmN3BvZk1mS3RrZFBWbmFESl8wZ0pVWGh5UDV5dWRhNzVPazdTaXU4a0hOLWVuUk0yTm9jNUVpbUdWZTlBZklNUVpXZXlxdml2d21vOUJDNmE1dHlpVC1YSE5HMVY2a1ZrR0JBcVg1OFJNZHd2Ty0wZlBxYTlXU09RaGhUOXhUQW9CLVo0QnFSdnBwcE93R2RIYllsZFdsX0RTZUo3UW1QMl9UY1BJNW5v?oc=5",
+    "source": "Sports Mole",
+    "title": "Aston Villa news: Unai Emery claims goalkeeper Zion Suzuki 'lacks confidence to catch the ball'"
+   },
+   {
+    "at": "2026-12-04T16:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazI3czRUMlVzeGF2YlFkT09ndnVSb2EwdVRxZTJPUEI2dWw3RGU0VDdDZkp4MEhybzJDOXJuRDRIdzF2S2s1SmxRSjgtd1R3YkFlY29sMGM1UWpzNXlRdldyLUQ2R3JhSUlCckpqamljdnpGX2RSSkF0YVQ3Q25Na2lVV1lSbWZ1aEF6cTRVRnVqZ0FEc2dBa1lJZE5WSGt2cDVKUklqNVQ?oc=5",
+    "source": "Premier League",
+    "title": "Predicted line-ups for Premier League teams in Matchweek 14"
+   },
+   {
+    "at": "2026-12-04T15:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZlZIektxQXh6cW1uT2JTZzlMWHVvaG9ubWRZZzJxQUM4d1lYNWJDWmdxZmE5V3ItR2s2SnlWSG16SGk4aTZCN2M0RVc5cTcyNzd4V295NHRfTUdRUkxRa2JVcEIwa2hWUU5PM1VRTDdZN19wMDRMZzM1RmRXRi1lWFFEUmpNREhYWGJkaWU1S0NOODBhRVl3V1lRYjJkRUV5eFhIdWQ0aEpfMktZdGJvQ0tEa3FfdjNnaU9sQi10VEFVa2FTZkt0akNDdk9VQy1VTGF4RjY0MEFwX1pRaHFpSzUwaWc?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Aston Villa vs. Crystal Palace injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-04T14:38Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1Y5MEl2d0pLblR2dDFTTURhd0VqQnJ5ZlR2QVNycXVCZGNJYlIxSlhjQ2xJTG1NaGR5RXFSeXl3czVqWFR0bzVQOHFmQWlMdlUyenFzUmtJLV83LXZrLTF1b3Y0UEc2LS1XaEd5TXUwN2pkLWJEcjJXUnpfcVN5TFRPdUNHV203QW83QVFmYmlCM2tmejVzbnFxaTZkODF0VzJVOWlB?oc=5",
+    "source": "Birmingham Live",
+    "title": "Kamara, Ruggeri, Wan-Bissaka - Aston Villa injury latest as Unai Emery gives updates"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:16Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15MnBqZ3JpUnRjNk5tWVJWTS1nckFUampoNS1GcEIxZnNtcHFNekdxQm5qdEtqNWMtbHdsamswcHNzRkl6UEM1YWFrOHhybnpJSFZhVzNoWjRVU3VvbDQzM3BCTDJraXNIckVB?oc=5",
+    "source": "The False 9",
+    "title": "FPL GW14 Differentials Under 5% Owned: Thomas-Asante, Alysson, Thiaw"
+   },
+   {
+    "at": "2026-12-04T17:32Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0VBQkl2YUtDX1BVWGpySU5PWWRwZWxnaUtEWURqcEc4NEpVbmNrVlQ2d1RqeHNCRmctc05BQ3V2T2dWV1RqUWs3OEUwTFAwTmtsVmFpRFhjM3g2UWpBMTNacklnV3VLYWZVTjVyVThyX0RlTl84YjBObVhRUkFzMnhNcS1IVmJBVXV2ZDZacEpCa0JBYWdxZkZqWENCSEhkQUY2eXJR?oc=5",
+    "source": "Tu Futbolero",
+    "title": "Aston Villa-Crystal Palace, Saturday: Palace have four players out"
+   },
+   {
+    "at": "2026-12-04T17:32Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeHgtYVJSSlB2bnpfMHV3eDBlSXM2MVNYSlVocEVMUWxxbW1rVzVZYnA3MzVZMHdDOWdkaE5XdjJIdGJmN3BvZk1mS3RrZFBWbmFESl8wZ0pVWGh5UDV5dWRhNzVPazdTaXU4a0hOLWVuUk0yTm9jNUVpbUdWZTlBZklNUVpXZXlxdml2d21vOUJDNmE1dHlpVC1YSE5HMVY2a1ZrR0JBcVg1OFJNZHd2Ty0wZlBxYTlXU09RaGhUOXhUQW9CLVo0QnFSdnBwcE93R2RIYllsZFdsX0RTZUo3UW1QMl9UY1BJNW5v?oc=5",
+    "source": "Sports Mole",
+    "title": "Aston Villa news: Unai Emery claims goalkeeper Zion Suzuki 'lacks confidence to catch the ball'"
+   },
+   {
+    "at": "2026-12-04T17:24Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFZybG5LUTNBR3ZJekxQVkgyMGxHVzBYMXdxeVRNMlcyTTFLYnZBMXNIXy1DLURieExyU2E2NV9sTlAtNnI3XzRPbFNiZTBMR3JDeFRBVzdKV3N0bEhUZFRSNk9vcHlfT21YaWF5aGx6RURWRXUtZVFTMlk1Q2N6cGtlRU9Jb1dxeVE?oc=5",
+    "source": "The False 9",
+    "title": "Endrick wants out of Real Madrid: ESPN, Milan lead, Villa linked"
+   },
+   {
+    "at": "2026-12-04T16:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazI3czRUMlVzeGF2YlFkT09ndnVSb2EwdVRxZTJPUEI2dWw3RGU0VDdDZkp4MEhybzJDOXJuRDRIdzF2S2s1SmxRSjgtd1R3YkFlY29sMGM1UWpzNXlRdldyLUQ2R3JhSUlCckpqamljdnpGX2RSSkF0YVQ3Q25Na2lVV1lSbWZ1aEF6cTRVRnVqZ0FEc2dBa1lJZE5WSGt2cDVKUklqNVQ?oc=5",
+    "source": "Premier League",
+    "title": "Predicted line-ups for Premier League teams in Matchweek 14"
+   }
+  ],
+  "kickoff": "2026-12-05T15:00Z"
+ },
+ "E0|2026-12-05|Bournemouth|Hull": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Hull City takımında maç öncesi eksik oyuncu rapor edilmedi."
+   },
+   "hash": "c5c9e4f56dcb",
+   "home": {
+    "eksikler": [],
+    "ozet": "Bournemouth takımında maç öncesi önemli bir eksik bulunmuyor."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:17Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnRVaGxpaUVUSHZGUHJpMlc4Z3RSdGo0YVVMN0VxaDJKV2FhQ2hkSk9kQWNuaTQwbkxXb1dxam9UQ196NEMtN1BNT0kxN2VkVm9XWEZzU0Y5aURzemJhXzJBZEZaQ2U1dkRpQnZBd01BRTdTb1JmN3ZGdWFhNDJYNVFqODdUaXJMY1F0RnFEQ2lveEtZZUdKZlJwaEdWd0Fh?oc=5",
+    "source": "Tu Futbolero",
+    "title": "Bournemouth-Hull City, Saturday: Hull City arrive with six absences"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFdKajRzM04xUUdUX20wUjVXbC1pUHhhVk84UmtnTG5aWlQ4a3B3QVpobTRWcGZrcGUyaTdGbUVsLVhfRFRIR3NtNXZwMlJTT2VDWUtQWVEtUFBzYU42UHNFX1lwYTd2b015TE5HZDZCY3UzRThmbTF6UDl4TklBMmpiT2gzTFpJeHZtbDd5RjFDQklzZ1I3SjFLSmctSVk5NDMwczFJOXE3QnI2aEptcnVwcDE4RzRFQmVDNUNwbHlTQmZPQWxMX2ttbVVDc2hYTDh0UXFqSmxldzBoMlRaNHJMQnNUZw?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Nottingham Forest vs. Brighton & Hove Albion injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-04T15:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVdMY1BYRWtWX3RCMXhVSmFUNXNpM3UxR2owc0dIaF9SZmVrQkE5QV8xQVJjSnh2SkwzMlg0NklydWt5TlFodXBYdThVd0JkUjdWcHhDem01eWFQWmFhWm1ZZDNoMWFwMVNIc1pfblBoR19abGtXU1VvMVI2Nlhnci1oa0NnemRlbEp2bV9TV1pHT0RROUlBTWlNSlpHaENhamtHbjJ0Vm54T3ZkY1h2NXZuRmxTS1dzV0w2RFV4Y3d2V2NyaWlQOE1nY2JRWTFWOG1GOEFDSDBZdnFncnhVNw?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Bournemouth vs. Hull City injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-04T15:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzQwRTl4TmNTZTVBYlo2bHZLTl9XQnZ5SUR2R2hERzNscmVBd0xrcGVzRVJhMDA0X09VZmF1S0tmMVY1amUzZ2VUTHU3LU15bnlJWUdwbVZZWHR6TkFqYzVlMWF6bl94d1pSZ3RTWGRXNHZ4VmhpVTNNUkRrMWNWVXZQSlFWZVhoanRfZWE0VUg2WUpQdHlwYjFJdGc0ZU16dXY5eHExQ2M3NFA2ODZoRG1EcmhaX0stdUxIUnprZGFDNGt6QU1xMnA5VUJUQmlMcmc?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Man United vs. Coventry injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-04T15:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0NqWTBOYzRSYmloMkZ4VV8wbDJ6dFFZakxDZS1oeEl6WUxKSGVyMFUyN0FyNUZMSlhkTUdvS2Q1bE1wSWJ1cnNrX2c1Zy1sUUVYSVhSQUF6LWM2ZWx3T25pUEtLSWJ4NndBeFB0bjMwM05NYTBxQW5sWHNJNHFsaFFwa0NIMHhIVkhYaVFFYTBYMHRSSEdxLS1wVGtfdUpqREFpOUgwNWFBY01aUDQ4cl9QczAyRU9vUE1KQnUtSTZQQnltUmZyT2VIUVUzelEwdjhCWQ?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Leeds vs. Ipswich injury, suspension list, predicted XIs"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:17Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnRVaGxpaUVUSHZGUHJpMlc4Z3RSdGo0YVVMN0VxaDJKV2FhQ2hkSk9kQWNuaTQwbkxXb1dxam9UQ196NEMtN1BNT0kxN2VkVm9XWEZzU0Y5aURzemJhXzJBZEZaQ2U1dkRpQnZBd01BRTdTb1JmN3ZGdWFhNDJYNVFqODdUaXJMY1F0RnFEQ2lveEtZZUdKZlJwaEdWd0Fh?oc=5",
+    "source": "Tu Futbolero",
+    "title": "Bournemouth-Hull City, Saturday: Hull City arrive with six absences"
+   },
+   {
+    "at": "2026-12-04T17:02Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObnJVdE1kc29UZjNaemdzeXpraThxYmx6LVpvalBkTkNTdlROd2FYM015bDAtRTRVdUNJSFgxU05qTnAwVGY1ZGNUZ21JTXhLX0F5YUU0M19XWi1Sd3RtU0hsN0V3UTRlVldjZWhFNjNUYjUzZFVGNmZwX2tUNlNDcTdpcUlpMGlmSXd6cFZkUHNCY3R0YlcxRjJvNTlCM29nVzRrU1c4c2xEaHNldDJ6TVoxS0E5SE04YkktNEpiRGo1T2ZuSmxSVWVyWE5qNGtHTEVwU19Ta3d1OTNueTA3ZVlSTnVFOUJmUHhqMjJB?oc=5",
+    "source": "LiveScore",
+    "title": "Bournemouth vs Hull predictions: Flying Dutchman can help Cherries land 5/1 Bet Builder"
+   },
+   {
+    "at": "2026-12-04T16:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazI3czRUMlVzeGF2YlFkT09ndnVSb2EwdVRxZTJPUEI2dWw3RGU0VDdDZkp4MEhybzJDOXJuRDRIdzF2S2s1SmxRSjgtd1R3YkFlY29sMGM1UWpzNXlRdldyLUQ2R3JhSUlCckpqamljdnpGX2RSSkF0YVQ3Q25Na2lVV1lSbWZ1aEF6cTRVRnVqZ0FEc2dBa1lJZE5WSGt2cDVKUklqNVQ?oc=5",
+    "source": "Premier League",
+    "title": "Predicted line-ups for Premier League teams in Matchweek 14"
+   },
+   {
+    "at": "2026-12-04T16:45Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0NiT0xiYVd0QV9kWmFYQ2g1cDZkcDRudl9VVmg5MEI1ZXhPNk1IbDY1ampiX1NJYzJaSkprQzRJVDZ1TUFXalJpRGdVRkdzV25YWEVvaVdvN19iZmNOZ3NJWjd3S3QtQlIxZTZrRU45Ul9vdjlETktsOF9EVVV6VV9Hb0tpQjc0VlVpZEtZVVZuSmMwSDRCLW9TVTdTREpj?oc=5",
+    "source": "The False 9",
+    "title": "Zubimendi Injury Update: Out at Spurs, Arteta Eyes Return Next Week (4 December)"
+   },
+   {
+    "at": "2026-12-04T15:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVdMY1BYRWtWX3RCMXhVSmFUNXNpM3UxR2owc0dIaF9SZmVrQkE5QV8xQVJjSnh2SkwzMlg0NklydWt5TlFodXBYdThVd0JkUjdWcHhDem01eWFQWmFhWm1ZZDNoMWFwMVNIc1pfblBoR19abGtXU1VvMVI2Nlhnci1oa0NnemRlbEp2bV9TV1pHT0RROUlBTWlNSlpHaENhamtHbjJ0Vm54T3ZkY1h2NXZuRmxTS1dzV0w2RFV4Y3d2V2NyaWlQOE1nY2JRWTFWOG1GOEFDSDBZdnFncnhVNw?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Bournemouth vs. Hull City injury, suspension list, predicted XIs"
+   }
+  ],
+  "kickoff": "2026-12-05T15:00Z"
+ },
+ "E0|2026-12-05|Brentford|Man City": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Manchester City cephesinde bu maç öncesi güncel sakat veya cezalı oyuncu bildirilmedi."
+   },
+   "hash": "6240680cbb0b",
+   "home": {
+    "eksikler": [],
+    "ozet": "Brentford takımında Manchester City maçı öncesi önemli bir eksik bulunmuyor; Igor Thiago'nun sahalara dönmesi bekleniyor."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:17Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjNtb1VpNHk2MkRPSHA5bUxaUm5IeUJHTFA0dEc2WHFzWHFxcGswUVRaWVZZMXhWeFlJbUVSOTFVVkxjMHc1eXo5Q3EwbkVobEhlU285QUJDc2JObkd1ZnRGVjg5WGtXZjhySGpldVRjTzFOSW0yMGxMZlNWaW5qeEhUY2gwd2pPRjl2aTZNRnd5WFXSAZgBQVVfeXFMTnBVUDdEck12ZXZVM1Z0dnJwSFNpRXVaa0JRUGZ0Y080dllBNTA3aGpvQUJIRHNmS0I1ajQ0YURlRWUtR21IYlFtLXp2dzl5eFZ2Qi0yQlk1dmRYYnE4RDhLV3RBVkhqX3Z6T3lNUXJfaUItQTRZTlZwWTAyRkJKd2UxdTQ5WU1SWFlHS1U1TGZ3LWJscVd6bnQ?oc=5",
+    "source": "Tribuna.com",
+    "title": "Brentford vs Manchester City: Team news and possible lineups"
+   },
+   {
+    "at": "2026-12-04T18:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXM2cXo0aXBOTG9iODZnall4cU5WUXNwX1dTY2hsZDlqSGNoWTE5dDlkM2s4a0VqU1RERG1RcVZHWXpqRUhlcjZjR2tfOEtYVU1yRlFfSkFWa2p3UUlvNHFXemxjWFNpRzBqNnpRRVBPNVZqMi1QUjBVSVRDSVc4a3daQnhGeEg2dVYyanM4dVNKME5W0gGaAUFVX3lxTE9WVWVJM19oRUIwTE9OSGdHSDBWTjJXNm5iemVVTGtJZEw5SDRTMzZ1LXNzZXVrclBzRWlDVWlrcElfSVdUOVpIYV9UR20xeFhVTTRWWExMdGgtMTV3NEhsdjN5UThOU1c1RkVZWDlFaWRtM0F0VGNhSmh1Ml9xQlpnQ2NsMkFPMjQ5RHE3SHJ6dzdqejF4M0RiVUE?oc=5",
+    "source": "Tribuna.com",
+    "title": "Manchester United vs Coventry: Team news and possible lineups"
+   },
+   {
+    "at": "2026-12-04T18:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOHEybUlmNkk1VmQ3VFhpWm1veXFrOHdLT1dwT2FMR2YtWmZVSkhQUkVGX29rSjFZMnpXMEJKaUFhdkNCVGRLS3MyLWZWS3AyR0kydE5WZ2xZQ3RUMTZJQjIwc1I3SmZLcHdJUEFqNTRGV2JlR1ktQzhNbWl2U3RnOHBpOU5PRnhDQXNTZklBRmFybVVVWVd0Q1Z6ak9BMDFUdF9rZGYxM3FWaUpLcGZaRmhaaUxKMFFRY1ZETTRRTkhESXFVaExXSTBYX3NhUXNBaDA1U1V1Q24wM3l0eEJTYkxn?oc=5",
+    "source": "roundtable.io",
+    "title": "Brentford Team News and Predicted XI vs Manchester City: Igor Thiago Set For Return"
+   },
+   {
+    "at": "2026-12-04T17:52Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2FTaExWNHY4b2d3Y0d0blY2b0VsbklpOEVTME9EYXhPbVo3d1ZxNUNtal8taDRJOUduZUZzU1dzeFlDYVZKLS1NZXF1S1hINkt3WHlMbUFtdFllRHZNWXk5Y09oT1g1dzJ3X0xqSTBhd0E3cm1IdTRYREQwZmRTdXZ0YWh2TEVxN04yQ0lIcVdrZHRPb0tSdExVUEpZTlZmZVBiOTRoUUQ2MVB6ZW55M0NoQmU1bU1QZnc?oc=5",
+    "source": "Citi Sports Online",
+    "title": "\"Antoine Semenyo ready to help Manchester City after injury recovery\"- Enzo Maresca"
+   },
+   {
+    "at": "2026-12-04T17:52Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWhFTEg2TTFwV2pORjlVcU5NQzdmWVRDWWYzZkJuQzBFekxsc0NXeEVFYldDdFNYb2dSMzdVR3piNnZFczRGWWFrbVpEMW1WeExXSVkzQ3Q0bDRMWU1tZmhQV0l6VDN0MG5HNEpRRHdySVlxa3RNb3pySFNUblJSYy1wWW9DWjUzTVRQYXJn?oc=5",
+    "source": "The False 9",
+    "title": "FPL Team News: Cherki and Mbeumo Bench Risks, Thiago Back, City Fit (4 December)"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:17Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjNtb1VpNHk2MkRPSHA5bUxaUm5IeUJHTFA0dEc2WHFzWHFxcGswUVRaWVZZMXhWeFlJbUVSOTFVVkxjMHc1eXo5Q3EwbkVobEhlU285QUJDc2JObkd1ZnRGVjg5WGtXZjhySGpldVRjTzFOSW0yMGxMZlNWaW5qeEhUY2gwd2pPRjl2aTZNRnd5WFXSAZgBQVVfeXFMTnBVUDdEck12ZXZVM1Z0dnJwSFNpRXVaa0JRUGZ0Y080dllBNTA3aGpvQUJIRHNmS0I1ajQ0YURlRWUtR21IYlFtLXp2dzl5eFZ2Qi0yQlk1dmRYYnE4RDhLV3RBVkhqX3Z6T3lNUXJfaUItQTRZTlZwWTAyRkJKd2UxdTQ5WU1SWFlHS1U1TGZ3LWJscVd6bnQ?oc=5",
+    "source": "Tribuna.com",
+    "title": "Brentford vs Manchester City: Team news and possible lineups"
+   },
+   {
+    "at": "2026-12-04T18:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOHEybUlmNkk1VmQ3VFhpWm1veXFrOHdLT1dwT2FMR2YtWmZVSkhQUkVGX29rSjFZMnpXMEJKaUFhdkNCVGRLS3MyLWZWS3AyR0kydE5WZ2xZQ3RUMTZJQjIwc1I3SmZLcHdJUEFqNTRGV2JlR1ktQzhNbWl2U3RnOHBpOU5PRnhDQXNTZklBRmFybVVVWVd0Q1Z6ak9BMDFUdF9rZGYxM3FWaUpLcGZaRmhaaUxKMFFRY1ZETTRRTkhESXFVaExXSTBYX3NhUXNBaDA1U1V1Q24wM3l0eEJTYkxn?oc=5",
+    "source": "roundtable.io",
+    "title": "Brentford Team News and Predicted XI vs Manchester City: Igor Thiago Set For Return"
+   },
+   {
+    "at": "2026-12-04T17:32Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbW8zak13SVZ1dHBGbjQ4MXphMmpqcXJuRzZXaF9PM09GRXZ1LW45X1N5NkNRa1RDRU5lMlBmaklFN0xfYWIyUm1LZGVmRnZlWUJYYnQtY0pHUzhuTENwb1NHY0g5UjJtZ2dINTVQUk1PMXVhM1ZEZEMxVXFVb01la05oRmJJTVdfby1XZDRXYnVZSm5JYVVJeEFNVjhYcDZGd2ZXTnRlRWlrZFBKUmI4a285SENCdUZxbXNXV0Y3M1JfUkFMazNJOExPOWp1ODl3VGJua1BoWjE3Q0VKYXltbFRXVEJaempOd1RnQQ?oc=5",
+    "source": "Racing Post",
+    "title": "Brentford vs Manchester City predictions: 8-1 Bet Builder tip, team news and odds"
+   },
+   {
+    "at": "2026-12-04T16:45Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0NiT0xiYVd0QV9kWmFYQ2g1cDZkcDRudl9VVmg5MEI1ZXhPNk1IbDY1ampiX1NJYzJaSkprQzRJVDZ1TUFXalJpRGdVRkdzV25YWEVvaVdvN19iZmNOZ3NJWjd3S3QtQlIxZTZrRU45Ul9vdjlETktsOF9EVVV6VV9Hb0tpQjc0VlVpZEtZVVZuSmMwSDRCLW9TVTdTREpj?oc=5",
+    "source": "The False 9",
+    "title": "Zubimendi Injury Update: Out at Spurs, Arteta Eyes Return Next Week (4 December)"
+   },
+   {
+    "at": "2026-12-04T15:43Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaHNpM2FUTGMwMFhyTGpqQVdZUGd5cndXRUdXczdySmpSd3cxN1lIcTduanpfSzRIeGZCQnY3anJOVFlOTG1fWnFsVlFPNDNMbUJZcW1lcU9Dd0VZWDdibzVUSUxoaGdCNFUzZ1RFcmtWUXgzLWFvZ0dLQVFtQUJoMGZhamV3b1g5U0gwVXZrYmFRaVk?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Arteta explains why Saliba played full 90 against Brentford"
+   }
+  ],
+  "kickoff": "2026-12-05T20:00Z"
+ },
+ "E0|2026-12-05|Chelsea|Liverpool": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Liverpool'da Chelsea maçı öncesi güncel ve güvenilir kaynaklara dayandırılan resmi eksik raporu bulunmamaktadır."
+   },
+   "hash": "4744efe9bacc",
+   "home": {
+    "eksikler": [],
+    "ozet": "Chelsea'de Liverpool maçı öncesi güncel ve güvenilir kaynaklara dayandırılan resmi eksik raporu bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:35Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTJYOUE2LUtMeFpWcmloTGo4MXpJSlBhN1RUUHNEUXBvMkc2SlA2dFVFMXdfQ0ljZG1OWnBDbTFKT01TSVJXQnFxOGNGaFFUck1nMkJPSTFYanVhSXA0cm8zZVFkZVdXSVRtdHhtaDVjY21IUzJVNkpGenFodHdmSUJZd1FnNGtoZGFnX3hfQVlJN2pjQ0FwNA?oc=5",
+    "source": "Football FanCast",
+    "title": "Xabi Alonso confirms long-term injury blow for Chelsea player before Liverpool"
+   },
+   {
+    "at": "2026-12-04T18:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVJpY2tuWjN3U2RFWlN2cEUxc0xIRTdvSEd5eVhCUFZZUkRCemI5TUpnSWV3aTZuRVlBTGlzaF9wUEFvZU5id0o1X3ZnbzMwRFpMMzlsRVdyaVd5NkhubGJTdjd0TzJraHgtMzJEOU83a1RMb1c0cUFSbS1OZVh4MWhTUjBEYlROV3czbHRuejU4M1JGYVJuWHRUZlRGQl8tVXZyU2FRS1JEUzFhZDFyMWc2QmsyRWw4UEM5OWJpTTRGY2lNcXoyTndoOWwtQ2stWkI1Tmh0UEFZc0NwTGJDbHN3aHl2WEpZ?oc=5",
+    "source": "London Evening Standard",
+    "title": "Liverpool XI vs Chelsea: Confirmed team news and predicted lineup"
+   },
+   {
+    "at": "2026-12-04T18:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXNmMXgtX2JFMFJtN0JidzQ0Q1VGTFZfaU92MUdqT3FwYnNpQkZMMTkxUE1DRnZaMmpaMGtxUnZZX211ZkpSM1FqYnh1QzM3ZW1aclFpWjdwOFdNXzdSVGFJVXdMZ0NMYXV2cVNkMFZYdlRtMzl5UFRWNFM5dlJUYUUya2NwUHhhWlJWdjY5Vnprdm9mQXlhS0N1blFzYUlHT0VqRGZIaTFWUdIBrwFBVV95cUxORGszb29hb3VvajNyWHJQaFVJblN1V2NINk1GWkxhY1Z4cDF0LXRubENWemFTdXJoa0VBVnpDNzdoVHdyLTBhaVZmQk0xTkl0cTZySExzQTY4RVdFR1Q3TUR6U1AwbTh4UnctNVdFLXJwcHlQVGl0ZFhTUDU5ZW03QlFQTTdISVlJeDhuaDlvOWlWRmZpNUdrbHE2QVVDajVHbDY1TFVoTHZ3bHY0S3cw?oc=5",
+    "source": "Liverpool Echo",
+    "title": "Isak, Gakpo, Gravenberch - Liverpool injury round-up as Andoni Iraola gets huge double boost"
+   },
+   {
+    "at": "2026-12-04T17:50Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdS1pNHRlZHNrbU9XZk5XeDh0VU5Ld2JSVUZwdG5LendLMHotbzNzUF91a1FSaG5CZk9EcWlmOWdkbnRHbVF3bXc0dzl2emdYVmVYbG1FVWhYRTQ0eDhTdXBybUh5Sld2VVdKV3p3alBJYUZhd29XVWZwUlFsd25ieDY1ZVFwQ1JwSXZiUUpyNWNRZWxwTUQwQWU0WQ?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Andoni Iraola confirms Liverpool injury boost ahead of Chelsea clash"
+   },
+   {
+    "at": "2026-12-04T17:50Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0x2bHpRRFhnWU9uQVA0dVphT2REZm1LdGd0T2JaN1BEazM4cktLa1BEV01XUVNTLTBqb3BZTGx0bDlhNm14c1pUY2QyaTFTZl9VMVB6T0Ftc282d0NsLWdIeW9jb3FVZ2hkUXl5UFlUUjJDeXk3Rm1nSEhfUjFrLUg4Ql9fdGE0S2s5MDFXOXY?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Chelsea dealt huge injury blows ahead of Liverpool clash"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:35Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTJYOUE2LUtMeFpWcmloTGo4MXpJSlBhN1RUUHNEUXBvMkc2SlA2dFVFMXdfQ0ljZG1OWnBDbTFKT01TSVJXQnFxOGNGaFFUck1nMkJPSTFYanVhSXA0cm8zZVFkZVdXSVRtdHhtaDVjY21IUzJVNkpGenFodHdmSUJZd1FnNGtoZGFnX3hfQVlJN2pjQ0FwNA?oc=5",
+    "source": "Football FanCast",
+    "title": "Xabi Alonso confirms long-term injury blow for Chelsea player before Liverpool"
+   },
+   {
+    "at": "2026-12-04T18:19Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDBGSHF2TUNLOUk4NmZaVVZ3TTc4YWNnTmxEVXNFNThXdHU4YjVBVGU0ZE5pd2VaaVVOWmxMMTdGdVRmRlgtcUVwTGtNSTZORDdCWU1qQUFsMDEzSkZtVjRWc2ppSFlsWU4yamVSc0FxblpWV0UyR3B2SnJGMnhHTy1iWHFiY0dTNGJ0eG1GMXVDLXJIZlRkdFJfQmhmOFk?oc=5",
+    "source": "Liverpool.com",
+    "title": "Xabi Alonso confirms Chelsea injury blow ahead of Liverpool in seven-player update"
+   },
+   {
+    "at": "2026-12-04T18:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVJpY2tuWjN3U2RFWlN2cEUxc0xIRTdvSEd5eVhCUFZZUkRCemI5TUpnSWV3aTZuRVlBTGlzaF9wUEFvZU5id0o1X3ZnbzMwRFpMMzlsRVdyaVd5NkhubGJTdjd0TzJraHgtMzJEOU83a1RMb1c0cUFSbS1OZVh4MWhTUjBEYlROV3czbHRuejU4M1JGYVJuWHRUZlRGQl8tVXZyU2FRS1JEUzFhZDFyMWc2QmsyRWw4UEM5OWJpTTRGY2lNcXoyTndoOWwtQ2stWkI1Tmh0UEFZc0NwTGJDbHN3aHl2WEpZ?oc=5",
+    "source": "London Evening Standard",
+    "title": "Liverpool XI vs Chelsea: Confirmed team news and predicted lineup"
+   },
+   {
+    "at": "2026-12-04T17:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3NwV3dvUG4tZm9hNHpmTnh1eW5uc1JJMnFWODdUR0FFUjlPSEtpdXg0SlNXMURCS2FBanZOeHJMYzFKMWticmN2WmhaeVo1Qy10UXpRNWppaGVCdE1UMGFRaTBXYll4eE04VjJhUHU3VVV3aU9Ha0RyeDk1U1VJa3NoQTZvZGItdEVycFdMajdNcV9lam10Z20tZXVsMFBtYzVQM0o1VnIzVUFBdDZmcXNqTGRERFN3Vkt3NDBrdmdGaDIxaWxSdNIBzgFBVV95cUxNM0kxazJ4TVFteGtFaW9MdnM1UzhZdXNMWWJTT3hpaWI3d05YamdKbjlleFBJYjdVczFtbWlYdU1vZDRIc1U4Qm9Xamo1U0ttUld1WXphbWFUSk55UXhkUzA2MUhOdDhhYnhFNG5OQ1dhRVhwUmtFSzJFOUhRUUlock5Hb3I4V1Y1aTdoTUk3a041SmxuVm11WDl6RVZaNXh2NXFzdFU2TkpabFVTb3FvU3cwUFN1SXZCeVU3YWxlcldDQ0ozSk41TFh6T0Izdw?oc=5",
+    "source": "Tribuna.com",
+    "title": "Jamie Gittens available, 4 others out: Xabi Alonso delivers Chelsea team news before Liverpool clash"
+   },
+   {
+    "at": "2026-12-04T17:50Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0x2bHpRRFhnWU9uQVA0dVphT2REZm1LdGd0T2JaN1BEazM4cktLa1BEV01XUVNTLTBqb3BZTGx0bDlhNm14c1pUY2QyaTFTZl9VMVB6T0Ftc282d0NsLWdIeW9jb3FVZ2hkUXl5UFlUUjJDeXk3Rm1nSEhfUjFrLUg4Ql9fdGE0S2s5MDFXOXY?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Chelsea dealt huge injury blows ahead of Liverpool clash"
+   }
+  ],
+  "kickoff": "2026-12-05T12:30Z"
+ },
+ "E0|2026-12-05|Leeds|Ipswich": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Ipswich Town'ın bu maç öncesinde resmi kaynaklara yansıyan önemli bir eksisi bulunmuyor."
+   },
+   "hash": "1c314e97e25b",
+   "home": {
+    "eksikler": [],
+    "ozet": "Leeds United'ın Ipswich Town maçı öncesinde güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMGwtMTVtVElzTTA3NzdMMkVlenR0WE5BdVphVkR4WEJLZk1sdDlyRkI0QURhZUNjMU45c09nZXVnNk5GeE1VTUhaaVl4Tzhuc19SVFJPd0x5NXhULWt0OGg2YmwxekNkM0ZkMFotUFJEOWVzRjd4Qy15ZWlZTUNQUEJwT0o2OUhRci1pdkRRZ3pIZDZfMGxCUEVGTVdTbnRpZ3NKRGU0VEhVOGltS2l4dFR3TEN5TlNFYk1V?oc=5",
+    "source": "MOT Leeds News",
+    "title": "Early Leeds team news vs Ipswich: Gabriel Gudmundsson latest as teammate in fresh blow"
+   },
+   {
+    "at": "2026-12-04T16:47Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWjdhY2JyYU5kMjJRNnJSenFhdkw2T1V1cXh6ODBZa1NRVlN5RXE5YzQxUFFnaFpIV3RObkVhR3l5WmdjRUpfODdhQ1F6TFhLTkVVSXB3bUVZeVg3amluNmlSSXNQSzdyNmdaVG5aQ2lxckh0V2lBS2Fld1FRUTdLdEJYa29vdEFVUnVQQmtDcGJZWVVEMVVfTjB4NmlPS0NCSWdiQ3gwRnBmaFJTbFBkVm41UG40TGM?oc=5",
+    "source": "Leeds United | Official Website",
+    "title": "Leeds United vs Ipswich Town: Team news, key stats and everything you need to know"
+   },
+   {
+    "at": "2026-12-04T15:36Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2JmZEFvTEFZQ2x2YmhVUFRQVjRibXNhV2JrTzNybmNtYnR3MmdKNEVQWkNUejVxRllTdXhiYU9HZlc4Rl9wXzJLTWRsdGRzZHdHTDdmaGhBSGNyMG52UzhERmxBcnotTUo3TC1rTXNUZzN6TUVMLXVnRkp2ZTYybWZjc2trZ1RJSFYxcFFaUDg5WnFDLVR5dWppc3VZblpxYVBPVktMdnU4OUVtOWNVMDRaYmJWRGJoOXc?oc=5",
+    "source": "TNT Sports",
+    "title": "Leeds United vs Ipswich Town: Prediction, Tips and Odds | Premier League"
+   },
+   {
+    "at": "2026-12-04T15:20Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVFUNlR6dWJGeGVaWXl4VXpZZWtJZlpBOHhjNTYzaU9vNUNJWm5FbnZxYmNLTmdVLTJZR0FVcjBWazZfYm4xR0ZacTVoRnFtSkJMb2J5Z3gwWl9QU2swOWFwYnAwYTlpOUxUUHktN1o2bWZfZGRoQmd3VzR3SjVLR3Bnd0I?oc=5",
+    "source": "Last Word On Sports",
+    "title": "Leeds United vs Ipswich Town: Team News and Predicted Lineups"
+   },
+   {
+    "at": "2026-12-04T15:12Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1dRdUZ5V2t1Y0h4aFpNTjIta1NDejlqbndwdllHOXRETnEwME9uaWUxeENfM2R4Zlk3Qkc0dlZ0cDF4UkJ5NHNXUlEyTU5xOUxEUTI2VGo0d3gwdW5hSUdUMGoyblBPWC1xZlhTM3dvejJRb0hRMXc1cU5sUU1yWVRQMHRVUXhTMGhUNm9xQkxVbEhWSnZTU3lkZndfZE9ySGhzLUYzOA?oc=5",
+    "source": "news.bet365.com",
+    "title": "Exequiel Palacios Injury Timeline: Gary O'Neil confirms extent of hamstring worry"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMGwtMTVtVElzTTA3NzdMMkVlenR0WE5BdVphVkR4WEJLZk1sdDlyRkI0QURhZUNjMU45c09nZXVnNk5GeE1VTUhaaVl4Tzhuc19SVFJPd0x5NXhULWt0OGg2YmwxekNkM0ZkMFotUFJEOWVzRjd4Qy15ZWlZTUNQUEJwT0o2OUhRci1pdkRRZ3pIZDZfMGxCUEVGTVdTbnRpZ3NKRGU0VEhVOGltS2l4dFR3TEN5TlNFYk1V?oc=5",
+    "source": "MOT Leeds News",
+    "title": "Early Leeds team news vs Ipswich: Gabriel Gudmundsson latest as teammate in fresh blow"
+   },
+   {
+    "at": "2026-12-04T16:47Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWjdhY2JyYU5kMjJRNnJSenFhdkw2T1V1cXh6ODBZa1NRVlN5RXE5YzQxUFFnaFpIV3RObkVhR3l5WmdjRUpfODdhQ1F6TFhLTkVVSXB3bUVZeVg3amluNmlSSXNQSzdyNmdaVG5aQ2lxckh0V2lBS2Fld1FRUTdLdEJYa29vdEFVUnVQQmtDcGJZWVVEMVVfTjB4NmlPS0NCSWdiQ3gwRnBmaFJTbFBkVm41UG40TGM?oc=5",
+    "source": "Leeds United | Official Website",
+    "title": "Leeds United vs Ipswich Town: Team news, key stats and everything you need to know"
+   },
+   {
+    "at": "2026-12-04T15:36Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2JmZEFvTEFZQ2x2YmhVUFRQVjRibXNhV2JrTzNybmNtYnR3MmdKNEVQWkNUejVxRllTdXhiYU9HZlc4Rl9wXzJLTWRsdGRzZHdHTDdmaGhBSGNyMG52UzhERmxBcnotTUo3TC1rTXNUZzN6TUVMLXVnRkp2ZTYybWZjc2trZ1RJSFYxcFFaUDg5WnFDLVR5dWppc3VZblpxYVBPVktMdnU4OUVtOWNVMDRaYmJWRGJoOXc?oc=5",
+    "source": "TNT Sports",
+    "title": "Leeds United vs Ipswich Town: Prediction, Tips and Odds | Premier League"
+   },
+   {
+    "at": "2026-12-04T15:20Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVFUNlR6dWJGeGVaWXl4VXpZZWtJZlpBOHhjNTYzaU9vNUNJWm5FbnZxYmNLTmdVLTJZR0FVcjBWazZfYm4xR0ZacTVoRnFtSkJMb2J5Z3gwWl9QU2swOWFwYnAwYTlpOUxUUHktN1o2bWZfZGRoQmd3VzR3SjVLR3Bnd0I?oc=5",
+    "source": "Last Word On Sports",
+    "title": "Leeds United vs Ipswich Town: Team News and Predicted Lineups"
+   },
+   {
+    "at": "2026-12-04T15:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0NqWTBOYzRSYmloMkZ4VV8wbDJ6dFFZakxDZS1oeEl6WUxKSGVyMFUyN0FyNUZMSlhkTUdvS2Q1bE1wSWJ1cnNrX2c1Zy1sUUVYSVhSQUF6LWM2ZWx3T25pUEtLSWJ4NndBeFB0bjMwM05NYTBxQW5sWHNJNHFsaFFwa0NIMHhIVkhYaVFFYTBYMHRSSEdxLS1wVGtfdUpqREFpOUgwNWFBY01aUDQ4cl9QczAyRU9vUE1KQnUtSTZQQnltUmZyT2VIUVUzelEwdjhCWQ?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Leeds vs. Ipswich injury, suspension list, predicted XIs"
+   }
+  ],
+  "kickoff": "2026-12-05T15:00Z"
+ },
+ "E0|2026-12-05|Man United|Coventry": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Coventry takımının bu karşılaşma öncesindeki eksik oyuncularına ilişkin son günlerde güvenilir kaynaklarda yer alan net bir sakat veya cezalı bilgisi bulunmuyor."
+   },
+   "hash": "d40fcb7d6d06",
+   "home": {
+    "eksikler": [],
+    "ozet": "Manchester United'ın bu maçtaki sakat veya cezalı oyuncularına dair güncel ve doğrulanmış bir resmi eksik listesi bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:22Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYkU1VGNZcVc4TUpxS25qcFBCNDdSbi05dDUwTmxDU2NuWGhZYUphdVJOQkpRVXpidDQ5NjZOaTRkUWlpTDlrWTJYMFI2YzhFNVQwSDBlUWszSlh6clJIT2F1Qi14T0hhT0ZieGZ6bVFmejQzaFVVbk4wX0FadUNCQzN2QnFqa09LQkhwZ3plZkFESzBoYnlIbnhxVXF4QldCSGx0ZV9SbW42cjlGNXlrRHpIRXNRT3FjZ2JTWUh3WXU3YXN1Q21HNTNMTjljR3d0b0JlT21wZE9DV1p2YnfSAeMBQVVfeXFMTWZTS3NvYXFiNU0zcnFuakpHRVNXVk9jNTZqNmVIMWpFWDRwbXdSUGN6c1U3ZzdfRkxOc00wVGlXT3JrbElDdlNKQm1HRGlxaG8zWWZGN3Z5OUpPN1dELTRGTXoxSkNPWjQybEkyc0d6SW1Id3JCVHNBQmttOHFNb1ZVT3JiYmN6LXJBNklhXzhSZ3UzSGN2bjcyQm8waXRaY256dEpzZUg5SFN3TkNWTHMzWTc1ZnRWMlh3REI0bVJtSmFrbXVSLS1SU0pEMWJ0UXplUkVvV0NMWnBhS3htM2hDeWM?oc=5",
+    "source": "TheHardTackle.com",
+    "title": "Manchester United vs Coventry City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats"
+   },
+   {
+    "at": "2026-12-04T18:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXM2cXo0aXBOTG9iODZnall4cU5WUXNwX1dTY2hsZDlqSGNoWTE5dDlkM2s4a0VqU1RERG1RcVZHWXpqRUhlcjZjR2tfOEtYVU1yRlFfSkFWa2p3UUlvNHFXemxjWFNpRzBqNnpRRVBPNVZqMi1QUjBVSVRDSVc4a3daQnhGeEg2dVYyanM4dVNKME5W0gGaAUFVX3lxTE9WVWVJM19oRUIwTE9OSGdHSDBWTjJXNm5iemVVTGtJZEw5SDRTMzZ1LXNzZXVrclBzRWlDVWlrcElfSVdUOVpIYV9UR20xeFhVTTRWWExMdGgtMTV3NEhsdjN5UThOU1c1RkVZWDlFaWRtM0F0VGNhSmh1Ml9xQlpnQ2NsMkFPMjQ5RHE3SHJ6dzdqejF4M0RiVUE?oc=5",
+    "source": "Tribuna.com",
+    "title": "Manchester United vs Coventry: Team news and possible lineups"
+   },
+   {
+    "at": "2026-12-04T17:21Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHZZTEh4N1dldU43TFI0MFVuS3JULVBkLXFqV1JnOWU0MmlLalBfamZBeXVDeVlTZHZWbGJhaFBBSC02N291ZXR4b213bkp6SXRTbGpjek1hUE1DSHhXdlN5VnVFWTZFTDB6eGZHSG5qRnB3WW4yRjRadVFwRlF2N2lTUE9SSVdTNzN3T0JBZVpFOE1tZDhscTRqV0Z4TFpKWlhZNi1BR1U0MkJHN1HSAbMBQVVfeXFMT29Deko4TEotcEtzR3RjdDY0d0s1Zml2SF9BcUlDM29nbG01V3cxcVEtWHQtTlJiQXVudHhVWUNvRzBuSC0xWnd4UVlXTVZTX2hvQTNuN2Zsa0d5S183NGNUZVc4UzFlQl9vWU11Mm1lVkMweC1hRjVVVzF5d19YZkFUMDJ5MVl3Ty1uU0JHVGdJRjdLczZ5SlNxaEN3bkxuUmFTUjNrc3JUcVdSZ2RZcU1sdFE?oc=5",
+    "source": "Manchester Evening News",
+    "title": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow"
+   },
+   {
+    "at": "2026-12-04T17:04Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUNka2R2WmNOQlotcXRzcFBGek1QWnVGWUx1a0RwMUNMbEdYaks3MHRMRjdOM1RraTF3d2I2Ui1xMTFJdGllMjh5N3kyX3B6d1JublZidFNBSkVkSDMxVWQ3ZndVMzhWQUNqYjFuNEJhMnZlMzhDSU9GSGZNWlk1TDd0eVdjUXM4MlhTVkstTnpESlRQWUJDN0hJbFMxVW1VcnI4c1RIa9IBrAFBVV95cUxOQ0RfSGJnbHNqb0RjSzNaR3BDODJtaHVodlpYNW02c0F0ZUNQcHFmNTdUWmNXc21JV3lkYjczQ3IyU0VQb0Zvc3lFLVI4cjBncmxiUlV0SnVqSzYwbm9lRlZRdWZUb25HUGozNnEtRXFmQmdfSXNud0ZtNzg5NlFrSzluT0xVTUFfbFd1VXFGQ2c2S0pFN1V4WUNvZ0l6UTZabTU5aVRtUlByRERQ?oc=5",
+    "source": "Coventry Telegraph",
+    "title": "Haji Wright reveals 'crazy' moment he realised full strength of Coventry City fans"
+   },
+   {
+    "at": "2026-12-04T16:45Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGtTUjQwbHN1S0JSYWtnMkgwU2tXZ2phWmUxRVRSVzVhWEdUbUc4eUxMVmhlWDV0bEhSTlVoWUs1TVdkWWw5SWxJWFVWMDdNS0ZOT1ZVNkc3TWNMbHlFeG04OGFhWEdlRHZnTlhzMHlxdUswd04yNzh5V1ZHVjdQUUZsNUFSUi1EZ2RQcHFPa1VjdU1Vb0hjbUpSVGxSUlliQUJIM2ZfMzdvWGswTVRtR1dBSktGRWg3Z0hlOUZWX1htdw?oc=5",
+    "source": "TNT Sports",
+    "title": "Manchester United vs Coventry City: Prediction, Tips and Odds | Premier League"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXM2cXo0aXBOTG9iODZnall4cU5WUXNwX1dTY2hsZDlqSGNoWTE5dDlkM2s4a0VqU1RERG1RcVZHWXpqRUhlcjZjR2tfOEtYVU1yRlFfSkFWa2p3UUlvNHFXemxjWFNpRzBqNnpRRVBPNVZqMi1QUjBVSVRDSVc4a3daQnhGeEg2dVYyanM4dVNKME5W0gGaAUFVX3lxTE9WVWVJM19oRUIwTE9OSGdHSDBWTjJXNm5iemVVTGtJZEw5SDRTMzZ1LXNzZXVrclBzRWlDVWlrcElfSVdUOVpIYV9UR20xeFhVTTRWWExMdGgtMTV3NEhsdjN5UThOU1c1RkVZWDlFaWRtM0F0VGNhSmh1Ml9xQlpnQ2NsMkFPMjQ5RHE3SHJ6dzdqejF4M0RiVUE?oc=5",
+    "source": "Tribuna.com",
+    "title": "Manchester United vs Coventry: Team news and possible lineups"
+   },
+   {
+    "at": "2026-12-04T17:52Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2FTaExWNHY4b2d3Y0d0blY2b0VsbklpOEVTME9EYXhPbVo3d1ZxNUNtal8taDRJOUduZUZzU1dzeFlDYVZKLS1NZXF1S1hINkt3WHlMbUFtdFllRHZNWXk5Y09oT1g1dzJ3X0xqSTBhd0E3cm1IdTRYREQwZmRTdXZ0YWh2TEVxN04yQ0lIcVdrZHRPb0tSdExVUEpZTlZmZVBiOTRoUUQ2MVB6ZW55M0NoQmU1bU1QZnc?oc=5",
+    "source": "Citi Sports Online",
+    "title": "\"Antoine Semenyo ready to help Manchester City after injury recovery\"- Enzo Maresca"
+   },
+   {
+    "at": "2026-12-04T17:52Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWhFTEg2TTFwV2pORjlVcU5NQzdmWVRDWWYzZkJuQzBFekxsc0NXeEVFYldDdFNYb2dSMzdVR3piNnZFczRGWWFrbVpEMW1WeExXSVkzQ3Q0bDRMWU1tZmhQV0l6VDN0MG5HNEpRRHdySVlxa3RNb3pySFNUblJSYy1wWW9DWjUzTVRQYXJn?oc=5",
+    "source": "The False 9",
+    "title": "FPL Team News: Cherki and Mbeumo Bench Risks, Thiago Back, City Fit (4 December)"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3JqekFEV3g2VEc5S0RQTDNCOU9Jdlo2X1BSN2lfRXV4TkgtVUxkS2txNHlIRnloNjV6VFhkQnVuRm9JTkVMZlpFbTdQRVZLNmtfN3FCMXltbU9obUxzclZKR1hPWWdVTmhEMFU4SGFvWXFnNkNnU1plOHRkUzM0TkhrWlA3V0trenI1NzVZUW5MTXFhdHZBWjFFVUVJTVBUVzhHZWl3S0ZhLVY1dnNJMFZvRlRCdHFISTZSUw?oc=5",
+    "source": "NewcastleWorld",
+    "title": "Sunderland hit with Premier League ban ahead of derby as Newcastle United duo at risk"
+   },
+   {
+    "at": "2026-12-04T17:21Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHZZTEh4N1dldU43TFI0MFVuS3JULVBkLXFqV1JnOWU0MmlLalBfamZBeXVDeVlTZHZWbGJhaFBBSC02N291ZXR4b213bkp6SXRTbGpjek1hUE1DSHhXdlN5VnVFWTZFTDB6eGZHSG5qRnB3WW4yRjRadVFwRlF2N2lTUE9SSVdTNzN3T0JBZVpFOE1tZDhscTRqV0Z4TFpKWlhZNi1BR1U0MkJHN1HSAbMBQVVfeXFMT29Deko4TEotcEtzR3RjdDY0d0s1Zml2SF9BcUlDM29nbG01V3cxcVEtWHQtTlJiQXVudHhVWUNvRzBuSC0xWnd4UVlXTVZTX2hvQTNuN2Zsa0d5S183NGNUZVc4UzFlQl9vWU11Mm1lVkMweC1hRjVVVzF5d19YZkFUMDJ5MVl3Ty1uU0JHVGdJRjdLczZ5SlNxaEN3bkxuUmFTUjNrc3JUcVdSZ2RZcU1sdFE?oc=5",
+    "source": "Manchester Evening News",
+    "title": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow"
+   }
+  ],
+  "kickoff": "2026-12-05T15:00Z"
+ },
+ "E0|2026-12-05|Nott'm Forest|Brighton": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "Kaoru Mitoma"
+     }
+    ],
+    "ozet": "Brighton'da Kaoru Mitoma'nın sakatlık durumu nedeniyle bu maçta forma giymesi belirsiz veya sorunlu."
+   },
+   "hash": "6955d9125c9a",
+   "home": {
+    "eksikler": [],
+    "ozet": "Nottingham Forest'ın Brighton maçı öncesi güncel eksik oyuncu durumu güvenilir kaynaklarda net olarak yer almamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:32Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdzIwRWJoQ1ZXZm82WUtlMlpVR2xuX29uNWRzM0pwY0RzTkNnbDM5TkZXZHJHcUtZdmJ6UmR2Sk5pYWg2c1FxaXNNYjFFbmYzRGhSdUlSNGh0RnBKQnM0UG5zbmZiY3k0LWlxdFdxNXZZUzBpb3dkbkliZVZoYjJOSklHbWhFTXg4al9aS3JHN0Nud1dVaG1OYTRYMUk4UThPOE41V0R4Q1pMTzV6SGhhampGcEYwUFdocE4waGs5SUFfemROYlo5dnB2cXJxd3RWUE1udWhYZGF2SjFKb3pLMk9oTklhcVdxVzVNc0hoRTA?oc=5",
+    "source": "Sports Mole",
+    "title": "Nottingham Forest vs Brighton: Fabian Hurzeler out to achieve managerial first in Premier League clash"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFdKajRzM04xUUdUX20wUjVXbC1pUHhhVk84UmtnTG5aWlQ4a3B3QVpobTRWcGZrcGUyaTdGbUVsLVhfRFRIR3NtNXZwMlJTT2VDWUtQWVEtUFBzYU42UHNFX1lwYTd2b015TE5HZDZCY3UzRThmbTF6UDl4TklBMmpiT2gzTFpJeHZtbDd5RjFDQklzZ1I3SjFLSmctSVk5NDMwczFJOXE3QnI2aEptcnVwcDE4RzRFQmVDNUNwbHlTQmZPQWxMX2ttbVVDc2hYTDh0UXFqSmxldzBoMlRaNHJMQnNUZw?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Nottingham Forest vs. Brighton & Hove Albion injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-04T15:31Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOGxUSWdXa0RDa2ZsblNuWnJrMEdyOXp0R0JZaWxBM3NwMGNYY0JKdnR4MG55WUpNU0FYaFB2UExxMDYxcnVITUs4dUpqYTZ5c2dBOTFySmVTbU96YTNBYVg0RFU0ZzJMd3FrTGZqTndxVUNDbHdERVN6TjctUElnaTYxT2xBSVU0REZYeGduS3hvNThjb0VVZnJpQ3hmd0oxZUlHXzUzQkNCeUpiVmZ2ZVBKMllaVjNNUmZPTTZ1eER1aHhsbkk3ZmdnRVNsNWFIRHlSYVRkODRKYzdJbkIxZVE0WHZqNjZtQ2Qxd2ZNMTNQNUdYTjIwSnFCZnlqREljeE5UeF9n?oc=5",
+    "source": "SussexWorld",
+    "title": "Brighton injury latest: Fabian Hurzeler explains Kaoru Mitoma setback ahead of Nottingham Forest"
+   },
+   {
+    "at": "2026-12-04T15:05Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVnhXOGRyWTd0c21JcU1ZN2Jfc3JLS3hQeDl3N2hPc0FHSDctblhIclQ3a25Rc0tlSkE3UERlZ0ExdktXeUZxcVBfT1prSjZSdzJRNkFCTzUtWHRSY0hBNVlHaldYOWowM1RNam40ZEZsRUdiOU9GcVhPSkktd2FRcF8zaXFpU0ZDUTJ6c3RXVnY5YU0xXzNiQw?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Glasner on McAtee injury, Wood confidence and Brighton"
+   },
+   {
+    "at": "2026-12-04T14:51Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1hGX2k2UlZ5VXBzaXZGOTV0RUFIclZtaGdxNy1mYWM5bGMzTk5qOFo1Z1ZHNWRNMEloZnRyTXFyQkhGMHM1V2E2QXdpbHJwWlJuOU5TbjFXN0gtLW1udVl2dW93Q0lHcXpSbjFjV2hvOXVzNjhGUzRDR2swdWxxTFNPYUlCRUtoTjVZWm5paUtTd0RtbXluSVhWSGxQU3RERGxDb3hKQmY?oc=5",
+    "source": "Nottingham Post",
+    "title": "Nottingham Forest dealt huge injury blow as update on duo provided ahead of Brighton clash"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFdKajRzM04xUUdUX20wUjVXbC1pUHhhVk84UmtnTG5aWlQ4a3B3QVpobTRWcGZrcGUyaTdGbUVsLVhfRFRIR3NtNXZwMlJTT2VDWUtQWVEtUFBzYU42UHNFX1lwYTd2b015TE5HZDZCY3UzRThmbTF6UDl4TklBMmpiT2gzTFpJeHZtbDd5RjFDQklzZ1I3SjFLSmctSVk5NDMwczFJOXE3QnI2aEptcnVwcDE4RzRFQmVDNUNwbHlTQmZPQWxMX2ttbVVDc2hYTDh0UXFqSmxldzBoMlRaNHJMQnNUZw?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Nottingham Forest vs. Brighton & Hove Albion injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-04T16:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazI3czRUMlVzeGF2YlFkT09ndnVSb2EwdVRxZTJPUEI2dWw3RGU0VDdDZkp4MEhybzJDOXJuRDRIdzF2S2s1SmxRSjgtd1R3YkFlY29sMGM1UWpzNXlRdldyLUQ2R3JhSUlCckpqamljdnpGX2RSSkF0YVQ3Q25Na2lVV1lSbWZ1aEF6cTRVRnVqZ0FEc2dBa1lJZE5WSGt2cDVKUklqNVQ?oc=5",
+    "source": "Premier League",
+    "title": "Predicted line-ups for Premier League teams in Matchweek 14"
+   },
+   {
+    "at": "2026-12-04T15:31Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOGxUSWdXa0RDa2ZsblNuWnJrMEdyOXp0R0JZaWxBM3NwMGNYY0JKdnR4MG55WUpNU0FYaFB2UExxMDYxcnVITUs4dUpqYTZ5c2dBOTFySmVTbU96YTNBYVg0RFU0ZzJMd3FrTGZqTndxVUNDbHdERVN6TjctUElnaTYxT2xBSVU0REZYeGduS3hvNThjb0VVZnJpQ3hmd0oxZUlHXzUzQkNCeUpiVmZ2ZVBKMllaVjNNUmZPTTZ1eER1aHhsbkk3ZmdnRVNsNWFIRHlSYVRkODRKYzdJbkIxZVE0WHZqNjZtQ2Qxd2ZNMTNQNUdYTjIwSnFCZnlqREljeE5UeF9n?oc=5",
+    "source": "SussexWorld",
+    "title": "Brighton injury latest: Fabian Hurzeler explains Kaoru Mitoma setback ahead of Nottingham Forest"
+   },
+   {
+    "at": "2026-12-04T15:13Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM194enh0UUo1NEU0YkJBdERTUHBpcGtPaVhpOHU3RF9pNUJxSWUxazFSTGFPQndLU2ZqV21tODh2aHQ5TFVfNWFVZTdtdXEtS0diU0lXMDBYRXJXbjUybnRuS1oxekNsUXlncDNFeDhPdmRRdUFNQ2hsdElFQlFiWThyaXhFeXZFOGlySGJUd0M2RF9mV0E?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Nottingham Forest star facing a month out injured"
+   },
+   {
+    "at": "2026-12-04T14:52Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMk5Wa2xlSFFxVm4yczhab2FXLURLT1ljd0x3MkZXOXl4YlViblh4VU15NGpWVFotUFI3UTNQNXYyNlN3S0V6eVBGTGN2TzgtdEJlNm1la094S0kzUnhZVDAta211S3ZtR2tONU5KR3BYS05VYno2VFF0aV9xaG15NmJoN3NDLUxwTnFCd2hpNFB4bEZqVHVyM3owTkVpUzFLRVYtMG45RVVvd2lwdUstOVluTjh1TGM?oc=5",
+    "source": "LiveScore",
+    "title": "Nottingham Forest star facing a month out injured"
+   }
+  ],
+  "kickoff": "2026-12-05T17:30Z"
+ },
+ "E0|2026-12-06|Everton|Fulham": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "Oscar Bobb"
+     }
+    ],
+    "ozet": "Fulham takımında kasık ameliyatı geçiren Oscar Bobb 2026 yılının geri kalanında forma giyemeyecek."
+   },
+   "hash": "83d9f0806d46",
+   "home": {
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "James Tarkowski"
+     }
+    ],
+    "ozet": "Everton cephesinde savunmanın önemli ismi James Tarkowski'nin Fulham maçında forma giymesi belirsizliğini koruyor."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T17:00Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWTBxZkdCZ1hxN2tLVm5kaUt0OGVGQndMcHZlcTZyOHpPMjZWY00xUnpLaU0zSmF5eldQc2N1SFBWRDZHZ1ZTT0JaREEzNE4wWFY3RUg0SE44TEVvMmVxRG9famRONVNVVzJaTEVfVnhBUDFwUGgxRHMxUEYwX2hBMDYtWnFBOV8wWDNsM09PbkZfdFVQT0ltRHJlZFJPaWluT2w2N0ZxM0NTRy1WUXZZb24wUG02NnZoaHhkVWpNUlViTzUybVd0dktBZXgwREFBYU1SYVdGTUViRktoY3c?oc=5",
+    "source": "Racing Post",
+    "title": "Everton vs Fulham predictions: 9-1 Bet Builder tip, team news and odds"
+   },
+   {
+    "at": "2026-12-04T14:41Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd09YWHo2VkZlMXVhVE0zbXF2WjlMMGY4Xy01RzJHcjZZRGM1WDNYYzhoczlkaklUSExJdzNyUU1ZN3RGWTFXaTJfZVhjWXhCOVllLUNzUnpIS2IyXy10OVl6SmJMTU5KMGxYb1c4Ymw2NWlYQkh2MjUyWjZ1cC1lRjUwVkQ2b1R6T2xVSjFLU0R4UGlUcXhnVVQyTEdGMlA0WmpENUhDelg?oc=5",
+    "source": "www.razonysaber.com",
+    "title": "Everton vs Fulham: Muniz tests a defence missing Tarkowski"
+   },
+   {
+    "at": "2026-12-04T14:13Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2pBb0F1SzRVcHZJSTE5QnZMd2pGRG1QZS1fb3RMM3ZieDZDYmJOcjgxU2N2V2Jnb09lY2c1RVZUdDd2SU1ycUIxTjI4Z1pqLTJOZmxjVlNxSk85UmtlTjJ0SDNUZDVBUXlFeTRFT24zUnNnbVYwTWJvMkhzUGo0SVFQWHNIaUd1ZFVN?oc=5",
+    "source": "Everton FC",
+    "title": "Everton Team News For Fulham Clash"
+   },
+   {
+    "at": "2026-12-04T14:08Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04MWZXUEMzQ3hoYTlGdF9aOG12SmtnSFVNQ0FxaGxvZS1TdDZDcERQUUdtSk5qUm15ZU41bF9wTW9XQkRzY1pQbFFVTVlPZzQ?oc=5",
+    "source": "懂球帝",
+    "title": "Oscar Bobb to have groin surgery, out for rest of 2026 in Fulham blow"
+   },
+   {
+    "at": "2026-12-04T14:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS19OdjJBUUxvb3kyWXhjX3hWMUtaeGt5R1ZESTdLMUFXVDRpd0J6b0ltTEExdXh4eldGOFQ0YWpRakl1RmZPNWVKZFBJUlQzMXlLcUkyR1NYcGFFblFXYzhRazJ3THh6cjFuekZrOXRPWjVYNi0yMmlYZ0FmTUFNTTROWVZzZVpqVHBvTUtTM1lIRkJETHNkVk15RDlkd0xXNmZkMnFlOWtUalVWWTBpVFZna0NzOTdaZ2dFNA?oc=5",
+    "source": "playmakerstats.com",
+    "title": "PREVIEW | Everton vs Fulham: team news, lineups, predictions (Premier League 06/12)"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:06Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94VWNHZi1DRHpGcWphd01wZ2RoVnp5ZE9sME9VUGxTSWhiZGVGV0JFNEhoZ054a0E5R3dENTRWQlVPVDZiam81M1B6aHM1TjVkVm83cEdEbko3RzhwLU5oU3ZybTY1dDdHRmFEaFhTMFQ?oc=5",
+    "source": "Soccer News",
+    "title": "Prediction: Everton vs Fulham"
+   },
+   {
+    "at": "2026-12-04T17:00Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWTBxZkdCZ1hxN2tLVm5kaUt0OGVGQndMcHZlcTZyOHpPMjZWY00xUnpLaU0zSmF5eldQc2N1SFBWRDZHZ1ZTT0JaREEzNE4wWFY3RUg0SE44TEVvMmVxRG9famRONVNVVzJaTEVfVnhBUDFwUGgxRHMxUEYwX2hBMDYtWnFBOV8wWDNsM09PbkZfdFVQT0ltRHJlZFJPaWluT2w2N0ZxM0NTRy1WUXZZb24wUG02NnZoaHhkVWpNUlViTzUybVd0dktBZXgwREFBYU1SYVdGTUViRktoY3c?oc=5",
+    "source": "Racing Post",
+    "title": "Everton vs Fulham predictions: 9-1 Bet Builder tip, team news and odds"
+   },
+   {
+    "at": "2026-12-04T15:23Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORmkxSjVUTThta1VqS3hVVDVpUUlkVEU0MWJzQ01KRGlwd29pV29pSmY2aG1zNTIxbWwxMlhESGlONDRfaTQxdEs2WjRfbUxwZ0IwQTl3MzhobGR2a19hR2lRU2N2Z1hQM1ZLWTJOMjE5THd6Zmx6QWFNVlVMTFJaQy1qRGpXblVzRW9RWGlHVDh1MHl4MmJv?oc=5",
+    "source": "Read Everton",
+    "title": "Christian Norgaard to seek second specialist opinion on Achilles injury, says Everton boss David Moyes"
+   },
+   {
+    "at": "2026-12-04T14:40Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdks2bmZvR0xkbU1kTlBJTUZwYVJGYnR0SUdpMTQ2VGU1aVlGMEtYV19YekMzb1M3TU9IeHlwcnM3c1BWdmhMSDJLLWxoWDI1Q1JPNFFSVElRbEN5TEJZLTF6WTE5Tk51b3dHRk00eU1BTlRnTTZyc2swWVRJcFV2RzQ0ZncxU1VqUjZYNFZkbw?oc=5",
+    "source": "Read Everton",
+    "title": "Moyes unsure Everton can shop at the top end of the market in January"
+   },
+   {
+    "at": "2026-12-04T14:13Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2pBb0F1SzRVcHZJSTE5QnZMd2pGRG1QZS1fb3RMM3ZieDZDYmJOcjgxU2N2V2Jnb09lY2c1RVZUdDd2SU1ycUIxTjI4Z1pqLTJOZmxjVlNxSk85UmtlTjJ0SDNUZDVBUXlFeTRFT24zUnNnbVYwTWJvMkhzUGo0SVFQWHNIaUd1ZFVN?oc=5",
+    "source": "Everton FC",
+    "title": "Everton Team News For Fulham Clash"
+   }
+  ],
+  "kickoff": "2026-12-06T14:00Z"
+ },
+ "E0|2026-12-06|Newcastle|Sunderland": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Sunderland takımında derbi öncesi kesinleşmiş eksik oyuncu bilgisi bulunmuyor."
+   },
+   "hash": "04ab418e5c82",
+   "home": {
+    "eksikler": [],
+    "ozet": "Newcastle United cephesinde maça iki gün kala resmi kadro ve sakatlık raporları henüz netlik kazanmadı."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56VFBpMjNKQW1jMlNPWVNKcFJNaGlLMXpoOWc0WlpvM252bmExaldDTmZTd0RsQkQ0VDNndE9PbmFTNGNYTkVXWHl5cHpyQXVWajJ3UUFYWlIxUEFhSmhyQTZCQ003OVAyQkhRbTJtUkkwVVdHSVAxeFRfVQ?oc=5",
+    "source": "The Sports Bank",
+    "title": "Newcastle vs Sunderland Team News: Sean Steur, Matias Fernandez-Pardo, Joelinton, Granit Xhaka"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3dqbTBIaUw3Vng1aFZVRHhmNUx5eTVQSlRyWU9jT0NTajItenFGTHF4eWs3Q1VaaU4yREtqTkdLYVJfdnNJX0ZON2xKQ0E0RnRiRFdzRTQzOUxDdFVFNjlMUmhMZ1lCUk1TeVpONXhRWUI3aHlfUUdLZENsckkzQjhzdG51bndNWU9kREI2cF9hQ3J5SktvampreWxadFIxS2g3aWZCYXUwOFBjdU5GOHh3?oc=5",
+    "source": "Sunderland Echo",
+    "title": "Newcastle United vs Sunderland: How to watch, TV details, kick-off time & team news"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3JqekFEV3g2VEc5S0RQTDNCOU9Jdlo2X1BSN2lfRXV4TkgtVUxkS2txNHlIRnloNjV6VFhkQnVuRm9JTkVMZlpFbTdQRVZLNmtfN3FCMXltbU9obUxzclZKR1hPWWdVTmhEMFU4SGFvWXFnNkNnU1plOHRkUzM0TkhrWlA3V0trenI1NzVZUW5MTXFhdHZBWjFFVUVJTVBUVzhHZWl3S0ZhLVY1dnNJMFZvRlRCdHFISTZSUw?oc=5",
+    "source": "NewcastleWorld",
+    "title": "Sunderland hit with Premier League ban ahead of derby as Newcastle United duo at risk"
+   },
+   {
+    "at": "2026-12-04T17:00Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZktSVE03d3lHaDBjNWJRdTdsc3pycVAzTlFnSEJmRkhITUFBWnVNc08xd2N2dWJXQ2NVUlpyWlJtM1BDWmotbEd2Sm5xRFJaVW9PdUNyOTd4NkoyMkRSQ2VLclM3RHFRcklGVVlqYjJnaW9jbEZfOG9ZMzhXV2pkdlhrRzRnaVcyOVlMMVBVbGgtY2ptck5qZlV3MTN3N01TMTNEV0dlUC11UHM4QzhQblpNNGFtR0dCQ29KSmo4TTFrRnNoN0RLcG1ob0hHZlB4ZDNhNUt2cFlKZnBhbFByc1EtU3JjZw?oc=5",
+    "source": "Racing Post",
+    "title": "Newcastle vs Sunderland predictions: 6-1 Bet Builder tip, team news and odds"
+   },
+   {
+    "at": "2026-12-04T16:45Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVk1THhzU0pqbUZGa1lOVXloWmtpaU1mdXFtVmQwS3dxM0JEd3l2SU1aUHJMcndWdUFiY0VhcTZCSDRHdm5uYklNMjNsVC15SG0xWlpLNEpWU2NmZUZxakpSY18yZXhIMWFIWld0RGFYZTNXVExtYkdxQ2w2UzlYQTFCXzEyZWlPR01PWndTa0dxQ1NFNXRmWXVuMWZxYjVmMS1WSVc3M2VEczA2ZmJGS01JRjU3YTQwb1Q0S1RtMEFLeE9HcDRuMA?oc=5",
+    "source": "Sunderland Echo",
+    "title": "40 brilliant photos of passionate Sunderland and Newcastle United fans at derby fixtures - gallery"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3dqbTBIaUw3Vng1aFZVRHhmNUx5eTVQSlRyWU9jT0NTajItenFGTHF4eWs3Q1VaaU4yREtqTkdLYVJfdnNJX0ZON2xKQ0E0RnRiRFdzRTQzOUxDdFVFNjlMUmhMZ1lCUk1TeVpONXhRWUI3aHlfUUdLZENsckkzQjhzdG51bndNWU9kREI2cF9hQ3J5SktvampreWxadFIxS2g3aWZCYXUwOFBjdU5GOHh3?oc=5",
+    "source": "Sunderland Echo",
+    "title": "Newcastle United vs Sunderland: How to watch, TV details, kick-off time & team news"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWFpweGxBczdQR2IySUYxaGphT2hBSk1vNjJpRjAzUnVqREsyOGpESzVQaFdQU3d3NFNJRW1Ocy11REFFU2l1Wng5LWQxYWJ2UGxHYkFFcUtHZzhjaDNsRTY3ME1qYXVfVEpZeHRraHpXd0pIdTJiRkFQMTlXSVJqV0JZTHlJRWVIN3pmc202UXE2ZXhBNHI1ZTc0dW1SekJYM1p2cmVKcXJtQmtNSUJ3WUpGTGhkTndiQVZtR2JCbXFhX0lXdkZQYWttSDNXcnFnaDdCZkpzOWtpWkdNMXlWN0NqSTFNaWhERlRJS3RjaUJ6ZDZpYWR2NHJMcnNGRUdnemlKN1ctUUFuMDkyRHA4UUNYSjNhaHVvVy14UDZNQ2o3R2lYY09laXNJeEZPV04zWkdyVHFnMnQ0Z1E?oc=5",
+    "source": "NewcastleWorld",
+    "title": "Sunderland hit with Premier League ban ahead of derby as Newcastle United duo at risk"
+   },
+   {
+    "at": "2026-12-04T16:45Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVk1THhzU0pqbUZGa1lOVXloWmtpaU1mdXFtVmQwS3dxM0JEd3l2SU1aUHJMcndWdUFiY0VhcTZCSDRHdm5uYklNMjNsVC15SG0xWlpLNEpWU2NmZUZxakpSY18yZXhIMWFIWld0RGFYZTNXVExtYkdxQ2w2UzlYQTFCXzEyZWlPR01PWndTa0dxQ1NFNXRmWXVuMWZxYjVmMS1WSVc3M2VEczA2ZmJGS01JRjU3YTQwb1Q0S1RtMEFLeE9HcDRuMA?oc=5",
+    "source": "Sunderland Echo",
+    "title": "40 brilliant photos of passionate Sunderland and Newcastle United fans at derby fixtures - gallery"
+   },
+   {
+    "at": "2026-12-04T16:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVFFzQkJ4a0ljVzhTVFc5UHR3V0Y2aTE1LWxKenpud1NUNzFfWE1lNUF1Nk41aGlxQlhTSXRsc3pTbEJaOEZMR0NLTVpzY2p5bXlLZU1KNm9FUl9FWlFRVFhUaTRzV0loQ0RuU3d5bXRTOF95UVVIcHZwV3ZWbkxuMnprZGxlR0RuaEh0a1AxeDVmTVEwR3JZWTljZVV5U0laNHZ0MG1VRkVKYmVYTEwwNVExdVduZnd1cmU4?oc=5",
+    "source": "Shields Gazette",
+    "title": "Newcastle United call-up teenage trio days ahead of Sunderland - three players doubtful for derby clash"
+   },
+   {
+    "at": "2026-12-04T15:34Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yX2pFWTRtY1BUT2tCWEI4Q2ozZTB5a0tXVjR3RkxiU3JzTmh0NmhNUUZ3b2oxdFNBQW5SQ0E1a1ZSRUYxeUhPejUyOWNMY2JuaFctOWk2ZzVNM29QNG91dnBPQ0NjeUZ0WmVBR08ybzd6dzNveHA0R3dZRnlWRFk?oc=5",
+    "source": "The Mag",
+    "title": "Alan Shearer opens up on Newcastle United v Sunderland derby ahead of Sunday"
+   }
+  ],
+  "kickoff": "2026-12-06T14:00Z"
+ },
+ "E0|2026-12-06|Tottenham|Arsenal": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "Bukayo Saka"
+     },
+     {
+      "neden": "sakat",
+      "onem": "ilk11",
+      "oyuncu": "Martin Zubimendi"
+     },
+     {
+      "neden": "cezalı",
+      "onem": "kilit",
+      "oyuncu": "William Saliba"
+     }
+    ],
+    "ozet": "Arsenal'da Kuzey Londra derbisi öncesi Bukayo Saka ve Martin Zubimendi'nin sakatlıkları bulunurken, William Saliba'nın cezalı durumu söz konusu."
+   },
+   "hash": "80d428202427",
+   "home": {
+    "eksikler": [],
+    "ozet": "Tottenham cephesinde maça iki gün kala resmi kadro ve sakatlık raporları henüz netleşmedi."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T18:33Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0tPcXR5bU1BUlJodmFBMlJOaDV4ZkVxVTB0VXlOTVo2NkVHTjFrclUwYUNTSmJQSHlYTG1oMkN1QkxDSXJMSjNGa0xTaDBib0hPQktJYXZRTXhnaXhaZG4xcmtodVI3ZzJ1VVducHhST0wtQ21LTHIzemhjZWhZa05IeXN6SElWamFFaTFPeG9jTGdZX0FTYW5BTFQ1U2dIM2EtRm9JQkoyVTh0Sjh2YzRxQQ?oc=5",
+    "source": "now.arsenal",
+    "title": "Real Madrid star faces race to be fit for Arsenal clash after injury blow"
+   },
+   {
+    "at": "2026-12-04T18:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KOWVSd1FZZEp6OFNoQm5pYTUtNWhZR1BPMWxEZ25MM1RmVUgyTTNNNFAxU2l1d21WbmdhR2pxZUhrZXdxOVppVTk5WTJvZGlSM1UtVjN1M19QR21UYjF3VktzWlNTX0pFR2xpXzRUS1lBNng5ZmFZ?oc=5",
+    "source": "Arsenal Core",
+    "title": "Arsenal FPL picks Gameweek 14, Eze, Gabriel and Calafiori"
+   },
+   {
+    "at": "2026-12-04T18:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTjcxSWJDeDlqTE55eVZ0U2JhUlZXR2dtVDBGaXJIMzNXYU9oQ0VEalhOcF91T1F1TElkZjRGMnVyalh6a1JHelk2TElLaHlSc0JkeFpaU1laNUNvSk1NU241elJBNXhMNXoxQTJzalJPMHplSWNnTVNpYVczaE1HdTM3WWxMSTRScFpQWnZjQUMyUXhNU045RG42SmFDQUFtRFgyTy1XQjZzTVNqMlZwOUNBOXQwMnNuUjZha1YzSE5HZmRHUUV4Q1lLQVRmeHd2djE5YmItVVVxMFViRkhObHFfNnZYTllYRGl1SnRR?oc=5",
+    "source": "London Evening Standard",
+    "title": "Tottenham XI vs Arsenal: Confirmed team news and predicted lineup"
+   },
+   {
+    "at": "2026-12-04T17:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2amRWR2htR2tnN29wbGJWUGJYLUFMblVTWE1LMGZxUjJlcmxiMFB0TUQtaWVveXhjX1RsR3ZKQmkzaGJOWjI1Ylk5aENaSGR5NDVWRjUxR19DUU1IYVpBVHZfRWNGZWZjVUtTQjEwdFVZcElQ?oc=5",
+    "source": "Arsenal Core",
+    "title": "Who ended Arsenal’s 49-game unbeaten run, and what is the club’s biggest ever win?"
+   },
+   {
+    "at": "2026-12-04T16:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNTRfZ3dxSUNzSjdfTHZhX0FvM05ia05FcUNWb1R2cTE2QWJsdTJjbW43VnB4UnhfY0pHUFUzS1pYdjJQZzhxanU5UEZ4TDNNYk1ybjZpeUZ5bWJXVmFwUlotczdpNmRwOGpz?oc=5",
+    "source": "Arsenal Core",
+    "title": "Arsenal predicted lineup vs Tottenham with Saliba and Rice"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTjcxSWJDeDlqTE55eVZ0U2JhUlZXR2dtVDBGaXJIMzNXYU9oQ0VEalhOcF91T1F1TElkZjRGMnVyalh6a1JHelk2TElLaHlSc0JkeFpaU1laNUNvSk1NU241elJBNXhMNXoxQTJzalJPMHplSWNnTVNpYVczaE1HdTM3WWxMSTRScFpQWnZjQUMyUXhNU045RG42SmFDQUFtRFgyTy1XQjZzTVNqMlZwOUNBOXQwMnNuUjZha1YzSE5HZmRHUUV4Q1lLQVRmeHd2djE5YmItVVVxMFViRkhObHFfNnZYTllYRGl1SnRR?oc=5",
+    "source": "London Evening Standard",
+    "title": "Tottenham XI vs Arsenal: Confirmed team news and predicted lineup"
+   },
+   {
+    "at": "2026-12-04T18:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXJYMGxmazN1dWVsaklXMDJQdVpCYmEwRWdaNTM4TXA2VEpoVVMxZUs3NDMxV3hoNHpwbWpHV0hkRFljRi1IQmU2djN2aEx0S1ZMYTRQZHJqX3JfbWp1Q0pSaTdleVNLLXZGUExNNW1aMVBFMG9OQ1dtajdlQzJkbXc5NzA3YmsyeGVyTGFoeVhTcWVLR3czNWgtcWFVbTc4dVJuWklWMnN4V183MFJDbmo4OXNRb1ZB?oc=5",
+    "source": "Spurs Web",
+    "title": "William Saliba should be suspended for Tottenham clash, says former FIFA referee"
+   },
+   {
+    "at": "2026-12-04T17:27Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcE5rc09mYjdXajJVSUpBcGptcXVNUldESFB3OE1ONTZWZUNtWFhEUVhVRFg2ZXQxem42MU1zTkRsOUpkNzZiSENISlRmaGNFazJjcUVHTlJ5UHpKN1NmTVRyMXRYSElYMlhsSEVCZ1E0UHdCUlBHSUZ6T2hnM0dDOExrbm9nTWNFYmF4Q0ZneGdpTjE5TGxQMVpsMA?oc=5",
+    "source": "London Evening Standard",
+    "title": "How Kulusevski coped with Spurs injury hell: ‘I tried to be Batman’"
+   },
+   {
+    "at": "2026-12-04T16:38Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWFNvZ3VIZVkwd0RSLTNFc1lTVndEM3M4NGZWbWVWeVAxa3dFOHAtTnBsVkVqeUNRdEw2Rll5N25iRWhvQjk3Vjc3LVlBUE01Mk1xRjNEbFF4Y2VRYW9hNWNJRDI0NnR1X09RMTQxc2o5b1ZWSnNLZm9idEdEZjRnSGNJM3NVeEw1cGg0blo2dGZ2bmFTR2V5bHYzN3YxSk1HeDR5VVF1OGx5akVHM2M0bEduS0ZlSnlPVFNCTFFWa0g?oc=5",
+    "source": "Playmakerstats",
+    "title": "PREVIEW | Tottenham vs Arsenal: team news, lineups, predictions (Premier League 06/12)"
+   },
+   {
+    "at": "2026-12-04T16:38Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsTVU5Z2lYcnAycHFtNV9RUmR2ZVBhZ0VoWGJYN2h2eV8tYnAzTnFVbDRrdG01WkRpdGl2Ty03SjVndkZxUjdodHZIOVRGdkx1MVdjeFBYa2Vad1JpQTFtNF91cTNJVV9NM3RoTy05ZjctN3NVVXVr?oc=5",
+    "source": "The Sports Bank",
+    "title": "Bukayo Saka, Martin Zubimendi, Savio Among Players Ruled Out for North London Derby"
+   }
+  ],
+  "kickoff": "2026-12-06T16:30Z"
+ },
  "T1|2026-10-26|Besiktas|Buyuksehyr": {
   "ai": {
    "at": "2026-10-26T15:40Z",
@@ -7851,5 +8811,642 @@
    }
   ],
   "kickoff": "2026-11-30T16:00Z"
+ },
+ "T1|2026-12-05|Amedspor|Alanyaspor": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Alanyaspor cephesinde maç öncesi bildirilen güncel bir eksik oyuncu yer almıyor."
+   },
+   "hash": "65960cdd150e",
+   "home": {
+    "eksikler": [],
+    "ozet": "Amedspor'da Alanyaspor maçı öncesi resmi olarak açıklanmış önemli bir eksik bulunmuyor, Dellova'nın durumu ise teknik karara bağlı."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T16:54Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdm5TeTVxQlFKOFVtLWNYZm1EQThKQUZrSXpjRXN1VHdtOFFUdzg5ejAtM0ZOSUJoZkp6MWd4WFF5WXAxeERhX3lDeWRSTUF5dENtU3B6RkZqOFR0QlRSN0VBS05qWlozMlhURFZDcmVoTlhKeTVJeGgxRVhYQWN1NTlWUQ?oc=5",
+    "source": "Sabır Gazetesi",
+    "title": "Amedspor-Alanyaspor Maçı Ne Zaman Hangi Kanalda?"
+   },
+   {
+    "at": "2026-12-04T16:06Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWg4VExLZXFORTJXOUNOUWpUQUZ3Z21WekhiLWRibmUwaDZlLV83T2RhNGQwNHNEOHYxUlJDTENvYXIzbU1Tbk0yVkxKcVYyS0JuWlNXZ2NvSHFoVzhwQU0tSkFtWUJ5Vy1ocllaRjFXLWVYbDNfeUdDVHlqSmRNWTdSZXBWRGg2RE1B?oc=5",
+    "source": "Bismil Haber",
+    "title": "Alanyaspor Maçı Öncesi Amedspor’a Müjdeli Haber Geldi"
+   },
+   {
+    "at": "2026-12-04T13:52Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkRJdWRlbUF5S3puMmlXN3UtbEV3eWhzdFEySUNkN0R2TDB2czQ5MGtVNkp5NlhvVzh2NDI2b0s2b1VrOC1aRDR5dW8tYnF5MmdpUlhfczN5T1loOUlKb283UXJESFNMcWU5QlNJZFF0SWw1WEdyLW50LXFJWGJuODd0cTJXNEVf?oc=5",
+    "source": "Mücadele Gazetesi",
+    "title": "Amedspor - Alanyaspor maçı eksikleri belli oldu!"
+   },
+   {
+    "at": "2026-12-04T02:44Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkdtT1RzV2FNUEF1S3VjUVlJZmNJa3V0TkJ1S2lFelBwMFg4QnpIbXNKRHBKTmZxb1VybkJvT0EzSUdONWZqTHplYmJNRmhVOVh5N3NrTmgzS2hqdVB2NUIzUmxoZw?oc=5",
+    "source": "懂球帝",
+    "title": "Alanyaspor Maçları Hangi Kanalda? – TV Yayın Akışı ve Fikstür"
+   },
+   {
+    "at": "2026-12-03T14:05Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUxpRWk4RW1rNXRtaWFCSkhSZnd2M0FrUENBeEd0bHA1aFJNR0pjbjdtVWNrUzA0ZXhnR0NNNUg5QXBNNlA4T1pCY2ozUFhvYkY5dGo4dDVQM195ejktODgxY2RCVjRlY2t6Q2RURkRmTlZ6Ymc0NlpUb2h1SDhESHBGU3g4YmxHNE5FRDBpUG5SWlhoOVBqaHJFTlVlS2VvcHBMamxB?oc=5",
+    "source": "Öz Diyarbakır Gazetesi",
+    "title": "Amedspor-Alanyaspor maçında dikkat çeken fark: İşte kadro değerleri"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T16:54Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdm5TeTVxQlFKOFVtLWNYZm1EQThKQUZrSXpjRXN1VHdtOFFUdzg5ejAtM0ZOSUJoZkp6MWd4WFF5WXAxeERhX3lDeWRSTUF5dENtU3B6RkZqOFR0QlRSN0VBS05qWlozMlhURFZDcmVoTlhKeTVJeGgxRVhYQWN1NTlWUQ?oc=5",
+    "source": "Sabır Gazetesi",
+    "title": "Amedspor-Alanyaspor Maçı Ne Zaman Hangi Kanalda?"
+   },
+   {
+    "at": "2026-12-04T16:06Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWg4VExLZXFORTJXOUNOUWpUQUZ3Z21WekhiLWRibmUwaDZlLV83T2RhNGQwNHNEOHYxUlJDTENvYXIzbU1Tbk0yVkxKcVYyS0JuWlNXZ2NvSHFoVzhwQU0tSkFtWUJ5Vy1ocllaRjFXLWVYbDNfeUdDVHlqSmRNWTdSZXBWRGg2RE1B?oc=5",
+    "source": "Bismil Haber",
+    "title": "Alanyaspor Maçı Öncesi Amedspor’a Müjdeli Haber Geldi"
+   },
+   {
+    "at": "2026-12-04T14:48Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbUpFSTZhalEtbkdDcHR6VWd1TURZT3Z0eGVNb0dVMzluN0gwRDR3ZDZ3Q05ZZUhoanVfUGVxSUVkNE0xSk9RbHZDLWdMdHFKR1h0b1ZYYlhTdlozcm1NOWpyMDVtSDlpSXlVTFNDdXZGZGktUzJvTWNxbFV3VTIyOFdwbldITWdKR3Vjc2xoV2Jkc2FnTDlJZlN2cExBbzFG?oc=5",
+    "source": "Diyarbakir.Net",
+    "title": "Dellova gelişmesi Amedspor'u sevindirdi: Son karar Hasi'nin"
+   },
+   {
+    "at": "2026-12-04T13:52Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkRJdWRlbUF5S3puMmlXN3UtbEV3eWhzdFEySUNkN0R2TDB2czQ5MGtVNkp5NlhvVzh2NDI2b0s2b1VrOC1aRDR5dW8tYnF5MmdpUlhfczN5T1loOUlKb283UXJESFNMcWU5QlNJZFF0SWw1WEdyLW50LXFJWGJuODd0cTJXNEVf?oc=5",
+    "source": "Mücadele Gazetesi",
+    "title": "Amedspor - Alanyaspor maçı eksikleri belli oldu!"
+   },
+   {
+    "at": "2026-12-04T02:44Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkdtT1RzV2FNUEF1S3VjUVlJZmNJa3V0TkJ1S2lFelBwMFg4QnpIbXNKRHBKTmZxb1VybkJvT0EzSUdONWZqTHplYmJNRmhVOVh5N3NrTmgzS2hqdVB2NUIzUmxoZw?oc=5",
+    "source": "懂球帝",
+    "title": "Alanyaspor Maçları Hangi Kanalda? – TV Yayın Akışı ve Fikstür"
+   }
+  ],
+  "kickoff": "2026-12-05T13:00Z"
+ },
+ "T1|2026-12-05|Buyuksehyr|Fenerbahce": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Fenerbahçe'de Başakşehir maçı öncesi bildirilen tek bir eksik oyuncu bulunmaktadır, ancak detaylı isim ve durum bilgisi güncel kaynaklarda yer almamaktadır."
+   },
+   "hash": "fab443c820af",
+   "home": {
+    "eksikler": [],
+    "ozet": "Başakşehir'in bu maç öncesinde resmi olarak açıklanan önemli bir eksik veya sakat oyuncusu bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T05:49Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGtxQzR5bW5uc1kwa0RvT0xVSDZkY2w5YUZaZC1td21fNTR1NWhkRmJteER1M2hQbVRsdHp3U290b0tuSlJaTUNQdWcyQlk5a01oYkRkdXFnNXBlTlFkMlpZaUx2Y0pjc1NvRzJEOFVzNk5DcDBfLXltcWZ3WjVLaFowSEM5SXljbWVyUVkzUngyWWhN?oc=5",
+    "source": "İnternet Haber",
+    "title": "Fenerbahçe'de sürpriz Matteo Guendouzi gelişmesi"
+   },
+   {
+    "at": "2026-12-03T21:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkhoSTRmWUJDU0d2bWJTTEExTlNqVllfTUVuU1RHMTFrb2hzY1hxNmZkc3hqSUo2c240dUZNOWJYcDU1b0dMdGJ1SWp2U0czM1B1clVMWkoxLUE0RVkzY3NQQkRUNG9xcUcwZnBGaDJBNndjLU5JTGpWUzJKVU5iNFJoZVpTZEhsbkUybUZRdDZyTENUb0Q0WmpJUUs1YVQ5Mnc?oc=5",
+    "source": "ABC Haber",
+    "title": "Kerem Aktürkoğlu'ndan Fenerbahçe yönetimine dikkat çeken talep!"
+   },
+   {
+    "at": "2026-12-03T21:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEI5TUZQSXRtT0s4aXBXODVTODdKa2J1Z2Q0MFhLbll2VEJPekQtYmJjaXhfelhnOGRSUXdmejc0VG1jdS1DR2ZncnotME00Nk1uTDlEQS1CcU0tX183Vi0zV1ZRVEx2aUpIdUxuTEVpVEZhRlIyWkFBd25ERHg0ZlMtTmpfOW5FRmwtTThEUUF0MWk0WVczNXJQS0RrS3FtZDNXNnk1NzY?oc=5",
+    "source": "Haber Kenti",
+    "title": "Kerem Aktürkoğlu Neden Anons Edilmedi? Fenerbahçe'de Şaşırtan İddia Ortaya Çıktı"
+   },
+   {
+    "at": "2026-12-03T20:47Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFpzMVlwZUpsMER4akdJYVNhcmU0ZEN0WEJKMk01Umo1dUJWNG02aWRUbUFKa2JyNFN2WkFmV3B1Ty1NN004MUpVN3lhdkFGdjA5ckVWRzY1Y3VZbE9OUDdwNTdNTl9Wc3U2NDFlNEd4aFE0QTcyam5JWkVMekdDOE4zNVR0dUFtWDVMb0hlUG5YQm52SzRaemJBRVc5bTlz0gGjAUFVX3lxTE81Zm9nN0F2LTVabFAxWTdxNTkzNFg4ZlpPNE81RUVTc2xIZVlYLVZPSFlydU5hcU9PVXhmOEVEUDR3ZmlRQnZVczJHNjN1a3ptSWc2cnM0dWxkSV93b2t4VFVaZHNtak9UOE5tU0ZmVy1NMjJEQ0huN0pvUVJSeEVFU0pvb01ISldlZDhWU2kwMnl5d2syRFlwbVdqVjdsVDgwZXc?oc=5",
+    "source": "Bursada Bugün",
+    "title": "Kerem Aktürkoğlu neden anons edilmedi? Sürpriz iddia"
+   },
+   {
+    "at": "2026-12-03T16:48Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11djU1anhLdmlROHl0V0Jqa1JJQnZnQk9PUTJxLXJmeF9SeVNrc3JmY3pEdTFjQzhzYTdsT1FIb2JQc2hQQ2pYdlNVcmxINVY5NXFwTks0SlhISWtZakJ4V0FtTUU4WVBpc05vaWdmUF_SAX5BVV95cUxQeE9WNzNxVWxsczVvSnhaSjdaMF9iVWh5aktlVG0wQUhjUkJfNVdqNUFVM1pXSGI3WjFBTVhmY21RakJRZWdxNkRtV3BkNVVGcXR0X0lZTy1aaVJPS2ltcjBmSkpDN2NHOEN1dUhTeGhILUV5VmhYLUx0UDlXWXc?oc=5",
+    "source": "Futboo.com",
+    "title": "Başakşehir - Fenerbahçe Maç Tahmini │ Trendyol Süper Lig"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T16:50Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWdKcVYxMVBvSFlYZXlVT1RudlpZMHZwNzZvLUdVSG9HUDZPblFleVJMbHdTWVZfdDdycjRoNWFVWm5lbkxrY0gwdWU2LUVFNERVcm5nRVNkR0pxNWk1aXR6TVY1cDhOMHhaal9JUVFzMU5ZbUxUbDIwZTFqT01LZHI0ckhxZnkxRHIwZ2YzVndJU0EzbGR6OVVURVU2NENFQ1h2UWctbE1aelBzTGxsN3hvOUpJX3pHZFdyTUxTNkhyLWV2?oc=5",
+    "source": "Canlı Gaste",
+    "title": "CANLI | Galatasaray - Rizespor maçı kadro, diziliş, H2H canlı anlatım ve canlı skor - 4 Aralık 2026"
+   },
+   {
+    "at": "2026-12-04T16:35Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Rkp1eFpYUG9qOEZnLWFvTjdveV9nSWpMT0FKQnpERVZOYUJselh5VWlJaDhmeEM3ZkM5M2RpT1VXSUs4aTBqU2JZRXdNb0tpUENYRFRBQmE3dE0?oc=5",
+    "source": "懂球帝",
+    "title": "Başakşehir 2019/20 kadrosu: Avrupa Ligi oyuncuları, forma numaraları ve istatistikler | All Football"
+   },
+   {
+    "at": "2026-12-04T14:29Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1JrMTUtSllEbElFVXlVR3dnVWdja3JvQmdXR3BfYVpGdF9vMXBqanRmcmNhaTNjNVY0Q0tVa01CeDY1SGZjTWZCRGpjNnpKMmpQV3F4ZlNIYWVfVV9xa19RdHNHck1fVENkcHRsT2FKUGFsUDlCVGZSRGh4ejc3WVdKdmhtQ1NSMm9Ma2pB?oc=5",
+    "source": "Alanya Postası",
+    "title": "Başakşehir’le karşılaşacak Fenerbahçe’de tek eksik var"
+   },
+   {
+    "at": "2026-12-04T13:50Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNVQtSFBHMDJxNDBkLW1JNVIyQlpqTHJ0OUJuZGJvVFZDSVRRUUhDVm14TlAtTVdSWlJGZnk3WW9Lc1U2Zm9jc2RMWHZvTzBoLXVaTHFNekNKQXVKZ0puOHNGdjFfWnMyV243U3BJUDZMOHNKU01fcEI2MUxsRDNKOFNRNkxrX0xoOVYxelpwSmI3WkowM0VmRzVaVi1HdE4wanhwTlRFMUlOSDZTQlExVGpuYnJpVl9oODhrYTR2N09Sbk0?oc=5",
+    "source": "Bursa Hayat Gazetesi",
+    "title": "Bursaspor'da kritik Boluspor maçı öncesi Mustafa Er'den önemli açıklamalar"
+   },
+   {
+    "at": "2026-12-04T13:33Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2JKU001M2dfZ1ZxQVRfbUNEUTdBck5PMEt0MW9IdFZoRFVybVpLZGtXTHpydlgzNTM0a1l2WW9LMzRpRzVLc05lbXhmcnQwOHhoVHlyN1ZUSm5Edy00X2FjTXJEem1IUlVHZ3FJVDRXYUZ0ZWkyam55VS1lZkNiVFlmeFk?oc=5",
+    "source": "Yeni Alanya",
+    "title": "Başakşehir-Fenerbahçe maçı saat kaçta, hangi kanalda?"
+   }
+  ],
+  "kickoff": "2026-12-05T16:00Z"
+ },
+ "T1|2026-12-05|Konyaspor|Gaziantep": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Gaziantep FK'da bu maç öncesi sakat veya cezalı oyuncu bildirilmemiştir."
+   },
+   "hash": "a5731c26012e",
+   "home": {
+    "eksikler": [],
+    "ozet": "Konyaspor'da maça 1 gün kala güncel kaynaklarda rapor edilen önemli bir eksik bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzl1M2hsSjlrQ3lvWTNCVkdOWlVjeW9IcERJYm1WbTlJUXItTFNaRkNuWlJlRTlHUGhybm53U0N3MHBybklLT0RrS2gwa2lUeEhGVWl1bUhkd2hCMnkzMU5xellwckdCdmtvZkFfNUl1ZmEtbGFyX0tCeEZjcFZ5MTJOcUNQTERWY2tkWHNRVTVzajhMTXAyQklGMnJ4bVU0NFhEUnVsVjVZXzBocVFOUV80Z3ptWXNqOWVR?oc=5",
+    "source": "Referans Gazetesi",
+    "title": "Dehşet Bey filminin konusu ne, oyuncuları kimler? Dehşet Bey hangi platformda izlenir?"
+   },
+   {
+    "at": "2026-12-04T17:23Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHJRU00zU0ZSQk9SLXpGVlhpSzVNT1dha3dESm9KYUEydTA0WEtjaURxcERJYktrSXVtOU04b29rVW5GVGkyRzQyaUdwaE1nOXF4YzlsUThoaENuUUhoNGgtbmlIcHFFMXZLbXVYZnlpWWNOYzBodUw4Z0QtX2l1YlVERG1Md3NhUUZ4ZndvS0dJZ2x0U09jUFVfdUd2akp3Z1BVbEx1MUF0a1pQRjdEMW9ueWxFaEVCZHNBUVJzZFZmMnNwdl9weEVadDN5cTVoV2c?oc=5",
+    "source": "Referans Gazetesi",
+    "title": "ABD tarım dışı istihdam verisi ne oldu? ABD istihdam verisi altını ve Fed faiz kararını nasıl etkiler?"
+   },
+   {
+    "at": "2026-12-04T17:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkl1TndBQzJ1NUxaV3gxbnRRZmhrMU1IcGExZmpiSkFqZHhXNUtYbFRPcUE1MndsLUJsRUVPejBhTmxnOFRGSkZnUExqSmlRMWlBOUF5VE16QWFuTnFSUHhPY1JqR3RtUUk1NE5udTl4elJtbGNyUTRnNXpjMURJblYybXBicElBT0QyMElSYV91bXJNOE02Zks5Nkw0M3ZsalVSYUJBUTZ3SC1fV0lwLUhyaUw3SkNrb0NPal9VanA?oc=5",
+    "source": "12punto",
+    "title": "Konyaspor - Gaziantep FK maçı ne zaman, saat kaçta, hangi kanalda? Muhtemel 11’ler ve eksikler"
+   },
+   {
+    "at": "2026-12-04T16:59Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdm9hUVBHYWR4YS13bzJOM0JORklCTHJwSE90VkN2YkVtbWVvRmhfbmx6VE44enFXWWRvbFBiTkNLanVPcllwams5bXhWRE5oZG1oQWVGMGZWVDFZMVRXa0xoQjBSYjZhMUY2d3VESDZDa3FYSUwtZFpVVUVRTVZ0M3ZhdkloZThhZldfODJRSDRpc2t0M1FhbnE1cE51X01BbFR6V0JaRXV0UVJiaXlXZVRWTUk0TUNYcEQ1NDBSYl9Obl9ualRpU1d3dkstek0?oc=5",
+    "source": "Referans Gazetesi",
+    "title": "Gaziantep'te engelli çiftlere evlilik okulu eğitimi: Yeni evlenenlere 50 bin TL geri ödemesiz destek"
+   },
+   {
+    "at": "2026-12-04T16:16Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXZXN0RGM0FSMkd2RGh2Zms0MXp2b2xsTUdtZWsxZEUta3VobmhwSWVEeGktZFlUMGlKa0I0ZzJaZ29VYVBGUXkwcV9mbWEyTXJlT1Q4UkFmanpIaG9zWlZCX1hiZ29faFNKMENiT3daZ3FZT005cTMzVE5aVXBtYTJISGxTOUJuRG1hTGtCTEIyUFZKcjZ6UTFySE4wUQ?oc=5",
+    "source": "Referans Gazetesi",
+    "title": "Konyaspor-Gaziantep FK maçı muhtemel ilk 11'i ve tüm detayları"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T17:40Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZEFQakNielRfbFpLOTFSejFEY3RoZVBaUDBrRVdZZUFDcG9LZGFHcFlWd2xtd3NDTkRTa05DQldKbDBtel9sWXE3UEd1U3hKNTEybVd2QkhoYnRlYWJjajU1enpXTnMteUphU09BYU4yR1k?oc=5",
+    "source": "Manşet Haber",
+    "title": "Tunç Soyer hakkında tahliye kararı!"
+   },
+   {
+    "at": "2026-12-04T17:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkl1TndBQzJ1NUxaV3gxbnRRZmhrMU1IcGExZmpiSkFqZHhXNUtYbFRPcUE1MndsLUJsRUVPejBhTmxnOFRGSkZnUExqSmlRMWlBOUF5VE16QWFuTnFSUHhPY1JqR3RtUUk1NE5udTl4elJtbGNyUTRnNXpjMURJblYybXBicElBT0QyMElSYV91bXJNOE02Zks5Nkw0M3ZsalVSYUJBUTZ3SC1fV0lwLUhyaUw3SkNrb0NPal9VanA?oc=5",
+    "source": "12punto",
+    "title": "Konyaspor - Gaziantep FK maçı ne zaman, saat kaçta, hangi kanalda? Muhtemel 11’ler ve eksikler"
+   },
+   {
+    "at": "2026-12-04T17:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rcGUtMWxydFRGMHU4U3MtS1lPakV0d0phMnp0dFp4TWg4el9aT2syeXNxRkdQQU5TWEg1UVVka3hqdk85cU1fbHdaOG9kbnZTN1FHdDBkeDBaamMwYjhmVlp2M1ZpeF8xQmpuNk1pVjhjdW00?oc=5",
+    "source": "Manşet Haber",
+    "title": "Erdoğan, AYM başkanlarını kabul etti"
+   },
+   {
+    "at": "2026-12-04T16:16Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXZXN0RGM0FSMkd2RGh2Zms0MXp2b2xsTUdtZWsxZEUta3VobmhwSWVEeGktZFlUMGlKa0I0ZzJaZ29VYVBGUXkwcV9mbWEyTXJlT1Q4UkFmanpIaG9zWlZCX1hiZ29faFNKMENiT3daZ3FZT005cTMzVE5aVXBtYTJISGxTOUJuRG1hTGtCTEIyUFZKcjZ6UTFySE4wUQ?oc=5",
+    "source": "Referans Gazetesi",
+    "title": "Konyaspor-Gaziantep FK maçı muhtemel ilk 11'i ve tüm detayları"
+   },
+   {
+    "at": "2026-12-04T16:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUpNdklGYUxlVG91UERIc2V3MnN1M3MwREVIREtuVERGcjlTVkl4OWd6LUs1X0VqV1p5dnJfcUJiYWxaMlhkeHUtbjFING5TdVE1dzlnSW9nZ0xxaU1xRjB2TnhjZGhwcHRzY0pmaFJ4YTdqMGVWb3gybFlkN1BCbFFwZy0wc3NPdlRuVg?oc=5",
+    "source": "Manşet Haber",
+    "title": "Galatasaray-Çaykur Rizespor maçında ilk 11'ler açıklandı"
+   }
+  ],
+  "kickoff": "2026-12-05T10:30Z"
+ },
+ "T1|2026-12-06|Besiktas|Samsunspor": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Samsunspor'da Beşiktaş maçı öncesinde eksik veya sakat oyuncu bildirilmedi, Suat Çakır'dan takıma sevindiren haberler geldi."
+   },
+   "hash": "fe97e152fcfa",
+   "home": {
+    "eksikler": [],
+    "ozet": "Beşiktaş'ta Beşiktaş - Samsunspor maçı öncesinde güncel sakat veya cezalı oyuncu bilgisi bulunmuyor."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T14:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QZmdHNUJLZklLbS1SanRFRFN4RzFDc2xTRjRoZEpXbmRwcENDVV9lMkNDemF0N0Y3SkdyemhuZDczSVBRUHNwZkFTTF8weXRKTWdScDFxNEJJSHdvNEEtTHR5OURXSnlNNEJrYUlFbnJKbHEydk9KeVNSbkhRUdIBfkFVX3lxTE5QZmdHNUJLZklLbS1SanRFRFN4RzFDc2xTRjRoZEpXbmRwcENDVV9lMkNDemF0N0Y3SkdyemhuZDczSVBRUHNwZkFTTF8weXRKTWdScDFxNEJJSHdvNEEtTHR5OURXSnlNNEJrYUlFbnJKbHEydk9KeVNSbkhRUQ?oc=5",
+    "source": "Futboo.com",
+    "title": "Beşiktaş - Samsunspor Hangi Kanalda? Maç Saati ve Yayın Bilgisi"
+   },
+   {
+    "at": "2026-12-04T14:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91RDdKTC1DblpQeTFVNjUtNzZmUm1oc2pfNnFMNVlqRlZvR2x6M2hvRXdsc28zYTdhOUtuTVlJb1NseGxNQWpvNEJOUGVCQ1lHam03aDBtWFpZRWQwT01MTjktSTBJOHlGeUlTWWRlWEtoOTFjZmFhckJzc9IBe0FVX3lxTE91RDdKTC1DblpQeTFVNjUtNzZmUm1oc2pfNnFMNVlqRlZvR2x6M2hvRXdsc28zYTdhOUtuTVlJb1NseGxNQWpvNEJOUGVCQ1lHam03aDBtWFpZRWQwT01MTjktSTBJOHlGeUlTWWRlWEtoOTFjZmFhckJzcw?oc=5",
+    "source": "Futboo.com",
+    "title": "Beşiktaş - Samsunspor Maç Tahmini │ Trendyol Süper Lig"
+   },
+   {
+    "at": "2026-12-04T12:00Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkk1d011UEppRTF1TU5KZW1ZdTcxR0N2QzhCWXhnNmxHMUtJOS1qNUJiTXRsTDJZOWEwY21uYmhrTXZDUlJ0UVNwRlQ5T3lwUVExaE9rdmtBU0pkc04tRlY4WW45VzVWSGZadFJ4ckVvZnI0RkpKYXpvaDMxc25lR0RXSVBtcjJoTXFoZzRpSy1qb2twRW9KekRUdw?oc=5",
+    "source": "Samsun Gazetesi",
+    "title": "Samsunspor'da Suat Çakır'dan Beşiktaş maçı öncesi sevindiren haber!"
+   },
+   {
+    "at": "2026-12-04T10:22Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSF9ndG8wclY0SGdpOWRyd2hkNEdvYzVBZThpOHlzN1F0NE1TN0FzbmI4ZTZKcWI3Q1k0ZHppdTYxMjJ2a3lkY0NSbGdXRUFhOElrb3pBTDdEem43VWdVQzI5Z3o1SHE3dGdKaTNhNkJNTzhnQXdXaGVkNVJRTWhpZzRUY3JvTzRXazhZcmFVQWRqUkFyU0JVRk92R2M5bXNVOVk0WV9IQQ?oc=5",
+    "source": "politikam.com",
+    "title": "Beşiktaş'ta Büyük Değişim! Italiano Eski Sistemine Dönüyor!"
+   },
+   {
+    "at": "2026-12-03T17:21Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXV3X1FuQ2xDOW5zVjlQcm5YaVR1Q3ZUMEdMWmJEUC1aSzR2cjBjY1VxRGQzOEUwdWYwaHNMdFI4WkZuM2pTYUJ1ZXNuRW5rQ1dCVm1BLWdidlFjN1ZNS1JKUTJUdmw0dDIxajE4N01sLXFnaDJWclp0cmIxMDBNQkdtd0NNeGsySHBfbQ?oc=5",
+    "source": "Yeni Journal, Haber, Haberler, Son Dakika Haberler, Güncel Haber",
+    "title": "Yılmaz Börükoçin: AMEDSPOR’DA HASİ’NİN MESAJI NET: KADRO YENİDEN ŞEKİLLENMELİ!"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T18:24Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMUt2WHBDMjE5OVFiUWxTci1xellydV96eFdyci1aOTBXSHRSWDFORS0wQlZkXzNwV3dTME4yQS10MjF2NnpJLXdfem44YTNJX0pxSVlrSHRuVzE0WFZHbXQ5THBYVWtTaHdLZHAzYWVVcGFVN1JscHlpMVpWcGlPM20yRDRNWGRwRGNsdFFRZWkyTnFh?oc=5",
+    "source": "24 Saat Gazetesi",
+    "title": "Beşiktaş’ın gündemindeydi: Lukebakio için Benfica’dan açıklama"
+   },
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWnljNi1NSXNQTU11YlRtekk1M0Y5VDQxWU1aSjUxZ3RFdlg3dFUzbmI1UVJQSWI2aWdZbFlxa2RpUjVvTTZraURCbmRTSlJfYVpCTzk0S3REaGdXNEl6azZFSVVQTFIxeXJWclBaM2pXUzMwd21lZzVJc1RlZ0gyR1oyM3BNeEEzSmU0XzQ5MVVoczd2ZTkw?oc=5",
+    "source": "Saray Medya",
+    "title": "Okan Buruk'tan Çaykur Rizespor maçında 2 değişiklik"
+   },
+   {
+    "at": "2026-12-04T17:28Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHRocHFPM0tEcm9RU1MyaUp3RUFSMGF5YTlNTndKRUlXb0VMNHBJbkRXSzkwNDA2QVNHUXBQZ2NVWDRwcmZsY20ybmJtT0x5TFpRaXN4SURXM3VnUHpXV1cxT01zcllWWlhwNEtVQUNqd3VvMGNBd0xEaGt5WDR1ai12WkVzODdwSFVpRlF4bk5LV240Z3ZCYXdXdmR2bklneHdiNXZxWQ?oc=5",
+    "source": "Havadis",
+    "title": "Okan Buruk'tan kritik hamle: Rizespor sınavında sürpriz kadro tercihi"
+   },
+   {
+    "at": "2026-12-04T17:13Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREJyQXBIMnYzdG9Pb2k3dWpURGxMLWZBemVqTjRFMl9RWkVmN3JWMS1rSnh6Y2hhSmEzd0JFUFRYSWlfZ01sRFNaSmFocXRxSnQwYkVFempnUFVRYjkzcGp3Ql8yN0IyZHRsdGl3bk9IY2xoaVVuXzNUcnBhNmFiMFBlcjdTYkdhazZMMGR2RGRTZw?oc=5",
+    "source": "Nefes Gazetesi",
+    "title": "Torreira, Hagi'yi geçti: Galatasaray tarihinde ilk 5'e girdi"
+   },
+   {
+    "at": "2026-12-04T17:09Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWEZzd0NMa2JPNFBTQzlRblpFb0ZLSDJDc3BQVjNWbC1MSUEzWUFzWFZYTmNVM3ljd183TGpROVV1dFAtSVdJS1RpQjRXZkxkcV9sLW5VaXM3LWxmbnItQzZ5eHpodHlkMTB1VExLS2JDa3J4RTE4aHZIZ2tHLUktT1NBT3JvQkF6RGhHbFRyOEQydE1VbEJfWmtqSkdPVnRpZ3U5bWQwS3I?oc=5",
+    "source": "https://www.ensondakika.com.tr/",
+    "title": "Galatasaray-Çaykur Rizespor maçında Okan Buruk 2 değişikliğe gitti"
+   }
+  ],
+  "kickoff": "2026-12-06T13:00Z"
+ },
+ "T1|2026-12-06|Erzurumspor|Kocaelispor": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Kocaelispor'un deplasmana 4 eksikle gideceği belirtilse de güncel kaynaklarda oyuncu isimleri net olarak yer almamaktadır."
+   },
+   "hash": "ec9f43e448ba",
+   "home": {
+    "eksikler": [],
+    "ozet": "Erzurumspor'da maça 2 gün kala bildirilen önemli bir eksik bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T13:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0VqTkRoQzVvZk9VX2tMYmxGXzNlV2dTMWY0d1EyVjhjVDRwTGtnQ1g2NWlYTjZyTHh5YkNUQnU2OXN3c1ljUjdPbTJ3MWxYMTV4VFJXbnVheWxaSFZkNFUwaXNEbGwtOC14Q1pSRFZuQmoxZUI4QVFhQW1WRDAzYXNrbURmXzQ?oc=5",
+    "source": "iha",
+    "title": "Kocaelispor Erzurum Deplasmanına 4 Eksikle Geliyor"
+   },
+   {
+    "at": "2026-12-04T12:39Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb280ZTJmR1lkdVRfV01TR0x4VGdxR1dHUTVFRkMtSzdNVG84WWhrQjBSYnRLVUFLWU42TjlNTFI3YUw0S0FmWlNTTkkwV0RubGVaSTFkWDFCUjJmeWZHWjZDb3lHVVF4d0N0QkNWR0dJZWZlc19ibmt5OU5FZDFhQ9IBgAFBVV95cUxPb280ZTJmR1lkdVRfV01TR0x4VGdxR1dHUTVFRkMtSzdNVG84WWhrQjBSYnRLVUFLWU42TjlNTFI3YUw0S0FmWlNTTkkwV0RubGVaSTFkWDFCUjJmeWZHWjZDb3lHVVF4d0N0QkNWR0dJZWZlc19ibmt5OU5FZDFhQw?oc=5",
+    "source": "Futboo.com",
+    "title": "Erzurumspor - Kocaelispor Maç Tahmini │ Trendyol Süper Lig"
+   },
+   {
+    "at": "2026-12-04T11:43Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVGV6N0FENE42eG9uZFlFM2luSEY3S0s1UFNEamtBNnpYb1V0UDg5QkJKWFp0eWozcGJnYklrSWlJS2M4T2ZwTHFtWF95NVRFUWRaVk4zblkzRlphcFBJT2VJRWVVcFRLQUlqSzBEMjRZeWJfNWczV0FrU1djRjNWZDJ5STY1cUl4NmV6cmZNUWhQWGQzUURHeWl2dnZGR0ZybWfSAacBQVVfeXFMTjVyNFNBRjNBYkZ3RjJwSjZjY1g2cGNzcUE0T2gtME1XT1lyNmZhV0JUMk8zOTM5SFdPVXg0eGVZRmxDUkVOTV96TVpkc0tMNjBSb2pCSS1qYkJ2UzRiLTN0RG43QTV2S2diYnZhN3BxbnBnaVV5bGhjcWp2SDI4aWdnZ3BMcElHeVlabVdLNmFjMWw0dUp4Ul9XdkNDd0hPOVZpakxJb0k?oc=5",
+    "source": "Kocaeli Gündem",
+    "title": "Kocaelispor’da gözler sarı kart sınırında olan futbolcularda"
+   },
+   {
+    "at": "2026-12-04T09:25Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUtJUU5oYl9Yd3ZmanNtVXZWNDExSDhRbWdsSzYwU2ZhQm5DTE91cWQzU2Z5cE91TVp3WnM5aGtEclNkS2pVT3FkSDlOWk9BaHkydy1FbjVWNFVYbWszOC1vdDBPakJwTngwSG5ValJIRS1keWRQYjJqemxqMG1yaTNMRW9mcUFjYVpNNGY3cm5UaUtmdk1HalpBMXNuaEVNS0hId1hyc9IBpwFBVV95cUxQWUtJUU5oYl9Yd3ZmanNtVXZWNDExSDhRbWdsSzYwU2ZhQm5DTE91cWQzU2Z5cE91TVp3WnM5aGtEclNkS2pVT3FkSDlOWk9BaHkydy1FbjVWNFVYbWszOC1vdDBPakJwTngwSG5ValJIRS1keWRQYjJqemxqMG1yaTNMRW9mcUFjYVpNNGY3cm5UaUtmdk1HalpBMXNuaEVNS0hId1hycw?oc=5",
+    "source": "Gölcük Gündem",
+    "title": "Kocaelispor Zorlu Erzurum Deplasmanına 4 Eksikle Gidiyor"
+   },
+   {
+    "at": "2026-12-04T08:07Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmdGQWZxNDZVd2NmbE1WUDE5LU5qdmN4YXZUd1BuRVJHdS1pM1B1WENoUE5KbC1CdjY3X2o3Tm9PVTNBOWtrRlkydzV2Yjl3NlBtSEN5RElmMXVzYWxYNHpnOE9FZm1WajBoUlJldGt1N09jUDdDQ2RWb1BaZkRTU1JyWnpxVERBQnpGaENKUjR1ZGxGYmEyN2tZRTk5NENiUUpqNE5hVkxid9IBqgFBVV95cUxOYmdGQWZxNDZVd2NmbE1WUDE5LU5qdmN4YXZUd1BuRVJHdS1pM1B1WENoUE5KbC1CdjY3X2o3Tm9PVTNBOWtrRlkydzV2Yjl3NlBtSEN5RElmMXVzYWxYNHpnOE9FZm1WajBoUlJldGt1N09jUDdDQ2RWb1BaZkRTU1JyWnpxVERBQnpGaENKUjR1ZGxGYmEyN2tZRTk5NENiUUpqNE5hVkxidw?oc=5",
+    "source": "Çağdaş Kocaeli Gazetesi",
+    "title": "Erzurumspor-Kocaelispor maçı öncesi eksikler belli oldu! Kimler Oynamayacak?"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T13:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0VqTkRoQzVvZk9VX2tMYmxGXzNlV2dTMWY0d1EyVjhjVDRwTGtnQ1g2NWlYTjZyTHh5YkNUQnU2OXN3c1ljUjdPbTJ3MWxYMTV4VFJXbnVheWxaSFZkNFUwaXNEbGwtOC14Q1pSRFZuQmoxZUI4QVFhQW1WRDAzYXNrbURmXzQ?oc=5",
+    "source": "iha",
+    "title": "Kocaelispor Erzurum Deplasmanına 4 Eksikle Geliyor"
+   },
+   {
+    "at": "2026-12-04T12:39Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb280ZTJmR1lkdVRfV01TR0x4VGdxR1dHUTVFRkMtSzdNVG84WWhrQjBSYnRLVUFLWU42TjlNTFI3YUw0S0FmWlNTTkkwV0RubGVaSTFkWDFCUjJmeWZHWjZDb3lHVVF4d0N0QkNWR0dJZWZlc19ibmt5OU5FZDFhQ9IBgAFBVV95cUxPb280ZTJmR1lkdVRfV01TR0x4VGdxR1dHUTVFRkMtSzdNVG84WWhrQjBSYnRLVUFLWU42TjlNTFI3YUw0S0FmWlNTTkkwV0RubGVaSTFkWDFCUjJmeWZHWjZDb3lHVVF4d0N0QkNWR0dJZWZlc19ibmt5OU5FZDFhQw?oc=5",
+    "source": "Futboo.com",
+    "title": "Erzurumspor - Kocaelispor Maç Tahmini │ Trendyol Süper Lig"
+   },
+   {
+    "at": "2026-12-04T09:25Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUtJUU5oYl9Yd3ZmanNtVXZWNDExSDhRbWdsSzYwU2ZhQm5DTE91cWQzU2Z5cE91TVp3WnM5aGtEclNkS2pVT3FkSDlOWk9BaHkydy1FbjVWNFVYbWszOC1vdDBPakJwTngwSG5ValJIRS1keWRQYjJqemxqMG1yaTNMRW9mcUFjYVpNNGY3cm5UaUtmdk1HalpBMXNuaEVNS0hId1hyc9IBpwFBVV95cUxQWUtJUU5oYl9Yd3ZmanNtVXZWNDExSDhRbWdsSzYwU2ZhQm5DTE91cWQzU2Z5cE91TVp3WnM5aGtEclNkS2pVT3FkSDlOWk9BaHkydy1FbjVWNFVYbWszOC1vdDBPakJwTngwSG5ValJIRS1keWRQYjJqemxqMG1yaTNMRW9mcUFjYVpNNGY3cm5UaUtmdk1HalpBMXNuaEVNS0hId1hycw?oc=5",
+    "source": "Gölcük Gündem",
+    "title": "Kocaelispor Zorlu Erzurum Deplasmanına 4 Eksikle Gidiyor"
+   },
+   {
+    "at": "2026-12-04T08:42Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUhtRWxDb3FIME4wOXdQYU9TTjRyekJYbWxqa0FlMjBrdllTcGJaLVE0eEhUQndwNUZ2LWRhV1RzMDhkYjJXcXpOWTVMaG04cWxjbjhNcy1jNDJVU3E3NGhmR0ZPbmJ4OFJQaTdTT2c3Q19Jbk4xaDZsYmlDUENpUzBILUhEaHVoa1o0b3k3cnp5Z3Yxc2JwNQ?oc=5",
+    "source": "İnternet Haber",
+    "title": "Kerem Aktürkoğlu neden anons edilmedi? İlginç iddia"
+   },
+   {
+    "at": "2026-12-04T08:07Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmdGQWZxNDZVd2NmbE1WUDE5LU5qdmN4YXZUd1BuRVJHdS1pM1B1WENoUE5KbC1CdjY3X2o3Tm9PVTNBOWtrRlkydzV2Yjl3NlBtSEN5RElmMXVzYWxYNHpnOE9FZm1WajBoUlJldGt1N09jUDdDQ2RWb1BaZkRTU1JyWnpxVERBQnpGaENKUjR1ZGxGYmEyN2tZRTk5NENiUUpqNE5hVkxid9IBqgFBVV95cUxOYmdGQWZxNDZVd2NmbE1WUDE5LU5qdmN4YXZUd1BuRVJHdS1pM1B1WENoUE5KbC1CdjY3X2o3Tm9PVTNBOWtrRlkydzV2Yjl3NlBtSEN5RElmMXVzYWxYNHpnOE9FZm1WajBoUlJldGt1N09jUDdDQ2RWb1BaZkRTU1JyWnpxVERBQnpGaENKUjR1ZGxGYmEyN2tZRTk5NENiUUpqNE5hVkxidw?oc=5",
+    "source": "Çağdaş Kocaeli Gazetesi",
+    "title": "Erzurumspor-Kocaelispor maçı öncesi eksikler belli oldu! Kimler Oynamayacak?"
+   }
+  ],
+  "kickoff": "2026-12-06T10:30Z"
+ },
+ "T1|2026-12-06|Genclerbirligi|Eyupspor": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Eyüpspor'un bu maç için güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+   },
+   "hash": "c649f2bb3c7f",
+   "home": {
+    "eksikler": [],
+    "ozet": "Gençlerbirliği'nin bu maç için güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T16:50Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWdKcVYxMVBvSFlYZXlVT1RudlpZMHZwNzZvLUdVSG9HUDZPblFleVJMbHdTWVZfdDdycjRoNWFVWm5lbkxrY0gwdWU2LUVFNERVcm5nRVNkR0pxNWk1aXR6TVY1cDhOMHhaal9JUVFzMU5ZbUxUbDIwZTFqT01LZHI0ckhxZnkxRHIwZ2YzVndJU0EzbGR6OVVURVU2NENFQ1h2UWctbE1aelBzTGxsN3hvOUpJX3pHZFdyTUxTNkhyLWV2?oc=5",
+    "source": "Canlı Gaste",
+    "title": "CANLI | Galatasaray - Rizespor maçı kadro, diziliş, H2H canlı anlatım ve canlı skor - 4 Aralık 2026"
+   },
+   {
+    "at": "2026-12-04T15:44Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVndHSmJVVzRGQjJGeElJZWtremtyaUFkQkFFZlNGRzh4TVNweTcwRWUzSEJjMHFOa3UwTGI4UEhZWlJqQzMwYmdKU1ZwT0M5S0dUc2dickdPZTEzSC1NOHBILURoNHRaRXlKQkxxWGE3cVljaVJiUEhMYm5uam5UVi1QYXRVclZuUU1nZTRnVlRvUnBLd04yTVBNMllGenQzQ2RkU2NVNUxpV04zbWs0?oc=5",
+    "source": "Van Bölge Gazetesi",
+    "title": "Galatasaray - Rizespor Maçı Nereden İzlenir? Şifreli Mi? Hakem Kim? Cezalılar Kimler? İlk 11'ler"
+   },
+   {
+    "at": "2026-12-04T10:58Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3FPejR2aEZQS3JQbGVseXZxdk4wanFhd0JiMWJ1VUpaZWpEMWE2RExiVnJsMzlJQXhCT2FLbzRoZVB0UmNoZG1XbFVxZi1HRDhCekFiUFc3NlRCWnJzbkVpWTZYcjNjbE4tajRyWmh2R3dsRTFNVnZkZzNGX3FJUQ?oc=5",
+    "source": "Sabır Gazetesi",
+    "title": "Galatasaray-Rizespor Maç Kadrosu Kimler Eksik?"
+   },
+   {
+    "at": "2026-12-04T06:07Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVW1ncmlWRTVUOUtyRzlfUUNrSGUzdktNSThBUVhjbVZLdFRzd0xwR1lvSnk5WXRRWktCYnJmUDNCaUt2MWZzWWtlSlB6dnc2NUVUeDJjbktUdlB4VGV0ckZmb09wZm5wMG9pXzlvUTVZbWxYMkpFRGdxNkpsc0NacVdn?oc=5",
+    "source": "T24",
+    "title": "Süper Lig'de sakat ve cezalı futbolcu listesi"
+   },
+   {
+    "at": "2026-12-03T21:10Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mS2JBbDB1TzJEWHpPUGdPNzBjWE5keEZNZHJPVTBzb0MxS1MwOTRkMnpkQ0dtMlhweTBGRTJ1dkdJM21oX0k1QlR4cWx3OUhad2JzdWZVR003bnZfa0ZyeHJhU2tyUS1VOWFXcDRn?oc=5",
+    "source": "Haber49",
+    "title": "Muşspor 5 yedekle sahaya çıktı, turu kaptı"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T16:50Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWdKcVYxMVBvSFlYZXlVT1RudlpZMHZwNzZvLUdVSG9HUDZPblFleVJMbHdTWVZfdDdycjRoNWFVWm5lbkxrY0gwdWU2LUVFNERVcm5nRVNkR0pxNWk1aXR6TVY1cDhOMHhaal9JUVFzMU5ZbUxUbDIwZTFqT01LZHI0ckhxZnkxRHIwZ2YzVndJU0EzbGR6OVVURVU2NENFQ1h2UWctbE1aelBzTGxsN3hvOUpJX3pHZFdyTUxTNkhyLWV2?oc=5",
+    "source": "Canlı Gaste",
+    "title": "CANLI | Galatasaray - Rizespor maçı kadro, diziliş, H2H canlı anlatım ve canlı skor - 4 Aralık 2026"
+   },
+   {
+    "at": "2026-12-04T14:33Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2tud29GbWduczVBWnMwekFwM25PX2RiWWhjRTlyZnctWGpacDRwZFJqY1h3N0x0MHFnV0xONVE4ek9RemVTSDYzX0hlVm12WmdVUzFGUUllbGlpRzJaSk9GcmkzbTN0enNKdUpiVDFqUngyd1g1ancyXzBCcTBlTWJFNklDT1ZSMVlUaGkxNWd1Qkk3RGItblFKcXdNMHBrRGfSAaIBQVVfeXFMUDNrbndvRm1nbnM1QVpzMHpBcDNuT19kYlloY0U5cmZ3LVhqWnA0cGRSamNYdzdMdDBxZ1dMTjVROHpPUXplU0g2M19IZVZtdlpnVVMxRlFJZWxpaUcyWkpPRnJpM20zdHpzSnVKYlQxalJ4MndYNWp3Ml8wQnEwZU1iRTZJQ09WUjFZVGhpMTVndUJJN0RiLW5RSnF3TTBwa0Rn?oc=5",
+    "source": "SPORANKİ",
+    "title": "İlker Avcıbay: \"Kimsenin armaya ihanet etmesine müsaade etmeyeceğim.\""
+   },
+   {
+    "at": "2026-12-04T14:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LU21mYXRteG00eXdBLUQyWDJXVU5uYzNoSU00N1ZRZHhOZG9YWUZxWGpWbzI2SkR1cjRSWDd0d3UzYmJQME1OQmR5aGx1YzlfUzVIWWJqSDNEZ3E2MU5lLVMybml0ZUNtQnZKWDNiSE7SAX5BVV95cUxOUGZnRzVCS2ZJS20tUmp0RURTeEcxQ3NsU0Y0aGRKV25kcHBDQ1VfZTJDQ3phdDdGN0pHcnpobmQ3M0lQUVBzcGZBU0xfMHl0Sk1nUnAxcTRCSUh3bzRBLUx0eTlEV0p5TTRCa2FJRW5ySmxxMnZPSnlTUm5IUVE?oc=5",
+    "source": "Futboo.com",
+    "title": "Beşiktaş - Samsunspor Hangi Kanalda? Maç Saati ve Yayın Bilgisi"
+   },
+   {
+    "at": "2026-12-04T14:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91RDdKTC1DblpQeTFVNjUtNzZmUm1oc2pfNnFMNVlqRlZvR2x6M2hvRXdsc28zYTdhOUtuTVlJb1NseGxNQWpvNEJOUGVCQ1lHam03aDBtWFpZRWQwT01MTjktSTBJOHlGeUlTWWRlWEtoOTFjZmFhckJzc9IBe0FVX3lxTE91RDdKTC1DblpQeTFVNjUtNzZmUm1oc2pfNnFMNVlqRlZvR2x6M2hvRXdsc28zYTdhOUtuTVlJb1NseGxNQWpvNEJOUGVCQ1lHam03aDBtWFpZRWQwT01MTjktSTBJOHlGeUlTWWRlWEtoOTFjZmFhckJzcw?oc=5",
+    "source": "Futboo.com",
+    "title": "Beşiktaş - Samsunspor Maç Tahmini │ Trendyol Süper Lig"
+   },
+   {
+    "at": "2026-12-04T12:21Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSS1McjZqbENUZGN5eEh3Y0dwdTVBeUV3Q0wyTHZ1RmNSM3FJQm1jVFAyc01rQTN6Z3VvblFjaW1PcDZsUlpkMndOek8xV0E5Wk1XQ1pMaWRWZmhHbHB0ZVg5aDA0WmJHY3N2bDA1VXpSSTZjWmhkNE1CZ2licjQ2d0130gGCAUFVX3lxTE5JLUxyNmpsQ1RkY3l4SHdjR3B1NUF5RXdDTDJMdnVGY1IzcUlCbWNUUDJzTWtBM3pndW9uUWNpbU9wNmxSWmQyd056TzFXQTlaTVdDWkxpZFZmaEdscHRlWDloMDRaYkdjc3ZsMDVVelJJNmNaaGQ0TUJnaWJyNDZ3TXc?oc=5",
+    "source": "SPORANKİ",
+    "title": "Ankaragücü'nde sakat oyuncu sayısı artıyor..."
+   }
+  ],
+  "kickoff": "2026-12-06T13:00Z"
+ },
+ "T1|2026-12-06|Trabzonspor|Corum": {
+  "ai": {
+   "at": "2026-12-04T18:38Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Çorum FK'nın bu maç öncesi eksik veya sakat oyuncularına dair güncel bir rapor bulunmamaktadır."
+   },
+   "hash": "5dfc43fb7820",
+   "home": {
+    "eksikler": [],
+    "ozet": "Trabzonspor'da Çorum FK maçı öncesinde sakatlıkları bulunan veya durumu belirsiz net bir oyuncu bilgisi yer almamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-04T17:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXMtenozYUFjaGdtZ3JjeG55ajhuaUQ5RjhvVC03LXBjMXJCT01mOHN0emhYQmljSnFjSDNKS0YyUG9MVTNtczBKdDJ4Vk9adUdwaXp6VG5TdHJJOG1rOEJQQjlaTnVyYll5c2g0bUhHZDQ1Tzh6U2hzdGY2aER6ejkxblFnVm9PM3ljdENNZUZBTkJYVUN0azFudHJoeGFHWVN0bUdkd0RXOVRpLXc2ZTNqN0FaeWxjVHNjb0JEZXh6WTA?oc=5",
+    "source": "Taka Gazete",
+    "title": "Trabzonspor’da Çorum FK Mesaisi Sürüyor! Thomas Reis Dört Futbolcu İçin Kararını Maç Günü Verecek"
+   },
+   {
+    "at": "2026-12-04T17:06Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkRnYnlYT1RBUm1sZ25GNXZhUk1hSjRNOXRXbHBzSlkzZ1FnUnpLMDA4c1U2ZDB5cDVyUWliM0RJM1dadzN0MVZPTzFhTjVUb1lYaWVnbGRHMldiSE55NmxyWnE2UzFuN1BNZHlSSjc3YkxVVE94cXBxeEZJdUFUbnlZMEFtSkVMNndteG56djhmS1VDWXJ4c3R3MlpobUlHQnJQaXVQV1lVdUctWUtQcA?oc=5",
+    "source": "dikGAZETE.com",
+    "title": "Galatasaray, Çaykur Rizespor karşılaşmasına iki farklı isimle çıktı"
+   },
+   {
+    "at": "2026-12-04T12:40Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEJVMVlNdk9xYTMwNkpWaWxKYjNiSk1qWl9FZzBOSF9BZGVQM0lzcjBKLVBuaUtCNDMtdnBXM3dBalVsZWd2YWgtMnZNSlgwczhjNkMydkxaQkhyVUd2c1htcm1odjZTMDZkbGNoT1lFbEdtMzZENGpfaTFCQlFvWktFNFAyaHJ3U2lpM1dVSk1yc3NLN0Z1dGpOelk1N2ZJR093TU1nTV82UWpoWmxOaUxBVm9BUQ?oc=5",
+    "source": "dikGAZETE.com",
+    "title": "Gaziantep Valisi Akkoyun’dan Gaziantep FK’ya görev sonrası ilk ziyaret"
+   },
+   {
+    "at": "2026-12-04T12:39Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb280ZTJmR1lkdVRfV01TR0x4VGdxR1dHUTVFRkMtSzdNVG84WWhrQjBSYnRLVUFLWU42TjlNTFI3YUw0S0FmWlNTTkkwV0RubGVaSTFkWDFCUjJmeWZHWjZDb3lHVVF4d0N0QkNWR0dJZWZlc19ibmt5OU5FZDFhQ9IBgAFBVV95cUxPb280ZTJmR1lkdVRfV01TR0x4VGdxR1dHUTVFRkMtSzdNVG84WWhrQjBSYnRLVUFLWU42TjlNTFI3YUw0S0FmWlNTTkkwV0RubGVaSTFkWDFCUjJmeWZHWjZDb3lHVVF4d0N0QkNWR0dJZWZlc19ibmt5OU5FZDFhQw?oc=5",
+    "source": "Futboo.com",
+    "title": "Erzurumspor - Kocaelispor Maç Tahmini │ Trendyol Süper Lig"
+   },
+   {
+    "at": "2026-12-04T11:38Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGJrLUZxUXRLckpUb1BzVWZ3Qzl6RVd3dGVidmpuWFdUR1U0OFVaVXlkLWZhSUVybjNqMV9kcjJfLUZ6U0ZYa21SVUpnRUZYUXJmeENIekVBZjRqb2dEd0tCc3FKa0RVWjJQQWZSY0U2OGtmemFrSm5BWmM2VGRiUDNrbVFkSjZxTVc5WkxR?oc=5",
+    "source": "Doğubayazıt Gazetesi",
+    "title": "Ağrı Milletvekili Bozdağ'dan Sağlık Bakanlığına 9 soru"
+   }
+  ],
+  "fetched_at": "2026-12-04T18:38Z",
+  "home": [
+   {
+    "at": "2026-12-04T17:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1Z0d3ZpdWFWb1hVYWJNbi1VeThSeEZmWURQeFprM2FJLVhibTZja3pFQ2ZXM1UzM1VWcGxaWmU5aWxmcG1QaDROS00tT2k1QnJzRjBWYVp4YkR3ano0U04wcVB2QmhNRm8zWTM2T3dEdG5EUGctWEstakFEbkdWX3hObTR4RktjR0RUMlRMX2V4eXlPeXM5S1BhTk5YSGVHRl9wT1dEUEN1Wm1jYzRzSg?oc=5",
+    "source": "Kuzey Ekspres",
+    "title": "Trabzonspor'da 273 günlük hasret bitiyor! Batagov'dan müjdeli haber"
+   },
+   {
+    "at": "2026-12-04T10:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlNlVWRPYnZXZEUtR1hhQVRvM3JSLUp4X19QN19nb1dMZm00SENFV1F1QUVoZVhYd05DeFpjSzMzek8xY0xQX21VUWs2UkZhUW5mMkh4VmRiRURhNXlubW9QakJQWV9OV2Y3aWdTUGhKcHdRWXhPelBRZlR5M09UbXlnU0IxQWl5YXl6SC1SM3RObzU1czNmSHczajFUUGNGNnJR?oc=5",
+    "source": "Haber61",
+    "title": "Kadın A Milli Takımı'nın Kamerun karşısındaki ilk 11'i belli oldu!"
+   },
+   {
+    "at": "2026-12-04T06:48Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUtyeXRhYUIzbW9mLU03SkxLZjlUTUZFQmNlNWtwRXZPNGNuczdqT0IxS2VwZG5mUG8yRkE0aENaaGFPRUd3RWlqeWxxd3hRa3ZzdlRIZDQzbzdTeFhrTTF2RkxrWjJqSlJQQkNoenhYNUc5NkpFNVlEeUVyZlVTUGMzblRXR0V6cEtJYURrSXJGczNjY3JPdUt4Q3R2ejFsZ3pzVTRtYlZFMFo3M1FQU0F6ZTFwRXQxMG9MNzF3?oc=5",
+    "source": "Taka Gazete",
+    "title": "Trabzonspor’da Thomas Reis Transfer Kararını Verdi! Beş Futbolcunun Durumu Belirleyici Olacak"
+   },
+   {
+    "at": "2026-12-04T06:40Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYllYcXdsVzdXNnhHVnRoLUMtMnhqS1NneHlWektEb3hWWEJNd0JPRVFXTURvanhaUUlsTVpsT3hybmNnVlZTcUJ0Nlh6eS1wdmt3azA5NmlZeHFkbUlWdGdRQl96RnJUdThMUFZfY2pOeE5NNnJzLXdDa3ZhV3RWRmdvalpmampQcnY5NnI5VmgyQThjaHY4TjlrMjN2cTZOV184a1ZTOENTYlRUZXFfTkFaVUVBbnoySUlr?oc=5",
+    "source": "Taka Gazete",
+    "title": "Trabzonspor’un Galatasaray’a Karşı Büyük Şampiyonluk Avantajı! Yarışın Dengeleri Değişebilir"
+   },
+   {
+    "at": "2026-12-04T06:38Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObk41aG1FeVZxdGtXVF93anVBUllqWG5QbHczN1lLZmNOS2s2NXRoQ2lhWWNmWVE1ZnZ3NkFEZ19scm1RZEdiLXRNeUpBWDlVNlpRWTh5a280bHFYbGY0VGQ2LTVNdERnM2tIOXNwQVN5cXFyT0tCb0VxWXVMeTNFN3IzNUN6a3hUZm8teGtwaG9ROTdUZTRsQjlRZC03T2c1Y0Z2VzE0SGJZM3dna2pYREpNbw?oc=5",
+    "source": "Taka Gazete",
+    "title": "Trabzonspor’da Thomas Reis’e Üçlü Müjde! 8 Aylık Hasret Çorum FK Maçında Sona Erebilir"
+   }
+  ],
+  "kickoff": "2026-12-06T16:00Z"
  }
 }
