@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T14:16Z",
+ "updated_at": "2026-12-06T18:28Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11,22 +11,22 @@
  },
  "stats": {
   "genel": {
-   "n": 253,
+   "n": 256,
    "correct": 127,
-   "accuracy": 0.502,
-   "rps": 0.2135,
-   "brier": 0.6023,
-   "log_loss": 1.0083,
-   "odds_accuracy": 0.5336
+   "accuracy": 0.4961,
+   "rps": 0.2139,
+   "brier": 0.6054,
+   "log_loss": 1.0127,
+   "odds_accuracy": 0.5273
   },
   "canli": {
-   "n": 102,
+   "n": 105,
    "correct": 57,
-   "accuracy": 0.5588,
-   "rps": 0.2026,
-   "brier": 0.5782,
-   "log_loss": 0.9738,
-   "odds_accuracy": 0.5588
+   "accuracy": 0.5429,
+   "rps": 0.2039,
+   "brier": 0.5863,
+   "log_loss": 0.9857,
+   "odds_accuracy": 0.5429
   },
   "lig": {
    "T1": {
@@ -39,33 +39,33 @@
     "odds_accuracy": 0.5983
    },
    "E0": {
-    "n": 136,
+    "n": 139,
     "correct": 64,
-    "accuracy": 0.4706,
-    "rps": 0.2138,
-    "brier": 0.6336,
-    "log_loss": 1.0522,
-    "odds_accuracy": 0.4779
+    "accuracy": 0.4604,
+    "rps": 0.2145,
+    "brier": 0.6386,
+    "log_loss": 1.0594,
+    "odds_accuracy": 0.4676
    }
   },
   "son_30_gun": {
-   "n": 73,
+   "n": 75,
    "correct": 40,
-   "accuracy": 0.5479,
-   "rps": 0.2021,
-   "brier": 0.5799,
-   "log_loss": 0.9754,
-   "odds_accuracy": 0.5616
+   "accuracy": 0.5333,
+   "rps": 0.2024,
+   "brier": 0.5896,
+   "log_loss": 0.9896,
+   "odds_accuracy": 0.5467
   },
   "guven": {
    "50%+": {
-    "n": 116,
+    "n": 118,
     "correct": 69,
-    "accuracy": 0.5948,
-    "rps": 0.1874,
-    "brier": 0.534,
-    "log_loss": 0.9129,
-    "odds_accuracy": 0.5948
+    "accuracy": 0.5847,
+    "rps": 0.1894,
+    "brier": 0.5407,
+    "log_loss": 0.9226,
+    "odds_accuracy": 0.5847
    },
    "60%+": {
     "n": 57,
@@ -12552,15 +12552,15 @@
    "f_a_sot": 3.95,
    "f_h_rest": 4.0,
    "f_a_rest": 3.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2.0,
+   "ftag": 2.0,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.4096,
    "mk_d": 0.2809,
    "mk_a": 0.3095,
@@ -12600,15 +12600,15 @@
    "f_a_sot": 2.76,
    "f_h_rest": 4.0,
    "f_a_rest": 4.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 0.0,
+   "ftag": 1.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 0.0,
    "mk_h": 0.543,
    "mk_d": 0.2469,
    "mk_a": 0.2101,
@@ -12621,7 +12621,7 @@
    "date": "2026-12-06",
    "home": "Trabzonspor",
    "away": "Corum",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-06T16:00Z",
    "p_h": 0.791,
    "p_d": 0.1361,
@@ -12651,7 +12651,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "H",
    "odds_correct": null,
@@ -12669,7 +12669,7 @@
    "date": "2026-12-06",
    "home": "Tottenham",
    "away": "Arsenal",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-06T16:30Z",
    "p_h": 0.2413,
    "p_d": 0.2541,
@@ -12696,15 +12696,15 @@
    "f_a_sot": 4.96,
    "f_h_rest": 3.0,
    "f_a_rest": 4.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "yaklasan",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 1.0,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.2302,
    "mk_d": 0.2705,
    "mk_a": 0.4993,
@@ -12719,20 +12719,20 @@
    "away": "Goztep",
    "season": "2627",
    "kickoff": "2026-12-07T17:00Z",
-   "p_h": 0.3598,
-   "p_d": 0.2967,
-   "p_a": 0.3435,
+   "p_h": 0.3538,
+   "p_d": 0.2955,
+   "p_a": 0.3507,
    "pick": "H",
-   "odds_h": 2.47,
-   "odds_d": 3.36,
-   "odds_a": 2.64,
+   "odds_h": 2.49,
+   "odds_d": 3.35,
+   "odds_a": 2.58,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-06T14:16Z",
-   "p_o25": 0.5371,
-   "p_kg": 0.6055,
-   "odds_o25": 1.78,
-   "odds_u25": 1.95,
-   "odds_src": "canli",
+   "predicted_at": "2026-12-06T18:28Z",
+   "p_o25": 0.5496,
+   "p_kg": 0.615,
+   "odds_o25": 1.74,
+   "odds_u25": 1.99,
+   "odds_src": "fikstur",
    "data_through": "2026-11-30",
    "features": "f3-12lig",
    "f_elo": 38.0,
@@ -12753,9 +12753,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.3769,
-   "mk_d": 0.2718,
-   "mk_a": 0.3513,
+   "mk_h": 0.3715,
+   "mk_d": 0.2707,
+   "mk_a": 0.3578,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -20832,95 +20832,95 @@
    "kickoff": "2026-12-06T14:00Z"
   },
   "E0|2026-12-06|Tottenham|Arsenal": {
-   "fetched_at": "2026-12-06T14:16Z",
-   "kickoff": "2026-12-06T16:30Z",
-   "home": [
-    {
-     "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction",
-     "source": "NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZklvRnpkcnVOZFpEQk91RUkxRVFkQ0xjdjdLSDFvX1cwTlNwWFR1UjJYX2U0MTEtOGV0R0NiVU5BQlRhTnJ2Sm5oOTVtVnR3bnk1VThxZldSSGhOU2sxYU83a3BZaXE2WWNnUnE3UGtNWFNaXzM4T2VwcDJtNHp6YlFuSUIwazVpMndLTHc2V0NYOUpSNXV3dWJVaUdMc2llSDh5Ul9MVmhFRVlpaVMtaEw4RlNydw?oc=5",
-     "at": "2026-12-06T13:21Z",
-     "eksik": false
-    },
-    {
-     "title": "Tottenham vs Arsenal Lineups, Prediction, Betting Picks & Odds",
-     "source": "Oddschecker",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFpQNUNNTHBiVXUydTJiRDd1bDVKdTljWjNDcm1kZHQ0YW55aXA5dldEeklFY0xGVVFuM3FXLXBLRnAxNEhfdTRodWRJX1VDLW92dUJBdlctVFRjTEtHdzhDQ0lVdEZvWmFXc29ORVR2dTlIbWd6UzdqdnNJcXRIaTNsVHV4YUJyWG44Y0VYamVzQmhsalI2cUM5SnlQeXF3WGpoV2JYS1M3MWoybXFSMXlJMlZKS1NGTmxMOXNDMV9sZG1V?oc=5",
-     "at": "2026-12-06T12:37Z",
-     "eksik": false
-    },
-    {
-     "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win",
-     "source": "Football365",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjVQQUN1TU45T1I1UktCTzh6VmtKc3EzcFBHa1hpbkJ3ako1ai1mTzdQNXNiTlJwUEdON0xtVjZSTlJzZm5rZ1NkcjJpaFZsVW5uV19IaVZVYm91SEVOSVpLTGdQZG5Sc0FBMGk5STZmUTNfZENVU3NtYjNFWE9NWjBBanZzdmN4TmV3Z0wxM05FR3VQMUZ3SXRNNXZ0dDF3dk55VTNFUWgzUTNmM05McXY0bVZfR2RxRWN0OHlIUlpQZw?oc=5",
-     "at": "2026-12-06T12:22Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal Starting XI vs Tottenham: Confirmed Team News and Predicted Lineup",
-     "source": "EPL Index",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1FUMjRJQzhTTXd2X1FmU19SVUM5UEc1eXd2S1BHOHBxaUU5SDgtT2pxQjFXSkhVSEo5Ym5pM3VhVFBZbmhBUVFJZUhheUpNQk9XOGhQVVJIRjlOTU5ZellqQlYyQnc4Q1plRU9sMEU2UmlJYVJUSjVvQzhFWVRaM19pYXctcDg3Vi1LalQ2dUR3S1E0ZUpDenhJTnV2NnJndWJXUjlDN1dYZw?oc=5",
-     "at": "2026-12-06T11:50Z",
-     "eksik": false
-    },
-    {
-     "title": "Tottenham Starting XI vs Arsenal: Confirmed Team News and Predicted Lineup",
-     "source": "EPL Index",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2o4OXllMzBWTkowdkNxeTJiOUlVNWdQUXF4bFZjeHdra3BOZi1vVWREN2M0X1lVcmxmMi1VTmpGcm5EcENmWWhpQ0xWVGZrdkQwYlgxdGZ3SEtuSk83YkVKaHJySk5iaF9nVm5uWGFmY1BHTGZfSUVQVWxOcWg2STRiZmhPeG9QdlMzV0lUZTdHTGdfZUFUWE9hUTFMdlZscWxkTTF5X0Z4QQ?oc=5",
-     "at": "2026-12-06T11:20Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "David Boly transfer and Arsenal's 10-day January window",
-     "source": "Arsenal Core",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oVkppVFd4UHRVc2JhNHgtcHZiamJscDAwd19GbGRHTkkzeUg5djRsUHIyMUdhLXJmRy1DQkxBZE9UcFRsdUxOVFVCbmdCOUN6OXJweU53SHZUanFOYXZpRWhLbzA2Slk4Y3dmeDhFZw?oc=5",
-     "at": "2026-12-06T14:01Z",
-     "eksik": false
-    },
-    {
-     "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction",
-     "source": "NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZklvRnpkcnVOZFpEQk91RUkxRVFkQ0xjdjdLSDFvX1cwTlNwWFR1UjJYX2U0MTEtOGV0R0NiVU5BQlRhTnJ2Sm5oOTVtVnR3bnk1VThxZldSSGhOU2sxYU83a3BZaXE2WWNnUnE3UGtNWFNaXzM4T2VwcDJtNHp6YlFuSUIwazVpMndLTHc2V0NYOUpSNXV3dWJVaUdMc2llSDh5Ul9MVmhFRVlpaVMtaEw4RlNydw?oc=5",
-     "at": "2026-12-06T13:21Z",
-     "eksik": false
-    },
-    {
-     "title": "Why Arsenal paid £105m for Declan Rice and was he worth it",
-     "source": "Arsenal Core",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bnVxNERlNFdmXzRNYTVVOXhOZHlSdGxQWEc3dHJDbVFzYkZXMGtSaVhLLWpHVmo0VjlOakY4VUM3SkdtcjNZSkRvd1dyLUhxQ3I5RWxfdzEtVEVpUFFjeWFseE5OYk9FVFZfN2lSYw?oc=5",
-     "at": "2026-12-06T12:35Z",
-     "eksik": false
-    },
-    {
-     "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win",
-     "source": "Football365",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjVQQUN1TU45T1I1UktCTzh6VmtKc3EzcFBHa1hpbkJ3ako1ai1mTzdQNXNiTlJwUEdON0xtVjZSTlJzZm5rZ1NkcjJpaFZsVW5uV19IaVZVYm91SEVOSVpLTGdQZG5Sc0FBMGk5STZmUTNfZENVU3NtYjNFWE9NWjBBanZzdmN4TmV3Z0wxM05FR3VQMUZ3SXRNNXZ0dDF3dk55VTNFUWgzUTNmM05McXY0bVZfR2RxRWN0OHlIUlpQZw?oc=5",
-     "at": "2026-12-06T12:22Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal XI vs Tottenham: Predicted lineup and confirmed team news today",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1lzWjdUa0w1bjFzeUU0QVZIamh1Q1hwTlBWRzlxTEFLU29aemZ3MGpEeDdvaWIyTEJuREdqdnRqSEptbFg1M1VUTDV2Vm5FM1dmcjYydVhTLVNkMlRXTXlscXNHcS1DT2tsS0paRDlrOUpiNWVVQkdiaWNTeE9TbmxacFBtdGlmbVp2QTE1MnJxX2drVGxNZENtNzBiMzROdFA4amJwM0pyVjV4S0kwV19ua3AyenJTV3hvMGNzWWxzN2x6clFPYWk0TGFaUHFNYkJ2eEVBaEdfMk5Bd1B5SHFGRnc4M0lESV91Sk1CNW8?oc=5",
-     "at": "2026-12-06T12:06Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Tottenham takımında maça saatler kala güncel ve doğrulanmış önemli bir eksik bulunmamaktadır."
-    },
+    "at": "2026-12-06T14:16Z",
     "away": {
      "eksikler": [],
      "ozet": "Arsenal takımında maça saatler kala güncel ve doğrulanmış önemli bir eksik bulunmamaktadır."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-06T14:16Z",
-    "hash": "8177190ec535"
-   }
+    "hash": "8177190ec535",
+    "home": {
+     "eksikler": [],
+     "ozet": "Tottenham takımında maça saatler kala güncel ve doğrulanmış önemli bir eksik bulunmamaktadır."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-06T14:01Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oVkppVFd4UHRVc2JhNHgtcHZiamJscDAwd19GbGRHTkkzeUg5djRsUHIyMUdhLXJmRy1DQkxBZE9UcFRsdUxOVFVCbmdCOUN6OXJweU53SHZUanFOYXZpRWhLbzA2Slk4Y3dmeDhFZw?oc=5",
+     "source": "Arsenal Core",
+     "title": "David Boly transfer and Arsenal's 10-day January window"
+    },
+    {
+     "at": "2026-12-06T13:21Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZklvRnpkcnVOZFpEQk91RUkxRVFkQ0xjdjdLSDFvX1cwTlNwWFR1UjJYX2U0MTEtOGV0R0NiVU5BQlRhTnJ2Sm5oOTVtVnR3bnk1VThxZldSSGhOU2sxYU83a3BZaXE2WWNnUnE3UGtNWFNaXzM4T2VwcDJtNHp6YlFuSUIwazVpMndLTHc2V0NYOUpSNXV3dWJVaUdMc2llSDh5Ul9MVmhFRVlpaVMtaEw4RlNydw?oc=5",
+     "source": "NBC Sports",
+     "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction"
+    },
+    {
+     "at": "2026-12-06T12:35Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bnVxNERlNFdmXzRNYTVVOXhOZHlSdGxQWEc3dHJDbVFzYkZXMGtSaVhLLWpHVmo0VjlOakY4VUM3SkdtcjNZSkRvd1dyLUhxQ3I5RWxfdzEtVEVpUFFjeWFseE5OYk9FVFZfN2lSYw?oc=5",
+     "source": "Arsenal Core",
+     "title": "Why Arsenal paid £105m for Declan Rice and was he worth it"
+    },
+    {
+     "at": "2026-12-06T12:22Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjVQQUN1TU45T1I1UktCTzh6VmtKc3EzcFBHa1hpbkJ3ako1ai1mTzdQNXNiTlJwUEdON0xtVjZSTlJzZm5rZ1NkcjJpaFZsVW5uV19IaVZVYm91SEVOSVpLTGdQZG5Sc0FBMGk5STZmUTNfZENVU3NtYjNFWE9NWjBBanZzdmN4TmV3Z0wxM05FR3VQMUZ3SXRNNXZ0dDF3dk55VTNFUWgzUTNmM05McXY0bVZfR2RxRWN0OHlIUlpQZw?oc=5",
+     "source": "Football365",
+     "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win"
+    },
+    {
+     "at": "2026-12-06T12:06Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1lzWjdUa0w1bjFzeUU0QVZIamh1Q1hwTlBWRzlxTEFLU29aemZ3MGpEeDdvaWIyTEJuREdqdnRqSEptbFg1M1VUTDV2Vm5FM1dmcjYydVhTLVNkMlRXTXlscXNHcS1DT2tsS0paRDlrOUpiNWVVQkdiaWNTeE9TbmxacFBtdGlmbVp2QTE1MnJxX2drVGxNZENtNzBiMzROdFA4amJwM0pyVjV4S0kwV19ua3AyenJTV3hvMGNzWWxzN2x6clFPYWk0TGFaUHFNYkJ2eEVBaEdfMk5Bd1B5SHFGRnc4M0lESV91Sk1CNW8?oc=5",
+     "source": "London Evening Standard",
+     "title": "Arsenal XI vs Tottenham: Predicted lineup and confirmed team news today"
+    }
+   ],
+   "fetched_at": "2026-12-06T14:16Z",
+   "home": [
+    {
+     "at": "2026-12-06T13:21Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZklvRnpkcnVOZFpEQk91RUkxRVFkQ0xjdjdLSDFvX1cwTlNwWFR1UjJYX2U0MTEtOGV0R0NiVU5BQlRhTnJ2Sm5oOTVtVnR3bnk1VThxZldSSGhOU2sxYU83a3BZaXE2WWNnUnE3UGtNWFNaXzM4T2VwcDJtNHp6YlFuSUIwazVpMndLTHc2V0NYOUpSNXV3dWJVaUdMc2llSDh5Ul9MVmhFRVlpaVMtaEw4RlNydw?oc=5",
+     "source": "NBC Sports",
+     "title": "How to watch Tottenham Hotspur vs Arsenal live: Stream, TV, team news, prediction"
+    },
+    {
+     "at": "2026-12-06T12:37Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFpQNUNNTHBiVXUydTJiRDd1bDVKdTljWjNDcm1kZHQ0YW55aXA5dldEeklFY0xGVVFuM3FXLXBLRnAxNEhfdTRodWRJX1VDLW92dUJBdlctVFRjTEtHdzhDQ0lVdEZvWmFXc29ORVR2dTlIbWd6UzdqdnNJcXRIaTNsVHV4YUJyWG44Y0VYamVzQmhsalI2cUM5SnlQeXF3WGpoV2JYS1M3MWoybXFSMXlJMlZKS1NGTmxMOXNDMV9sZG1V?oc=5",
+     "source": "Oddschecker",
+     "title": "Tottenham vs Arsenal Lineups, Prediction, Betting Picks & Odds"
+    },
+    {
+     "at": "2026-12-06T12:22Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjVQQUN1TU45T1I1UktCTzh6VmtKc3EzcFBHa1hpbkJ3ako1ai1mTzdQNXNiTlJwUEdON0xtVjZSTlJzZm5rZ1NkcjJpaFZsVW5uV19IaVZVYm91SEVOSVpLTGdQZG5Sc0FBMGk5STZmUTNfZENVU3NtYjNFWE9NWjBBanZzdmN4TmV3Z0wxM05FR3VQMUZ3SXRNNXZ0dDF3dk55VTNFUWgzUTNmM05McXY0bVZfR2RxRWN0OHlIUlpQZw?oc=5",
+     "source": "Football365",
+     "title": "Tottenham vs Arsenal prediction: Gunners to set a new record with another derby win"
+    },
+    {
+     "at": "2026-12-06T11:50Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1FUMjRJQzhTTXd2X1FmU19SVUM5UEc1eXd2S1BHOHBxaUU5SDgtT2pxQjFXSkhVSEo5Ym5pM3VhVFBZbmhBUVFJZUhheUpNQk9XOGhQVVJIRjlOTU5ZellqQlYyQnc4Q1plRU9sMEU2UmlJYVJUSjVvQzhFWVRaM19pYXctcDg3Vi1LalQ2dUR3S1E0ZUpDenhJTnV2NnJndWJXUjlDN1dYZw?oc=5",
+     "source": "EPL Index",
+     "title": "Arsenal Starting XI vs Tottenham: Confirmed Team News and Predicted Lineup"
+    },
+    {
+     "at": "2026-12-06T11:20Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2o4OXllMzBWTkowdkNxeTJiOUlVNWdQUXF4bFZjeHdra3BOZi1vVWREN2M0X1lVcmxmMi1VTmpGcm5EcENmWWhpQ0xWVGZrdkQwYlgxdGZ3SEtuSk83YkVKaHJySk5iaF9nVm5uWGFmY1BHTGZfSUVQVWxOcWg2STRiZmhPeG9QdlMzV0lUZTdHTGdfZUFUWE9hUTFMdlZscWxkTTF5X0Z4QQ?oc=5",
+     "source": "EPL Index",
+     "title": "Tottenham Starting XI vs Arsenal: Confirmed Team News and Predicted Lineup"
+    }
+   ],
+   "kickoff": "2026-12-06T16:30Z"
   },
   "T1|2026-10-26|Besiktas|Buyuksehyr": {
    "ai": {
@@ -24882,100 +24882,107 @@
    "kickoff": "2026-12-06T13:00Z"
   },
   "T1|2026-12-06|Trabzonspor|Corum": {
-   "fetched_at": "2026-12-06T14:16Z",
-   "kickoff": "2026-12-06T16:00Z",
-   "home": [
-    {
-     "title": "Trabzonspor ile Çorum FK Maçı Ne Zaman Başlayacak ve Hangi Kanalda Yayınlanacak?",
-     "source": "İşçi Haber",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbThmNTBXaVQ2OW52ZTdvWUM5Z1p2SnBtTUxLTzlyakdKVzhmeXNLdmFVVGZOZ3RqUldPdkcyUlk3b3l2aHBDMENNVHAwc2pNU2ZKRkVFa2FhTGpKNnBMU05nNW9MaE8ycXg0UFUxMmpaZDB1QnBCNnk1TGFBeVFlMVN4dlpvUXUtaDg1RmFiSVpBcDRDN1VCUFBtRnd0aXBNX2hHNjhvWTM3Y0I5OVNfM3FVUXNCajlM?oc=5",
-     "at": "2026-12-06T13:23Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor Çorum FK maçı saat kaçta, hangi kanalda? İşte muhtemel ilk 11'ler",
-     "source": "Bu Sabah Malatya",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZm51VHlMOUxoSjJ2ODJsS0NfdlF5amdURk9QdHc0YlJieXpWS01EUHU3dnRKdGV6YlJXT0g4Q1FkdzVvZWEzX0FpSlJoQ2FzN090VEtaSS1HVzBpbnQ0QUdqajB3aUVCdzItcVh4dkVoSlYxcTl6U1ExOWxnaU40d200RlB1U3dRY1U5QXFoTnUwV1REUUxkSEs5Vk9taWN5akhRMEhtblM?oc=5",
-     "at": "2026-12-06T12:38Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor-Arca Çorum FK mücadelesi saat kaçta, hangi kanalda? İşte maçın muhtemel ilk 11'leri",
-     "source": "A Haber",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmx0a3lxRG5KVllQaXhrTkFQVkdGdFQ3d3BVeVpCTWp0dFpZUzQ2RGVXckN4a19BbVlJaUUyX0RyeFQtNVRLM0tILWlrZ28zcnZDUTlJc21CaWJsTmN1S25pbUh2VmhSSG5rRThnLWEwRVFCOFVXWVdVYl82eGJseFVnS09WX1ZLS3ktQUtob3F2LXFKNlFXendXNUE0Tjl2cXREQ2FnbVhaN29WMFVMTHN2eWpIdw?oc=5",
-     "at": "2026-12-06T12:34Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan: Belli konularda maliyet istisnasını sağladık",
-     "source": "Anadolu Ajansı",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZGEwTkJ1bXpwZENubFNaQ0RZbWFGVnFiUktINUFsSzBRNGZvN3QzQ2JqVXY0M1VhV3lOS2FESTdvVEN3Sm1iT2hLeGdDb2lNTGpEeHlFTjhqQXVWdzdpZTZ4UnRXaGJ5YThXZXcxX0ljUFBrZWdkdUhUNHBaZnVCeXZpTjlCdkIzdXlEbTZoMnFvNDVsU2dLeGxWbkxsZEx2eUJFcU5jS3p5dk5MZjFqSWc2YkV3MHFrcGhsTXZtSGY0dw?oc=5",
-     "at": "2026-12-06T12:00Z",
-     "eksik": false
-    },
-    {
-     "title": "Fenerbahçe - Trabzonspor maçları nasıl sonuçlandı? Fenerbahçe - Trabzonspor maç kadrosu açıklandı mı? Fenerbahçe - Trabzonspor puan durumları nasıl? Fenerbahçe - Trabzonspor istatistikleri ne söylüyor?",
-     "source": "Van Bölge Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZEd0OWtkLUNmLXNYTXpFSmdiekVFM0RGY2lFdi1tQzQyWl9Da1FKV29RTjl4aGp2TTI3NExGNHR4TGJpYnZrX0lUNlo5R0VKSGU0R0E4RHNpVFFHU2dNdVNvenZDdTllVUlnWktNcXhDVFNTNHp0cHpDWVFHOE9ZMmRJRFFQQ0oyX0xTXy1INGVkN0JocXgwWVYxOXRuRzdDcDdDRTlCTl9ZM1pKWWdkSTZGd1lZbFh6SGtEX0ZSVnREMkttY3VNM0U5VldVYzRqQ05TaUF0bk5IY2d2OWZvZFhXYzFxYzB0bllPQXhuRFZXMXdYTm43S21leXV3M180VEFGRVMzUjZ0SmhXWXhzNnlUdXBQSVJJblNld1h1TXRvRzFTdDQ5d1hCMHAxNGI4V256ZHMzNWJRbnZ2bTk2TFFOWWc?oc=5",
-     "at": "2026-12-06T10:57Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "Trabzonspor ile Çorum FK Maçı Ne Zaman Başlayacak ve Hangi Kanalda Yayınlanacak?",
-     "source": "İşçi Haber",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbThmNTBXaVQ2OW52ZTdvWUM5Z1p2SnBtTUxLTzlyakdKVzhmeXNLdmFVVGZOZ3RqUldPdkcyUlk3b3l2aHBDMENNVHAwc2pNU2ZKRkVFa2FhTGpKNnBMU05nNW9MaE8ycXg0UFUxMmpaZDB1QnBCNnk1TGFBeVFlMVN4dlpvUXUtaDg1RmFiSVpBcDRDN1VCUFBtRnd0aXBNX2hHNjhvWTM3Y0I5OVNfM3FVUXNCajlM?oc=5",
-     "at": "2026-12-06T13:23Z",
-     "eksik": false
-    },
-    {
-     "title": "CANLI ANLATIM | Trabzonspor 0-0 Çorum FK",
-     "source": "61SAAT",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnUTltUmhzR1VmTnVqTHlWZVFUR3VSYUVWRmVzNzdQNnZrRjhDWEs2WUdudVVhbDJaZTNKbXRoRmt6d2NsUDFCYWd4UGRESWdvcGMteUhiLWlJYktJa01sZmFVNG9aQkNkU25ja1lR?oc=5",
-     "at": "2026-12-06T13:15Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor Çorum FK maçı saat kaçta, hangi kanalda? İşte muhtemel ilk 11'ler",
-     "source": "Bu Sabah Malatya",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZm51VHlMOUxoSjJ2ODJsS0NfdlF5amdURk9QdHc0YlJieXpWS01EUHU3dnRKdGV6YlJXT0g4Q1FkdzVvZWEzX0FpSlJoQ2FzN090VEtaSS1HVzBpbnQ0QUdqajB3aUVCdzItcVh4dkVoSlYxcTl6U1ExOWxnaU40d200RlB1U3dRY1U5QXFoTnUwV1REUUxkSEs5Vk9taWN5akhRMEhtblM?oc=5",
-     "at": "2026-12-06T12:38Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor-Arca Çorum FK mücadelesi saat kaçta, hangi kanalda? İşte maçın muhtemel ilk 11'leri",
-     "source": "A Haber",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmx0a3lxRG5KVllQaXhrTkFQVkdGdFQ3d3BVeVpCTWp0dFpZUzQ2RGVXckN4a19BbVlJaUUyX0RyeFQtNVRLM0tILWlrZ28zcnZDUTlJc21CaWJsTmN1S25pbUh2VmhSSG5rRThnLWEwRVFCOFVXWVdVYl82eGJseFVnS09WX1ZLS3ktQUtob3F2LXFKNlFXendXNUE0Tjl2cXREQ2FnbVhaN29WMFVMTHN2eWpIdw?oc=5",
-     "at": "2026-12-06T12:34Z",
-     "eksik": false
-    },
-    {
-     "title": "Erzurumspor–Kocaelispor Maçında İlk 11'ler Belli Oldu! Saat Kaçta, Hangi Kanalda?",
-     "source": "Doğayı Dinle",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjdibDVUQTZkYUlCOEtadUdJb2ZWSXd6VF9LUUw2WnEtazl3cnFFUnpLaTZZWnM1VDFlbWpXWEpZMVoyZGZ6MU40UXE2ODhZUHlxeWxxUF81X3Uyb2U3NDNsb2VHVzhHano4V283clRld1lVb3ZkYzBjc1prdGpEYzBxTEpma0U0NW5qTnJEQmI1bGFDZHQ5R2pYQ0JpaTBYQ0pMX3FVZEJOdzB1SVZ6dG9uQ21qcjQ?oc=5",
-     "at": "2026-12-06T10:17Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Trabzonspor'da bu maç öncesi resmi olarak açıklanan önemli bir sakat veya cezalı oyuncu bulunmamaktadır."
-    },
+    "at": "2026-12-06T14:16Z",
     "away": {
      "eksikler": [],
      "ozet": "Çorum FK'da bu karşılaşma öncesi bildirilen eksik veya sakat oyuncu yer almamaktadır."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-06T14:16Z",
-    "hash": "d058e0ebe245"
-   }
+    "hash": "d058e0ebe245",
+    "home": {
+     "eksikler": [],
+     "ozet": "Trabzonspor'da bu maç öncesi resmi olarak açıklanan önemli bir sakat veya cezalı oyuncu bulunmamaktadır."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-06T13:23Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbThmNTBXaVQ2OW52ZTdvWUM5Z1p2SnBtTUxLTzlyakdKVzhmeXNLdmFVVGZOZ3RqUldPdkcyUlk3b3l2aHBDMENNVHAwc2pNU2ZKRkVFa2FhTGpKNnBMU05nNW9MaE8ycXg0UFUxMmpaZDB1QnBCNnk1TGFBeVFlMVN4dlpvUXUtaDg1RmFiSVpBcDRDN1VCUFBtRnd0aXBNX2hHNjhvWTM3Y0I5OVNfM3FVUXNCajlM?oc=5",
+     "source": "İşçi Haber",
+     "title": "Trabzonspor ile Çorum FK Maçı Ne Zaman Başlayacak ve Hangi Kanalda Yayınlanacak?"
+    },
+    {
+     "at": "2026-12-06T13:15Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnUTltUmhzR1VmTnVqTHlWZVFUR3VSYUVWRmVzNzdQNnZrRjhDWEs2WUdudVVhbDJaZTNKbXRoRmt6d2NsUDFCYWd4UGRESWdvcGMteUhiLWlJYktJa01sZmFVNG9aQkNkU25ja1lR?oc=5",
+     "source": "61SAAT",
+     "title": "CANLI ANLATIM | Trabzonspor 0-0 Çorum FK"
+    },
+    {
+     "at": "2026-12-06T12:38Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZm51VHlMOUxoSjJ2ODJsS0NfdlF5amdURk9QdHc0YlJieXpWS01EUHU3dnRKdGV6YlJXT0g4Q1FkdzVvZWEzX0FpSlJoQ2FzN090VEtaSS1HVzBpbnQ0QUdqajB3aUVCdzItcVh4dkVoSlYxcTl6U1ExOWxnaU40d200RlB1U3dRY1U5QXFoTnUwV1REUUxkSEs5Vk9taWN5akhRMEhtblM?oc=5",
+     "source": "Bu Sabah Malatya",
+     "title": "Trabzonspor Çorum FK maçı saat kaçta, hangi kanalda? İşte muhtemel ilk 11'ler"
+    },
+    {
+     "at": "2026-12-06T12:34Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmx0a3lxRG5KVllQaXhrTkFQVkdGdFQ3d3BVeVpCTWp0dFpZUzQ2RGVXckN4a19BbVlJaUUyX0RyeFQtNVRLM0tILWlrZ28zcnZDUTlJc21CaWJsTmN1S25pbUh2VmhSSG5rRThnLWEwRVFCOFVXWVdVYl82eGJseFVnS09WX1ZLS3ktQUtob3F2LXFKNlFXendXNUE0Tjl2cXREQ2FnbVhaN29WMFVMTHN2eWpIdw?oc=5",
+     "source": "A Haber",
+     "title": "Trabzonspor-Arca Çorum FK mücadelesi saat kaçta, hangi kanalda? İşte maçın muhtemel ilk 11'leri"
+    },
+    {
+     "at": "2026-12-06T10:17Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjdibDVUQTZkYUlCOEtadUdJb2ZWSXd6VF9LUUw2WnEtazl3cnFFUnpLaTZZWnM1VDFlbWpXWEpZMVoyZGZ6MU40UXE2ODhZUHlxeWxxUF81X3Uyb2U3NDNsb2VHVzhHano4V283clRld1lVb3ZkYzBjc1prdGpEYzBxTEpma0U0NW5qTnJEQmI1bGFDZHQ5R2pYQ0JpaTBYQ0pMX3FVZEJOdzB1SVZ6dG9uQ21qcjQ?oc=5",
+     "source": "Doğayı Dinle",
+     "title": "Erzurumspor–Kocaelispor Maçında İlk 11'ler Belli Oldu! Saat Kaçta, Hangi Kanalda?"
+    }
+   ],
+   "fetched_at": "2026-12-06T14:16Z",
+   "home": [
+    {
+     "at": "2026-12-06T13:23Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbThmNTBXaVQ2OW52ZTdvWUM5Z1p2SnBtTUxLTzlyakdKVzhmeXNLdmFVVGZOZ3RqUldPdkcyUlk3b3l2aHBDMENNVHAwc2pNU2ZKRkVFa2FhTGpKNnBMU05nNW9MaE8ycXg0UFUxMmpaZDB1QnBCNnk1TGFBeVFlMVN4dlpvUXUtaDg1RmFiSVpBcDRDN1VCUFBtRnd0aXBNX2hHNjhvWTM3Y0I5OVNfM3FVUXNCajlM?oc=5",
+     "source": "İşçi Haber",
+     "title": "Trabzonspor ile Çorum FK Maçı Ne Zaman Başlayacak ve Hangi Kanalda Yayınlanacak?"
+    },
+    {
+     "at": "2026-12-06T12:38Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZm51VHlMOUxoSjJ2ODJsS0NfdlF5amdURk9QdHc0YlJieXpWS01EUHU3dnRKdGV6YlJXT0g4Q1FkdzVvZWEzX0FpSlJoQ2FzN090VEtaSS1HVzBpbnQ0QUdqajB3aUVCdzItcVh4dkVoSlYxcTl6U1ExOWxnaU40d200RlB1U3dRY1U5QXFoTnUwV1REUUxkSEs5Vk9taWN5akhRMEhtblM?oc=5",
+     "source": "Bu Sabah Malatya",
+     "title": "Trabzonspor Çorum FK maçı saat kaçta, hangi kanalda? İşte muhtemel ilk 11'ler"
+    },
+    {
+     "at": "2026-12-06T12:34Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmx0a3lxRG5KVllQaXhrTkFQVkdGdFQ3d3BVeVpCTWp0dFpZUzQ2RGVXckN4a19BbVlJaUUyX0RyeFQtNVRLM0tILWlrZ28zcnZDUTlJc21CaWJsTmN1S25pbUh2VmhSSG5rRThnLWEwRVFCOFVXWVdVYl82eGJseFVnS09WX1ZLS3ktQUtob3F2LXFKNlFXendXNUE0Tjl2cXREQ2FnbVhaN29WMFVMTHN2eWpIdw?oc=5",
+     "source": "A Haber",
+     "title": "Trabzonspor-Arca Çorum FK mücadelesi saat kaçta, hangi kanalda? İşte maçın muhtemel ilk 11'leri"
+    },
+    {
+     "at": "2026-12-06T12:00Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZGEwTkJ1bXpwZENubFNaQ0RZbWFGVnFiUktINUFsSzBRNGZvN3QzQ2JqVXY0M1VhV3lOS2FESTdvVEN3Sm1iT2hLeGdDb2lNTGpEeHlFTjhqQXVWdzdpZTZ4UnRXaGJ5YThXZXcxX0ljUFBrZWdkdUhUNHBaZnVCeXZpTjlCdkIzdXlEbTZoMnFvNDVsU2dLeGxWbkxsZEx2eUJFcU5jS3p5dk5MZjFqSWc2YkV3MHFrcGhsTXZtSGY0dw?oc=5",
+     "source": "Anadolu Ajansı",
+     "title": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan: Belli konularda maliyet istisnasını sağladık"
+    },
+    {
+     "at": "2026-12-06T10:57Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZEd0OWtkLUNmLXNYTXpFSmdiekVFM0RGY2lFdi1tQzQyWl9Da1FKV29RTjl4aGp2TTI3NExGNHR4TGJpYnZrX0lUNlo5R0VKSGU0R0E4RHNpVFFHU2dNdVNvenZDdTllVUlnWktNcXhDVFNTNHp0cHpDWVFHOE9ZMmRJRFFQQ0oyX0xTXy1INGVkN0JocXgwWVYxOXRuRzdDcDdDRTlCTl9ZM1pKWWdkSTZGd1lZbFh6SGtEX0ZSVnREMkttY3VNM0U5VldVYzRqQ05TaUF0bk5IY2d2OWZvZFhXYzFxYzB0bllPQXhuRFZXMXdYTm43S21leXV3M180VEFGRVMzUjZ0SmhXWXhzNnlUdXBQSVJJblNld1h1TXRvRzFTdDQ5d1hCMHAxNGI4V256ZHMzNWJRbnZ2bTk2TFFOWWc?oc=5",
+     "source": "Van Bölge Gazetesi",
+     "title": "Fenerbahçe - Trabzonspor maçları nasıl sonuçlandı? Fenerbahçe - Trabzonspor maç kadrosu açıklandı mı? Fenerbahçe - Trabzonspor puan durumları nasıl? Fenerbahçe - Trabzonspor istatistikleri ne söylüyor?"
+    }
+   ],
+   "kickoff": "2026-12-06T16:00Z"
   },
   "T1|2026-12-07|Kasimpasa|Goztep": {
-   "fetched_at": "2026-12-06T14:16Z",
+   "fetched_at": "2026-12-06T18:28Z",
    "kickoff": "2026-12-07T17:00Z",
    "home": [
+    {
+     "title": "İstanbul Esenler’de araçta 200 bin uyuşturucu hap bulundu",
+     "source": "Canlı Gaste",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXhsLTBiNDJaVDlmbTdFS0JGcWpfbV9SQ056eEVwR0NFTGRiMmM1Z0pYRXhEM25RN3EyUUtsbWtGd05HOEZrdTZZQzRlNUdnQ2Q5eUd2Z1laRC13dHlyRVptMWIxU180NFlnellKMmNEbEV1TjJ1M2VCRGtkVWhOZ3hiTG9IeE9HbFNSenQwMXFtbG9wY080?oc=5",
+     "at": "2026-12-06T14:31Z",
+     "eksik": false
+    },
     {
      "title": "Göztepe, Kasımpaşa Maçına Hazır Mı? Hazırlık Süreci Tamamlandı",
      "source": "İşçi Haber",
@@ -25003,64 +25010,57 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2hWU2pfN3NRN3c1TVM3enA0U0FnOXdrZmtjbWQ3S002OXBxTnJURGFOeEtCRG0tbWJ6S290OEI0UFZsRGdGZTliX2xvX01ZblJXbEQ3MEdialE5U212bEJhMjJILU02cXR5aTFEMU1DeVljcld1TDY3NFU0dUdVQjl0RllTMXo1MlEtc0FpQVRkZw?oc=5",
      "at": "2026-12-06T13:27Z",
      "eksik": false
-    },
-    {
-     "title": "Beşiktaş-Samsunspor maçından notlar",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvSkRlZEJWa1lSNFNXajE5a05TcjU4MzlDX3p6Y01kMVJNcjQzVFRxQUpfSWFucWNJSTdrS0pFaWZOUEI5eW1YYnV2SXZqOHFtdkxiQzJjYjVVSFhaUkxLTDJWZnVPWGU3N3E1eXExUUFzY1dtUzhwNHpn?oc=5",
-     "at": "2026-12-06T13:05Z",
-     "eksik": false
     }
    ],
    "away": [
     {
-     "title": "Yeni Parti'den çiftçilere yeni nesil köy enstitüleri vaadi",
+     "title": "Son dakika: Trabzonspor evinde galip! Fırtına, Çorum FK’ya karşı zorlanmadı",
+     "source": "Sabah",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZFZpcDhnWm1wQ2VSQ3g4RUFUTk9CN3BUYTZzbVJBVzhUTzkyNWRobU1kRnBCOE9xVm1XS0d2OHJBeGtGSDRTNm1uRHpfRmdmeWRlUWRlLTFaaDlzRWlINGdHMkV5djdJX1lLXzlmTUdyVnM3aVhNazBmYU5fNzhTWXNWNnE1S2Eyal83VkcwSHFxN1BhZzcwMThCYll1YTJOWXR6OENpaDNzYXlObXF2UmtIZnc0R2YyLTVJ0gG-AUFVX3lxTE1ieVc0dDZsVVdIZ0hxblVIZlRxYzI5NG5vT09sNjYwQ080Nld4OHJrQS1iYURhb3UxSEplOHMtU2JVN214OEVmZmRqRDdlNldBRmt3WWtyUkRoSmNmUHBjVy1GTWUtMFduUDdTcFB5S2lGSlMtVENwNnBaa1EtZGNYRTh6MXRxVXRkN0g1cTdkX3lMd21Bc1pqbUs0b1JTVHJROU96X19IWW5iYWpVSzBSUzdNX0dLUUNWcDRUNnc?oc=5",
+     "at": "2026-12-06T17:51Z",
+     "eksik": false
+    },
+    {
+     "title": "CANLI | Süper Lig’de Trabzonspor – Çorum FK maçı! Bir gol daha geldi",
+     "source": "Sabah",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmVucTQ0ZHotZTY4ZkU5R1kyYkEtODVwMW1oYTlwRmM3UG9PNjBvNVgxQ0N0bHlPOUVkWktkOENWOHpwMmNUZHZQM3JPVWJoRlllVEVPMUkxZlk4RVJGenc2NXN0eUFoUWhiYThWdTBtd1hUZmNBVlBxM0g5VHFadldzcUtfQkxKQXFQM19vTVQ4TjVtM0NwaDcxNnZFRFZzS0lIbEJoMG5nVWd5WUh3UG10cUJ1VnNydk05Qk5QbTUxNVHSAcYBQVVfeXFMT2NtN1lkdTlyYTNTUlVHdm9OV3FDaWs4OUpFbnpGTlJsLVhZZFdTMUFuTFoxUGFyelFQYlRrWXFheHlnLXFjc0ZISmN0S3QzdVFkYXB5ZS1ncy1BQkNIWExiNU9ZZk5XZkQ2VmJwYXltdTE5bXZqOXR2T3JtX2F3RF9VaTRMcFlMY0xxXzhycUk0UTFrdHIzOFNKWkpsM29RYURrUzlEYTFYRU9lM2xQVzl4dWhyUEplWHduZ0xacTVzZUtfMDdB?oc=5",
+     "at": "2026-12-06T16:57Z",
+     "eksik": false
+    },
+    {
+     "title": "Trabzonspor’dan ilk yarıda iki gol!",
      "source": "Manşet Haber",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGJJcEYtNVdDM1NsbnVBYlhGLXpQa09meGRlTzFGQ1VtcVhZVmNCa1Qxa3JHSTNZUnNsbnJmOUtHM2hjR0NBbUdzV05GRTgtR1Y5cmhLeFdnNGF6SW8wR2dlZDg3c2Y0ajRLMmp4RTlBemxJUjZxTTNXSl9HaUtic05PdTlRZFVjeUdKZVd3TURSbUVaTFE?oc=5",
-     "at": "2026-12-06T14:12Z",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCREt1em5nVWVuUldqUEdPTnJnTkh2cGVBUkhObnhETXdYSXE4RWlMY2FFYm5OLUNoTVU2V3ZVQy1lbzFYTlowUU4xQkIyUXk0VWRUZ0lYVGlBYTltd2JFVWV4aHNPeXRfU2xkb0hzcWI?oc=5",
+     "at": "2026-12-06T16:52Z",
      "eksik": false
     },
     {
-     "title": "Ukrayna: Rusya'nın Zaporijya saldırılarında 5 sivil öldü",
-     "source": "Manşet Haber",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmkxWXVyNHdkRGhXMWRnSXlfQnVxTk1uT182WEVnczRmV1JtS1R6QWh5Y2FETjl2WHVUalNCZzJZWUo1OGZoR24yRVR3c0hxYzhyVnM4enRzYmpFWEZxYllxYmZjUEdXWE9VZnB1YWJoOWxiVEhmUHdMY2dXMUNDYVZmSmlBZXoy?oc=5",
-     "at": "2026-12-06T14:07Z",
+     "title": "Thomas Reis'tan Çorum maçında 2 değişiklik",
+     "source": "Nefes Gazetesi",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tbzdfcDhONEwyendBdnpZOFIxV1loTHdZOFhsd1VEUF90YUZ2VUJFdjR1LWcxVC1JUEs1V1cwaTVGRk5KMldfQkJMdFlCYm16UlJyOGNMb0YxNFp6OEo3WWxMbk94VG9oY2hfM2otOFpFWW44NWtrVkpGYlZmUQ?oc=5",
+     "at": "2026-12-06T16:36Z",
      "eksik": false
     },
     {
-     "title": "Zonguldak'ta otobüsün altında kalan kadın hayatını kaybetti",
-     "source": "Manşet Haber",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3R3cExMUnFkOTd2dzlKaTZ1clRQbmdPZ2ZiN0p1Y1lfSXhZWUNoYkdEVmxaN1Zhd3FmLWFyNHRKcktVN3JWLUxaS1ZtQ1lQX3UzbUFCVWNFTl9MMXFJczJGU0p2akJ6Y3BFUFpHMzROckttV1NfRzdvQ3RPYmlvbTdxM3VielhDTzgyRU9Jdw?oc=5",
-     "at": "2026-12-06T14:02Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe, Kasımpaşa Maçına Hazır Mı? Hazırlık Süreci Tamamlandı",
-     "source": "İşçi Haber",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeTdLVzJjZE9IVVVza2lYVUx5b0hBWG5VX1hFLUJRSFQyVVRNWjFQUXdzZURHMzRsMmxVeWQ4NjBXSXNXRllnSEZMQmNfSUEtcEtVMkdBSGh5ZW9NdFZLWGd4SnJsV0RyRmNsc1FQNkVva0JUb2p5cldxSktoNWFRLUlCN3hXOUthRlYzZTR6bG9HT01MWUVrVDEzdFV3akk?oc=5",
-     "at": "2026-12-06T13:50Z",
-     "eksik": false
-    },
-    {
-     "title": "Göztepe, Kasımpaşa deplasmanına hazır",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtbGpIWHo0QVZVNkE2UEhyOTJ0OEhOZGxnamZ5SGJsR090RHNYMTU0TFI1QmhMTzNLTzU0cDVacUFtRUlFaW9ORTBuSFFZMEdkU1BOM2ZfNWc3ZmU5X1A4azZfaHduMzFRcUVxbXVYdFhmZExYUWFJZEEwSQ?oc=5",
-     "at": "2026-12-06T13:27Z",
+     "title": "﻿Thomas Reis'tan 2 değişiklik",
+     "source": "STAR - Haberler",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RTY1QlBaUEN4ci1kc013UXQ0MTVINkR4ckptUHYtNTBkZ3FhbTF1WjY1azFFUFhIcHM3TENYMDhrUFRobWVKQWFmU0x4aTN1cnZqU0NjUWFkTHd4SUp6cDZFd0VKbEd4aWpRSHR5Zmt4WTBYNHhuUFFaTEJNd9IBfkFVX3lxTE84RTY1QlBaUEN4ci1kc013UXQ0MTVINkR4ckptUHYtNTBkZ3FhbTF1WjY1azFFUFhIcHM3TENYMDhrUFRobWVKQWFmU0x4aTN1cnZqU0NjUWFkTHd4SUp6cDZFd0VKbEd4aWpRSHR5Zmt4WTBYNHhuUFFaTEJNdw?oc=5",
+     "at": "2026-12-06T16:21Z",
      "eksik": false
     }
    ],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Kasımpaşa'nın bu maç öncesinde kadro dışı kalan veya eksik oyuncularına dair güncel güvenilir bir sakatlık/ceza raporu bulunmamaktadır."
+     "ozet": "Kasımpaşa'nın bu maç öncesi eksik veya sakat oyuncularına dair güncel ve doğrulanmış bir bilgi bulunmuyor."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Göztepe'nin bu maç öncesinde eksik veya sakat oyuncularına dair son günlerde basına yansıyan resmi bir rapor yer almamaktadır."
+     "ozet": "Göztepe'nin bu maç öncesi sakat veya cezalı oyuncu bildirilmemiş olup, hazırlıkları tamamlanmıştır."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-06T14:16Z",
-    "hash": "fcd247c8a8da"
+    "at": "2026-12-06T18:28Z",
+    "hash": "007f0a827438"
    }
   }
  },
@@ -25081,9 +25081,9 @@
    "net": -1.3
   },
   "riskli": {
-   "n": 21,
+   "n": 23,
    "won": 3,
-   "net": 3.13
+   "net": 1.13
   }
  },
  "coupon_stats_backfill": {
@@ -25133,7 +25133,7 @@
      "market": "CS",
      "prob": 0.7587,
      "odds": 1.24,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -28540,7 +28540,7 @@
    "id": "riskli-202612061416",
    "type": "riskli",
    "created_at": "2026-12-06T14:16Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 4.62,
    "prob": 0.1886,
@@ -28554,7 +28554,7 @@
      "market": "OU",
      "prob": 0.5242,
      "odds": 1.87,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "T1",
@@ -28573,7 +28573,7 @@
    "id": "riskli-202612052356",
    "type": "riskli",
    "created_at": "2026-12-05T23:56Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 15.9,
    "prob": 0.0492,
@@ -28609,7 +28609,7 @@
      "market": "OU",
      "prob": 0.5014,
      "odds": 1.89,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -28620,7 +28620,7 @@
      "market": "OU",
      "prob": 0.5231,
      "odds": 1.84,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -28653,7 +28653,7 @@
      "market": "OU",
      "prob": 0.5185,
      "odds": 1.87,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
@@ -28664,7 +28664,7 @@
      "market": "OU",
      "prob": 0.5016,
      "odds": 1.92,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -28675,7 +28675,7 @@
      "market": "OU",
      "prob": 0.5214,
      "odds": 1.88,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -28730,7 +28730,7 @@
      "market": "OU",
      "prob": 0.5231,
      "odds": 1.84,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
