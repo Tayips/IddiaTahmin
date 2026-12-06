@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T19:39Z",
+ "updated_at": "2026-12-06T22:27Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -49,13 +49,13 @@
    }
   },
   "son_30_gun": {
-   "n": 75,
-   "correct": 40,
-   "accuracy": 0.5333,
-   "rps": 0.2024,
-   "brier": 0.5896,
-   "log_loss": 0.9896,
-   "odds_accuracy": 0.5467
+   "n": 74,
+   "correct": 39,
+   "accuracy": 0.527,
+   "rps": 0.204,
+   "brier": 0.5944,
+   "log_loss": 0.9962,
+   "odds_accuracy": 0.5405
   },
   "guven": {
    "50%+": {
@@ -12727,7 +12727,7 @@
    "odds_d": 3.35,
    "odds_a": 2.58,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-06T19:39Z",
+   "predicted_at": "2026-12-06T22:27Z",
    "p_o25": 0.5496,
    "p_kg": 0.615,
    "odds_o25": 1.74,
@@ -24973,16 +24973,9 @@
    "kickoff": "2026-12-06T16:00Z"
   },
   "T1|2026-12-07|Kasimpasa|Goztep": {
-   "fetched_at": "2026-12-06T19:39Z",
+   "fetched_at": "2026-12-06T22:27Z",
    "kickoff": "2026-12-07T17:00Z",
    "home": [
-    {
-     "title": "İstanbul Esenler’de araçta 200 bin uyuşturucu hap bulundu",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXhsLTBiNDJaVDlmbTdFS0JGcWpfbV9SQ056eEVwR0NFTGRiMmM1Z0pYRXhEM25RN3EyUUtsbWtGd05HOEZrdTZZQzRlNUdnQ2Q5eUd2Z1laRC13dHlyRVptMWIxU180NFlnellKMmNEbEV1TjJ1M2VCRGtkVWhOZ3hiTG9IeE9HbFNSenQwMXFtbG9wY080?oc=5",
-     "at": "2026-12-06T14:31Z",
-     "eksik": false
-    },
     {
      "title": "Göztepe, Kasımpaşa Maçına Hazır Mı? Hazırlık Süreci Tamamlandı",
      "source": "İşçi Haber",
@@ -25000,7 +24993,7 @@
     {
      "title": "Göztepe, Kasımpaşa deplasmanına hazır",
      "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtbGpIWHo0QVZVNkE2UEhyOTJ0OEhOZGxnamZ5SGJsR090RHNYMTU0TFI1QmhMTzNLTzU0cDVacUFtRUlFaW9ORTBuSFFZMEdkU1BOM2ZfNWc3ZmU5X1A4azZfaHduMzFRcUVxbXVYdFhmZExYUWFJZEEwSQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OMjZ6ckhWY01oT2VWN3NnbEFBTUVTWk4yanI3a3UxNnNndHdDWWNjX1kteU83aU55T2ZNckZnWEpzOUlabTNNeXVMRmI2Q0tGUzNZZXRLV3paZTExa3ZGR2dyLXdLU054bmRwTDdaTUVTeGM?oc=5",
      "at": "2026-12-06T13:27Z",
      "eksik": false
     },
@@ -25010,14 +25003,35 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2hWU2pfN3NRN3c1TVM3enA0U0FnOXdrZmtjbWQ3S002OXBxTnJURGFOeEtCRG0tbWJ6S290OEI0UFZsRGdGZTliX2xvX01ZblJXbEQ3MEdialE5U212bEJhMjJILU02cXR5aTFEMU1DeVljcld1TDY3NFU0dUdVQjl0RllTMXo1MlEtc0FpQVRkZw?oc=5",
      "at": "2026-12-06T13:27Z",
      "eksik": false
+    },
+    {
+     "title": "Kasımpaşa, Süper Lig'de yarın Göztepe'yi konuk edecek",
+     "source": "Adapostası Gazetesi",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaTl2RHVYZTA2azBFTnFlOEEyVU52aGZDdzRxSXE3NlR0WDJBdGlhdjZ0ejZwWkNUY1pEMXVCb3JncUdFaDdNV2ZYTDFXWlVEVlM2VzVheVJmWVZsdy1OZVdUWFpMT204TkdqNFBaR1JLaW9MXzZmNWZEcVdQbXFPaGZvRUZSZXJnOEkyb3c1endmRVY2YzExU19uR2vSAZwBQVVfeXFMUGk5dkR1WGUwNmswRU5xZThBMlVOdmhmQ3c0cUlxNzZUdFgyQXRpYXY2dHo2cFpDVGNaRDF1Qm9yZ3FHRWg3TVdmWEwxV1pVRFZTNlc1YXlSZllWbHctTmVXVFhaTE9tOE5HajRQWkdSS2lvTF82ZjVmRHFXUG1xT2hmb0VGUmVyZzhJMm93NXp3ZkVWNmMxMVNfbkdr?oc=5",
+     "at": "2026-12-06T13:14Z",
+     "eksik": false
     }
    ],
    "away": [
+    {
+     "title": "7 Aralık 2026 Resmi Gazete kararları yayımlandı",
+     "source": "Manşet Haber",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUhrSTdNb2pZeVc0NHpxcjM5WXEtRklseWlnNmlBcjJoWDM5RVp2d0lUYVg0ZmhOa2taVEZiMVRsQThGOGtFWTE1cDluYmhYa0hNZTNmaldHYmZoVHk3ZmtxMk8zNVVYWU5VSWx3bDlUYnp3TWNGMEp1bnk3REpJNkJSREQ?oc=5",
+     "at": "2026-12-06T21:05Z",
+     "eksik": false
+    },
     {
      "title": "Fethiye'de öğrenci yurdunda yangın: Tahliye başladı",
      "source": "Manşet Haber",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkU3UmFtNS1nYVJlejNBS2M1dmJLQml0Vi1qQTFOMk5oYlVTQjZZNlktZzBLREdWWXdvUlp6bVQyODNOMXcwQ3pGLVZJMk93MXNXU0taM3dlNmRHNHNHTUNWSjZqSXUwaUpJaXFDZllpeGFiSnlma3RvQ055MndFOUg5VXJqbGo4?oc=5",
      "at": "2026-12-06T19:07Z",
+     "eksik": false
+    },
+    {
+     "title": "Ruslan Malinovskyi 12 Hafta Sonra Sahalara Döndü: Çorum FK Maçında 84. Dakikada Oyuna Girdi",
+     "source": "Günebakış Gazetesi Trabzon",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS011b0xMYkN3TFlOX2hrVU1OQlFoQk5pSDRwbzJDRkRMSHhDcFNpaC0yeW91U2VVMGRtX1BBSFVMcHhlNG1wMnNCMGd3VUFaR3F1aFhuU2NqLUhKaThacGdSOWtFNFBVVmJKdExqMkg3Uk85TDBIQ3RmcFdTZExCb3I3Tk96ODhVQnJ5STlTVVA0b1FXVmNQWDBPM0xQbWd5c3prTW5oZWMyQ21HOUphUGF6blpqcjdXNlZweWFDR093YzNtRWfSAcsBQVVfeXFMTk9VMjZYNTZrT1l5Zmo5WjRzZk4zVEtFU2lYTmxSSVdWVUt4R2Vjak9aSmg1Wmk5Y1pMcHI2aFduWWFUNjAzQmVFWDNDazc5R2VydGk5WHNEV3F6NE9oQ1h3eF85ZHZ2YWhGRGp5Q3hLQVlobnc1OFZEMjFNTkZDRTJUaTZXRHVfaTYwa3V6QWlyOFBxcWNxcUs0UzJnbHFDeHJwUlVNV2ZfSlhoVkdGcndsVXhfRGh3dGpGRGlWOGJlWDVIVThSWjBxZWs?oc=5",
+     "at": "2026-12-06T17:45Z",
      "eksik": false
     },
     {
@@ -25033,34 +25047,20 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCREt1em5nVWVuUldqUEdPTnJnTkh2cGVBUkhObnhETXdYSXE4RWlMY2FFYm5OLUNoTVU2V3ZVQy1lbzFYTlowUU4xQkIyUXk0VWRUZ0lYVGlBYTltd2JFVWV4aHNPeXRfU2xkb0hzcWI?oc=5",
      "at": "2026-12-06T16:52Z",
      "eksik": false
-    },
-    {
-     "title": "CANLI ANLATIM | Trabzonspor 2-0 Çorum FK",
-     "source": "61SAAT",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nTkl2OGR3VWJpVFQ1aXNGUEo1ZjZCWmdjU3k1MDN4WllYbkxsOWVpWVhjM0tLZmpYMXQxMzh1SEd5dWp4R19PdldiajJOZ3RwSi1GWjliVGxDczdpcFFUMzhFd3ZmdURmbUp6UjJB?oc=5",
-     "at": "2026-12-06T16:51Z",
-     "eksik": false
-    },
-    {
-     "title": "Thomas Reis'tan Çorum maçında 2 değişiklik",
-     "source": "Nefes Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tbzdfcDhONEwyendBdnpZOFIxV1loTHdZOFhsd1VEUF90YUZ2VUJFdjR1LWcxVC1JUEs1V1cwaTVGRk5KMldfQkJMdFlCYm16UlJyOGNMb0YxNFp6OEo3WWxMbk94VG9oY2hfM2otOFpFWW44NWtrVkpGYlZmUQ?oc=5",
-     "at": "2026-12-06T16:36Z",
-     "eksik": false
     }
    ],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Kasımpaşa'nın bu maç öncesi eksik veya sakat oyuncularına dair güncel güvenilir bir resmi açıklama bulunmuyor."
+     "ozet": "Kasımpaşa'nın Göztepe maçı öncesinde güncel sakat veya cezalı oyuncu bilgisi güvenilir kaynaklarda yer almamaktadır."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Göztepe'nin bu maç öncesi eksik veya sakat oyuncularına dair güncel güvenilir bir resmi açıklama bulunmuyor."
+     "ozet": "Göztepe'nin Kasımpaşa maçı öncesinde eksik veya sakat oyuncularına dair güncel bir rapor bulunmamaktadır."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-06T19:39Z",
-    "hash": "9cc46e5b94a0"
+    "at": "2026-12-06T22:27Z",
+    "hash": "ddbfa1915f8d"
    }
   }
  },
