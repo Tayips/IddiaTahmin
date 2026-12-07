@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-12-07T16:46Z",
+ "updated_at": "2026-12-07T23:30Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
   "E0": "Premier Lig"
  },
  "data_through": {
-  "E0": "2026-12-03",
-  "T1": "2026-11-30"
+  "E0": "2026-12-06",
+  "T1": "2026-12-07"
  },
  "stats": {
   "genel": {
-   "n": 256,
-   "correct": 127,
-   "accuracy": 0.4961,
-   "rps": 0.2139,
-   "brier": 0.6054,
-   "log_loss": 1.0127,
-   "odds_accuracy": 0.5273
+   "n": 264,
+   "correct": 130,
+   "accuracy": 0.4924,
+   "rps": 0.2116,
+   "brier": 0.6067,
+   "log_loss": 1.0135,
+   "odds_accuracy": 0.5227
   },
   "canli": {
-   "n": 105,
-   "correct": 57,
-   "accuracy": 0.5429,
-   "rps": 0.2039,
-   "brier": 0.5863,
-   "log_loss": 0.9857,
-   "odds_accuracy": 0.5429
+   "n": 113,
+   "correct": 60,
+   "accuracy": 0.531,
+   "rps": 0.1993,
+   "brier": 0.5908,
+   "log_loss": 0.9893,
+   "odds_accuracy": 0.531
   },
   "lig": {
    "T1": {
-    "n": 117,
-    "correct": 63,
-    "accuracy": 0.5385,
-    "rps": 0.2132,
-    "brier": 0.566,
-    "log_loss": 0.9573,
-    "odds_accuracy": 0.5983
+    "n": 125,
+    "correct": 66,
+    "accuracy": 0.528,
+    "rps": 0.2084,
+    "brier": 0.5713,
+    "log_loss": 0.9624,
+    "odds_accuracy": 0.584
    },
    "E0": {
     "n": 139,
@@ -49,41 +49,41 @@
    }
   },
   "son_30_gun": {
-   "n": 67,
-   "correct": 35,
-   "accuracy": 0.5224,
-   "rps": 0.2059,
-   "brier": 0.6046,
-   "log_loss": 1.0116,
-   "odds_accuracy": 0.5373
+   "n": 74,
+   "correct": 38,
+   "accuracy": 0.5135,
+   "rps": 0.1944,
+   "brier": 0.603,
+   "log_loss": 1.0053,
+   "odds_accuracy": 0.527
   },
   "guven": {
    "50%+": {
-    "n": 118,
-    "correct": 69,
-    "accuracy": 0.5847,
-    "rps": 0.1894,
-    "brier": 0.5407,
-    "log_loss": 0.9226,
-    "odds_accuracy": 0.5847
+    "n": 123,
+    "correct": 71,
+    "accuracy": 0.5772,
+    "rps": 0.1874,
+    "brier": 0.5459,
+    "log_loss": 0.9274,
+    "odds_accuracy": 0.5772
    },
    "60%+": {
-    "n": 57,
-    "correct": 42,
-    "accuracy": 0.7368,
-    "rps": 0.1507,
-    "brier": 0.4116,
-    "log_loss": 0.7407,
-    "odds_accuracy": 0.7368
+    "n": 61,
+    "correct": 44,
+    "accuracy": 0.7213,
+    "rps": 0.1493,
+    "brier": 0.4232,
+    "log_loss": 0.7526,
+    "odds_accuracy": 0.7213
    },
    "70%+": {
-    "n": 22,
-    "correct": 20,
-    "accuracy": 0.9091,
-    "rps": 0.0735,
-    "brier": 0.2016,
-    "log_loss": 0.4361,
-    "odds_accuracy": 0.9091
+    "n": 24,
+    "correct": 22,
+    "accuracy": 0.9167,
+    "rps": 0.0692,
+    "brier": 0.1898,
+    "log_loss": 0.418,
+    "odds_accuracy": 0.9167
    }
   }
  },
@@ -120,8 +120,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -168,8 +168,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -216,8 +216,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -264,8 +264,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -312,8 +312,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -360,8 +360,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -408,8 +408,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -456,8 +456,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -504,8 +504,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 3.0,
+   "fthg": 3,
+   "ftag": 3,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -552,8 +552,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -600,8 +600,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 4.0,
+   "fthg": 0,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -648,8 +648,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -696,8 +696,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -744,8 +744,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -792,8 +792,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -840,8 +840,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -888,8 +888,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -936,8 +936,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 2.0,
+   "fthg": 4,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -984,8 +984,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -1032,8 +1032,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 0.0,
+   "fthg": 4,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -1080,8 +1080,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -1128,8 +1128,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -1176,8 +1176,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -1224,8 +1224,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -1272,8 +1272,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -1320,8 +1320,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -1368,8 +1368,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 3.0,
+   "fthg": 2,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -1416,8 +1416,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -1464,8 +1464,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 4.0,
+   "fthg": 1,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -1512,8 +1512,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -1560,8 +1560,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -1608,8 +1608,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -1656,8 +1656,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -1704,8 +1704,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -1752,8 +1752,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 2.0,
+   "fthg": 3,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -1800,8 +1800,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -1848,8 +1848,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -1896,8 +1896,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 3.0,
+   "fthg": 4,
+   "ftag": 3,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -1944,8 +1944,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -1992,8 +1992,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 5.0,
-   "ftag": 2.0,
+   "fthg": 5,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2040,8 +2040,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2088,8 +2088,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -2136,8 +2136,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2184,8 +2184,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -2232,8 +2232,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -2280,8 +2280,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -2328,8 +2328,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 6.0,
-   "ftag": 2.0,
+   "fthg": 6,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2376,8 +2376,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -2424,8 +2424,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 3.0,
+   "fthg": 2,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -2472,8 +2472,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -2520,8 +2520,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -2568,8 +2568,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 3.0,
+   "fthg": 2,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -2616,8 +2616,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -2664,8 +2664,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2712,8 +2712,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -2760,8 +2760,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -2808,8 +2808,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2856,8 +2856,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -2904,8 +2904,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -2952,8 +2952,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3000,8 +3000,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -3048,8 +3048,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3096,8 +3096,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -3144,8 +3144,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 5.0,
-   "ftag": 0.0,
+   "fthg": 5,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -3192,8 +3192,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 4.0,
+   "fthg": 2,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -3240,8 +3240,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -3288,8 +3288,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -3336,8 +3336,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -3384,8 +3384,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3432,8 +3432,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3480,8 +3480,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 3.0,
+   "fthg": 2,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -3528,8 +3528,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3576,8 +3576,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -3624,8 +3624,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3672,8 +3672,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -3720,8 +3720,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -3768,8 +3768,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -3816,8 +3816,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 5.0,
+   "fthg": 1,
+   "ftag": 5,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -3864,8 +3864,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 5.0,
+   "fthg": 0,
+   "ftag": 5,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -3912,8 +3912,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -3960,8 +3960,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 5.0,
-   "ftag": 0.0,
+   "fthg": 5,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -4008,8 +4008,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4056,8 +4056,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -4104,8 +4104,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 1.0,
+   "fthg": 4,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4152,8 +4152,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -4200,8 +4200,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4248,8 +4248,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -4296,8 +4296,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -4344,8 +4344,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4392,8 +4392,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4440,8 +4440,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -4488,8 +4488,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 3.0,
+   "fthg": 2,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -4536,8 +4536,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 0.0,
+   "fthg": 4,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4584,8 +4584,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -4632,8 +4632,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4680,8 +4680,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 0.0,
+   "fthg": 4,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -4728,8 +4728,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -4776,8 +4776,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -4824,8 +4824,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -4872,8 +4872,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 5.0,
-   "ftag": 3.0,
+   "fthg": 5,
+   "ftag": 3,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -4920,8 +4920,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 2.0,
+   "fthg": 3,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -4968,8 +4968,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5016,8 +5016,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 8.0,
-   "ftag": 0.0,
+   "fthg": 8,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5064,8 +5064,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5112,8 +5112,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5160,8 +5160,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5208,8 +5208,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5256,8 +5256,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 5.0,
-   "ftag": 1.0,
+   "fthg": 5,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5304,8 +5304,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -5352,8 +5352,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5400,8 +5400,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -5448,8 +5448,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5496,8 +5496,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5544,8 +5544,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 3.0,
+   "fthg": 0,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -5592,8 +5592,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 3.0,
+   "fthg": 0,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -5640,8 +5640,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5688,8 +5688,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5736,8 +5736,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 3.0,
+   "fthg": 0,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -5784,8 +5784,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -5832,8 +5832,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 3.0,
+   "fthg": 0,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -5880,8 +5880,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -5928,8 +5928,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 1.0,
+   "fthg": 4,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -5976,8 +5976,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 4.0,
+   "fthg": 0,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -6024,8 +6024,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6072,8 +6072,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -6120,8 +6120,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -6168,8 +6168,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6216,8 +6216,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 2.0,
+   "fthg": 3,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6264,8 +6264,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -6312,8 +6312,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6360,8 +6360,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6408,8 +6408,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6456,8 +6456,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -6504,8 +6504,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6552,8 +6552,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 5.0,
-   "ftag": 0.0,
+   "fthg": 5,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6600,8 +6600,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -6648,8 +6648,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -6696,8 +6696,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6744,8 +6744,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 4.0,
-   "ftag": 1.0,
+   "fthg": 4,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6792,8 +6792,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -6840,8 +6840,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6888,8 +6888,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -6936,8 +6936,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -6984,8 +6984,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -7032,8 +7032,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -7080,8 +7080,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -7128,8 +7128,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 3.0,
+   "fthg": 1,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -7176,8 +7176,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7224,8 +7224,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -7272,8 +7272,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -7320,8 +7320,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -7368,8 +7368,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7416,8 +7416,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -7464,8 +7464,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -7512,8 +7512,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7560,8 +7560,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 3.0,
+   "fthg": 0,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -7608,8 +7608,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7656,8 +7656,8 @@
    "f_a_sot": null,
    "f_h_rest": null,
    "f_a_rest": null,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -7704,8 +7704,8 @@
    "f_a_sot": 4.48,
    "f_h_rest": 7.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7752,8 +7752,8 @@
    "f_a_sot": 5.97,
    "f_h_rest": 10.0,
    "f_a_rest": 7.0,
-   "fthg": 3.0,
-   "ftag": 4.0,
+   "fthg": 3,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -7800,8 +7800,8 @@
    "f_a_sot": 6.8,
    "f_h_rest": 9.0,
    "f_a_rest": 9.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7848,8 +7848,8 @@
    "f_a_sot": 6.7,
    "f_h_rest": 5.0,
    "f_a_rest": 4.0,
-   "fthg": 0.0,
-   "ftag": 4.0,
+   "fthg": 0,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -7896,8 +7896,8 @@
    "f_a_sot": 5.29,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 1.0,
-   "ftag": 3.0,
+   "fthg": 1,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -7944,8 +7944,8 @@
    "f_a_sot": 5.13,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -7992,8 +7992,8 @@
    "f_a_sot": 4.76,
    "f_h_rest": 8.0,
    "f_a_rest": 5.0,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -8040,8 +8040,8 @@
    "f_a_sot": 4.04,
    "f_h_rest": 6.0,
    "f_a_rest": 6.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8088,8 +8088,8 @@
    "f_a_sot": 4.13,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8136,8 +8136,8 @@
    "f_a_sot": 3.68,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -8184,8 +8184,8 @@
    "f_a_sot": 3.78,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -8232,8 +8232,8 @@
    "f_a_sot": 5.11,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -8280,8 +8280,8 @@
    "f_a_sot": 5.45,
    "f_h_rest": 5.0,
    "f_a_rest": 6.0,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -8328,8 +8328,8 @@
    "f_a_sot": 3.73,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8376,8 +8376,8 @@
    "f_a_sot": 4.2,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -8424,8 +8424,8 @@
    "f_a_sot": 3.74,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 5.0,
-   "ftag": 1.0,
+   "fthg": 5,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8472,8 +8472,8 @@
    "f_a_sot": 3.91,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": 5.0,
-   "ftag": 2.0,
+   "fthg": 5,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8520,8 +8520,8 @@
    "f_a_sot": 4.0,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8568,8 +8568,8 @@
    "f_a_sot": 6.38,
    "f_h_rest": 8.0,
    "f_a_rest": 6.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -8616,8 +8616,8 @@
    "f_a_sot": 4.45,
    "f_h_rest": 7.0,
    "f_a_rest": 8.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -8664,8 +8664,8 @@
    "f_a_sot": 4.01,
    "f_h_rest": 8.0,
    "f_a_rest": 10.0,
-   "fthg": 5.0,
-   "ftag": 0.0,
+   "fthg": 5,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8712,8 +8712,8 @@
    "f_a_sot": 4.56,
    "f_h_rest": 8.0,
    "f_a_rest": 9.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -8760,8 +8760,8 @@
    "f_a_sot": 4.02,
    "f_h_rest": 5.0,
    "f_a_rest": 5.0,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -8808,8 +8808,8 @@
    "f_a_sot": 3.26,
    "f_h_rest": 4.0,
    "f_a_rest": 6.0,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -8856,8 +8856,8 @@
    "f_a_sot": 3.6,
    "f_h_rest": 6.0,
    "f_a_rest": 7.0,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -8904,8 +8904,8 @@
    "f_a_sot": 4.62,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -8952,8 +8952,8 @@
    "f_a_sot": 3.48,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9000,8 +9000,8 @@
    "f_a_sot": 3.07,
    "f_h_rest": 6.0,
    "f_a_rest": 7.0,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9048,8 +9048,8 @@
    "f_a_sot": 3.64,
    "f_h_rest": 7.0,
    "f_a_rest": 5.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -9096,8 +9096,8 @@
    "f_a_sot": 5.53,
    "f_h_rest": 8.0,
    "f_a_rest": 6.0,
-   "fthg": 4.0,
-   "ftag": 3.0,
+   "fthg": 4,
+   "ftag": 3,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9144,8 +9144,8 @@
    "f_a_sot": 5.04,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -9192,8 +9192,8 @@
    "f_a_sot": 5.58,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -9240,8 +9240,8 @@
    "f_a_sot": 3.32,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9288,8 +9288,8 @@
    "f_a_sot": 6.34,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 0.0,
-   "ftag": 5.0,
+   "fthg": 0,
+   "ftag": 5,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -9336,8 +9336,8 @@
    "f_a_sot": 3.65,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9384,8 +9384,8 @@
    "f_a_sot": 4.33,
    "f_h_rest": 8.0,
    "f_a_rest": 7.0,
-   "fthg": 1.0,
-   "ftag": 3.0,
+   "fthg": 1,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -9432,8 +9432,8 @@
    "f_a_sot": 4.72,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -9480,8 +9480,8 @@
    "f_a_sot": 5.16,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -9528,8 +9528,8 @@
    "f_a_sot": 6.08,
    "f_h_rest": 6.0,
    "f_a_rest": 7.0,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -9576,8 +9576,8 @@
    "f_a_sot": 3.82,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 4.0,
-   "ftag": 4.0,
+   "fthg": 4,
+   "ftag": 4,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -9624,8 +9624,8 @@
    "f_a_sot": 4.04,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9672,8 +9672,8 @@
    "f_a_sot": 4.2,
    "f_h_rest": 13.0,
    "f_a_rest": 14.0,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9720,8 +9720,8 @@
    "f_a_sot": 4.37,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -9768,8 +9768,8 @@
    "f_a_sot": 4.83,
    "f_h_rest": 14.0,
    "f_a_rest": 13.0,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -9816,8 +9816,8 @@
    "f_a_sot": 3.82,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9864,8 +9864,8 @@
    "f_a_sot": 3.33,
    "f_h_rest": 13.0,
    "f_a_rest": 13.0,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -9912,8 +9912,8 @@
    "f_a_sot": 3.92,
    "f_h_rest": 13.0,
    "f_a_rest": 14.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -9960,8 +9960,8 @@
    "f_a_sot": 3.74,
    "f_h_rest": 13.0,
    "f_a_rest": 14.0,
-   "fthg": 1.0,
-   "ftag": 4.0,
+   "fthg": 1,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -10008,8 +10008,8 @@
    "f_a_sot": 3.82,
    "f_h_rest": 14.0,
    "f_a_rest": 13.0,
-   "fthg": 3.0,
-   "ftag": 2.0,
+   "fthg": 3,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -10056,8 +10056,8 @@
    "f_a_sot": 3.51,
    "f_h_rest": 14.0,
    "f_a_rest": 13.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10104,8 +10104,8 @@
    "f_a_sot": 6.3,
    "f_h_rest": 14.0,
    "f_a_rest": 13.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -10152,8 +10152,8 @@
    "f_a_sot": 4.91,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -10200,8 +10200,8 @@
    "f_a_sot": 5.35,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -10248,8 +10248,8 @@
    "f_a_sot": 3.69,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10296,8 +10296,8 @@
    "f_a_sot": 6.55,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 2.0,
-   "ftag": 4.0,
+   "fthg": 2,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -10344,8 +10344,8 @@
    "f_a_sot": 5.0,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -10392,8 +10392,8 @@
    "f_a_sot": 3.49,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 1.0,
-   "ftag": 0.0,
+   "fthg": 1,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10440,8 +10440,8 @@
    "f_a_sot": 5.54,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 4.0,
-   "ftag": 0.0,
+   "fthg": 4,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10488,8 +10488,8 @@
    "f_a_sot": 5.39,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 4.0,
-   "ftag": 2.0,
+   "fthg": 4,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10536,8 +10536,8 @@
    "f_a_sot": 4.87,
    "f_h_rest": 14.0,
    "f_a_rest": 14.0,
-   "fthg": 4.0,
-   "ftag": 0.0,
+   "fthg": 4,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10584,8 +10584,8 @@
    "f_a_sot": 3.52,
    "f_h_rest": 5.0,
    "f_a_rest": 5.0,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -10632,8 +10632,8 @@
    "f_a_sot": 4.12,
    "f_h_rest": 6.0,
    "f_a_rest": 5.0,
-   "fthg": 3.0,
-   "ftag": 2.0,
+   "fthg": 3,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10680,8 +10680,8 @@
    "f_a_sot": 4.81,
    "f_h_rest": 6.0,
    "f_a_rest": 6.0,
-   "fthg": 3.0,
-   "ftag": 2.0,
+   "fthg": 3,
+   "ftag": 2,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10728,8 +10728,8 @@
    "f_a_sot": 3.53,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10776,8 +10776,8 @@
    "f_a_sot": 3.93,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -10824,8 +10824,8 @@
    "f_a_sot": 3.66,
    "f_h_rest": 6.0,
    "f_a_rest": 5.0,
-   "fthg": 0.0,
-   "ftag": 4.0,
+   "fthg": 0,
+   "ftag": 4,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -10872,8 +10872,8 @@
    "f_a_sot": 5.68,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -10920,8 +10920,8 @@
    "f_a_sot": 4.38,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -10968,8 +10968,8 @@
    "f_a_sot": 4.08,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -11016,8 +11016,8 @@
    "f_a_sot": 5.41,
    "f_h_rest": 6.0,
    "f_a_rest": 7.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11064,8 +11064,8 @@
    "f_a_sot": 5.03,
    "f_h_rest": 7.0,
    "f_a_rest": 6.0,
-   "fthg": 1.0,
-   "ftag": 5.0,
+   "fthg": 1,
+   "ftag": 5,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -11112,8 +11112,8 @@
    "f_a_sot": 3.7,
    "f_h_rest": 7.0,
    "f_a_rest": 8.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -11160,8 +11160,8 @@
    "f_a_sot": 3.17,
    "f_h_rest": 8.0,
    "f_a_rest": 7.0,
-   "fthg": 2.0,
-   "ftag": 3.0,
+   "fthg": 2,
+   "ftag": 3,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -11208,8 +11208,8 @@
    "f_a_sot": 4.9,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 1.0,
-   "ftag": 2.0,
+   "fthg": 1,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -11256,8 +11256,8 @@
    "f_a_sot": 5.04,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -11304,8 +11304,8 @@
    "f_a_sot": 3.57,
    "f_h_rest": 8.0,
    "f_a_rest": 7.0,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -11352,8 +11352,8 @@
    "f_a_sot": 5.14,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11400,8 +11400,8 @@
    "f_a_sot": 6.29,
    "f_h_rest": 8.0,
    "f_a_rest": 8.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 1.0,
@@ -11448,8 +11448,8 @@
    "f_a_sot": 6.56,
    "f_h_rest": 8.0,
    "f_a_rest": 9.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11496,8 +11496,8 @@
    "f_a_sot": 3.95,
    "f_h_rest": 5.0,
    "f_a_rest": 3.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -11544,8 +11544,8 @@
    "f_a_sot": 3.98,
    "f_h_rest": 3.0,
    "f_a_rest": 5.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11592,8 +11592,8 @@
    "f_a_sot": 2.85,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -11640,8 +11640,8 @@
    "f_a_sot": 4.4,
    "f_h_rest": 3.0,
    "f_a_rest": 4.0,
-   "fthg": 2.0,
-   "ftag": 0.0,
+   "fthg": 2,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -11688,8 +11688,8 @@
    "f_a_sot": 4.49,
    "f_h_rest": 4.0,
    "f_a_rest": 3.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -11736,8 +11736,8 @@
    "f_a_sot": 5.62,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11784,8 +11784,8 @@
    "f_a_sot": 4.84,
    "f_h_rest": 4.0,
    "f_a_rest": 3.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11832,8 +11832,8 @@
    "f_a_sot": 5.56,
    "f_h_rest": 3.0,
    "f_a_rest": 4.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -11880,8 +11880,8 @@
    "f_a_sot": 4.18,
    "f_h_rest": 4.0,
    "f_a_rest": 4.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -11928,21 +11928,21 @@
    "f_a_sot": 4.07,
    "f_h_rest": 8.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2,
+   "ftag": 0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 0.0,
+   "kg_correct": 0.0,
    "mk_h": 0.5024,
    "mk_d": 0.2577,
    "mk_a": 0.2399,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.86,
+   "close_d": 3.41,
+   "close_a": 3.88
   },
   {
    "league": "E0",
@@ -11976,8 +11976,8 @@
    "f_a_sot": 5.35,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 3.0,
-   "ftag": 0.0,
+   "fthg": 3,
+   "ftag": 0,
    "ftr": "H",
    "status": "bitti",
    "correct": 0.0,
@@ -11988,9 +11988,9 @@
    "mk_h": 0.2864,
    "mk_d": 0.2442,
    "mk_a": 0.4694,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.34,
+   "close_d": 3.8,
+   "close_a": 2.01
   },
   {
    "league": "T1",
@@ -12024,21 +12024,21 @@
    "f_a_sot": 3.34,
    "f_h_rest": 7.0,
    "f_a_rest": 8.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 1,
+   "ftag": 1,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.6317,
    "mk_d": 0.2175,
    "mk_a": 0.1508,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.55,
+   "close_d": 4.06,
+   "close_a": 5.08
   },
   {
    "league": "E0",
@@ -12072,8 +12072,8 @@
    "f_a_sot": 3.74,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 3.0,
-   "ftag": 3.0,
+   "fthg": 3,
+   "ftag": 3,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -12084,9 +12084,9 @@
    "mk_h": 0.6166,
    "mk_d": 0.2166,
    "mk_a": 0.1668,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.57,
+   "close_d": 4.33,
+   "close_a": 5.33
   },
   {
    "league": "E0",
@@ -12120,8 +12120,8 @@
    "f_a_sot": 3.66,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 0.0,
-   "ftag": 2.0,
+   "fthg": 0,
+   "ftag": 2,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -12132,9 +12132,9 @@
    "mk_h": 0.7193,
    "mk_d": 0.18,
    "mk_a": 0.1006,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.34,
+   "close_d": 4.97,
+   "close_a": 8.56
   },
   {
    "league": "E0",
@@ -12168,8 +12168,8 @@
    "f_a_sot": 3.44,
    "f_h_rest": 3.0,
    "f_a_rest": 4.0,
-   "fthg": 2.0,
-   "ftag": 1.0,
+   "fthg": 2,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -12180,9 +12180,9 @@
    "mk_h": 0.6815,
    "mk_d": 0.1987,
    "mk_a": 0.1198,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.42,
+   "close_d": 4.62,
+   "close_a": 7.15
   },
   {
    "league": "E0",
@@ -12216,8 +12216,8 @@
    "f_a_sot": 4.38,
    "f_h_rest": 3.0,
    "f_a_rest": 4.0,
-   "fthg": 3.0,
-   "ftag": 1.0,
+   "fthg": 3,
+   "ftag": 1,
    "ftr": "H",
    "status": "bitti",
    "correct": 1.0,
@@ -12228,9 +12228,9 @@
    "mk_h": 0.6082,
    "mk_d": 0.2147,
    "mk_a": 0.1771,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.6,
+   "close_d": 4.2,
+   "close_a": 5.05
   },
   {
    "league": "T1",
@@ -12264,21 +12264,21 @@
    "f_a_sot": 6.68,
    "f_h_rest": 6.0,
    "f_a_rest": 6.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2,
+   "ftag": 2,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.2043,
    "mk_d": 0.2154,
    "mk_a": 0.5804,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 4.33,
+   "close_d": 4.13,
+   "close_a": 1.64
   },
   {
    "league": "E0",
@@ -12312,8 +12312,8 @@
    "f_a_sot": 5.33,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 0.0,
-   "ftag": 0.0,
+   "fthg": 0,
+   "ftag": 0,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -12324,9 +12324,9 @@
    "mk_h": 0.2965,
    "mk_d": 0.2853,
    "mk_a": 0.4182,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.06,
+   "close_d": 3.27,
+   "close_a": 2.34
   },
   {
    "league": "E0",
@@ -12360,8 +12360,8 @@
    "f_a_sot": 4.9,
    "f_h_rest": 3.0,
    "f_a_rest": 3.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -12372,9 +12372,9 @@
    "mk_h": 0.2744,
    "mk_d": 0.2445,
    "mk_a": 0.4811,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.35,
+   "close_d": 3.87,
+   "close_a": 1.98
   },
   {
    "league": "T1",
@@ -12408,21 +12408,21 @@
    "f_a_sot": 3.85,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2,
+   "ftag": 2,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.364,
    "mk_d": 0.3027,
    "mk_a": 0.3333,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.68,
+   "close_d": 3.04,
+   "close_a": 2.6
   },
   {
    "league": "T1",
@@ -12456,21 +12456,21 @@
    "f_a_sot": 4.26,
    "f_h_rest": 6.0,
    "f_a_rest": 8.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 6,
+   "ftag": 2,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.7798,
    "mk_d": 0.1398,
    "mk_a": 0.0804,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.21,
+   "close_d": 6.34,
+   "close_a": 10.13
   },
   {
    "league": "T1",
@@ -12504,21 +12504,21 @@
    "f_a_sot": 3.09,
    "f_h_rest": 8.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 0,
+   "ftag": 0,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.6723,
    "mk_d": 0.2055,
    "mk_a": 0.1222,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.4,
+   "close_d": 4.31,
+   "close_a": 7.19
   },
   {
    "league": "E0",
@@ -12552,8 +12552,8 @@
    "f_a_sot": 3.95,
    "f_h_rest": 4.0,
    "f_a_rest": 3.0,
-   "fthg": 2.0,
-   "ftag": 2.0,
+   "fthg": 2,
+   "ftag": 2,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -12564,9 +12564,9 @@
    "mk_h": 0.4096,
    "mk_d": 0.2809,
    "mk_a": 0.3095,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.23,
+   "close_d": 3.22,
+   "close_a": 3.26
   },
   {
    "league": "E0",
@@ -12600,8 +12600,8 @@
    "f_a_sot": 2.76,
    "f_h_rest": 4.0,
    "f_a_rest": 4.0,
-   "fthg": 0.0,
-   "ftag": 1.0,
+   "fthg": 0,
+   "ftag": 1,
    "ftr": "A",
    "status": "bitti",
    "correct": 0.0,
@@ -12612,9 +12612,9 @@
    "mk_h": 0.543,
    "mk_d": 0.2469,
    "mk_a": 0.2101,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.72,
+   "close_d": 3.64,
+   "close_a": 4.87
   },
   {
    "league": "T1",
@@ -12648,21 +12648,21 @@
    "f_a_sot": 4.47,
    "f_h_rest": 6.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 3,
+   "ftag": 0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 0.0,
    "mk_h": 0.7637,
    "mk_d": 0.1457,
    "mk_a": 0.0906,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 1.33,
+   "close_d": 4.97,
+   "close_a": 7.44
   },
   {
    "league": "E0",
@@ -12696,8 +12696,8 @@
    "f_a_sot": 4.96,
    "f_h_rest": 3.0,
    "f_a_rest": 4.0,
-   "fthg": 1.0,
-   "ftag": 1.0,
+   "fthg": 1,
+   "ftag": 1,
    "ftr": "D",
    "status": "bitti",
    "correct": 0.0,
@@ -12708,16 +12708,16 @@
    "mk_h": 0.2302,
    "mk_d": 0.2705,
    "mk_a": 0.4993,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 3.83,
+   "close_d": 3.54,
+   "close_a": 1.94
   },
   {
    "league": "T1",
    "date": "2026-12-07",
    "home": "Kasimpasa",
    "away": "Goztep",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-07T17:00Z",
    "p_h": 0.3348,
    "p_d": 0.2974,
@@ -12744,26 +12744,34 @@
    "f_a_sot": 5.4,
    "f_h_rest": 10.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "yaklasan",
-   "correct": null,
+   "fthg": 1,
+   "ftag": 1,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.3531,
    "mk_d": 0.2761,
    "mk_a": 0.3708,
-   "close_h": null,
-   "close_d": null,
-   "close_a": null
+   "close_h": 2.67,
+   "close_d": 3.29,
+   "close_a": 2.47
   }
  ],
  "teams": {
   "E0|Arsenal": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Tottenham",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Brentford",
@@ -12803,14 +12811,6 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Everton",
-     "venue": "H",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -12822,16 +12822,24 @@
     "ga": 4
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 4,
-    "b": 2,
+    "b": 3,
     "m": 1,
-    "gf": 8,
-    "ga": 6
+    "gf": 9,
+    "ga": 7
    }
   },
   "E0|Aston Villa": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Crystal Palace",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Everton",
@@ -12871,23 +12879,15 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Man City",
-     "venue": "H",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 2,
-    "b": 3,
+    "b": 4,
     "m": 2,
-    "gf": 8,
-    "ga": 8
+    "gf": 11,
+    "ga": 11
    },
    "dis": {
     "p": 6,
@@ -12900,6 +12900,14 @@
   },
   "E0|Bournemouth": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Hull",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-12-02",
      "opp": "Brighton",
@@ -12939,23 +12947,15 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Man United",
-     "venue": "A",
-     "gf": 3,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 3,
     "b": 3,
-    "m": 1,
+    "m": 2,
     "gf": 9,
-    "ga": 4
+    "ga": 6
    },
    "dis": {
     "p": 6,
@@ -12968,6 +12968,14 @@
   },
   "E0|Brentford": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Man City",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Arsenal",
@@ -13007,23 +13015,15 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Hull",
-     "venue": "A",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 4,
-    "b": 2,
+    "b": 3,
     "m": 1,
-    "gf": 15,
-    "ga": 4
+    "gf": 16,
+    "ga": 5
    },
    "dis": {
     "p": 6,
@@ -13036,6 +13036,14 @@
   },
   "E0|Brighton": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Nott'm Forest",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Bournemouth",
@@ -13075,14 +13083,6 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Liverpool",
-     "venue": "A",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13094,9 +13094,9 @@
     "ga": 2
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 3,
-    "b": 1,
+    "b": 2,
     "m": 3,
     "gf": 11,
     "ga": 8
@@ -13104,6 +13104,14 @@
   },
   "E0|Chelsea": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Liverpool",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-12-02",
      "opp": "Crystal Palace",
@@ -13143,22 +13151,14 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Tottenham",
-     "venue": "H",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 7,
-    "g": 4,
+    "p": 8,
+    "g": 5,
     "b": 1,
     "m": 2,
-    "gf": 16,
+    "gf": 19,
     "ga": 13
    },
    "dis": {
@@ -13172,6 +13172,14 @@
   },
   "E0|Coventry": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Man United",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-12-01",
      "opp": "Ipswich",
@@ -13211,14 +13219,6 @@
      "gf": 3,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Fulham",
-     "venue": "H",
-     "gf": 0,
-     "ga": 1,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13230,16 +13230,24 @@
     "ga": 11
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 0,
-    "m": 5,
-    "gf": 3,
-    "ga": 13
+    "m": 6,
+    "gf": 4,
+    "ga": 16
    }
   },
   "E0|Crystal Palace": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Aston Villa",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Chelsea",
@@ -13279,14 +13287,6 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Newcastle",
-     "venue": "H",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13298,16 +13298,24 @@
     "ga": 16
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 1,
-    "b": 1,
+    "b": 2,
     "m": 5,
-    "gf": 6,
-    "ga": 16
+    "gf": 9,
+    "ga": 19
    }
   },
   "E0|Everton": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Fulham",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Aston Villa",
@@ -13347,23 +13355,15 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Arsenal",
-     "venue": "A",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 3,
-    "b": 2,
+    "b": 3,
     "m": 1,
-    "gf": 9,
-    "ga": 6
+    "gf": 11,
+    "ga": 8
    },
    "dis": {
     "p": 7,
@@ -13376,6 +13376,14 @@
   },
   "E0|Fulham": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Everton",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-12-03",
      "opp": "Tottenham",
@@ -13415,14 +13423,6 @@
      "gf": 1,
      "ga": 1,
      "res": "B"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Coventry",
-     "venue": "A",
-     "gf": 1,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -13434,16 +13434,24 @@
     "ga": 10
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 1,
-    "b": 4,
+    "b": 5,
     "m": 2,
-    "gf": 5,
-    "ga": 6
+    "gf": 7,
+    "ga": 8
    }
   },
   "E0|Hull": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Bournemouth",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-12-02",
      "opp": "Nott'm Forest",
@@ -13483,14 +13491,6 @@
      "gf": 2,
      "ga": 2,
      "res": "B"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Brentford",
-     "venue": "H",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
@@ -13502,16 +13502,24 @@
     "ga": 6
    },
    "dis": {
-    "p": 6,
-    "g": 2,
+    "p": 7,
+    "g": 3,
     "b": 1,
     "m": 3,
-    "gf": 7,
+    "gf": 9,
     "ga": 8
    }
   },
   "E0|Ipswich": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Leeds",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-12-01",
      "opp": "Coventry",
@@ -13551,14 +13559,6 @@
      "gf": 2,
      "ga": 2,
      "res": "B"
-    },
-    {
-     "date": "2026-10-23",
-     "opp": "Nott'm Forest",
-     "venue": "H",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
@@ -13570,16 +13570,24 @@
     "ga": 9
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 1,
     "b": 1,
-    "m": 5,
-    "gf": 9,
-    "ga": 17
+    "m": 6,
+    "gf": 10,
+    "ga": 19
    }
   },
   "E0|Leeds": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Ipswich",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-12-02",
      "opp": "Man City",
@@ -13619,23 +13627,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Sunderland",
-     "venue": "A",
-     "gf": 0,
-     "ga": 0,
-     "res": "B"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 3,
+    "p": 7,
+    "g": 4,
     "b": 3,
     "m": 0,
-    "gf": 10,
-    "ga": 3
+    "gf": 12,
+    "ga": 4
    },
    "dis": {
     "p": 7,
@@ -13648,6 +13648,14 @@
   },
   "E0|Liverpool": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Chelsea",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-12-02",
      "opp": "Sunderland",
@@ -13687,14 +13695,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Brighton",
-     "venue": "H",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -13706,16 +13706,24 @@
     "ga": 7
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 4,
     "b": 2,
-    "m": 0,
+    "m": 1,
     "gf": 11,
-    "ga": 5
+    "ga": 8
    }
   },
   "E0|Man City": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Brentford",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Leeds",
@@ -13755,14 +13763,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Aston Villa",
-     "venue": "A",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -13774,16 +13774,24 @@
     "ga": 8
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 3,
-    "b": 1,
+    "b": 2,
     "m": 2,
-    "gf": 12,
-    "ga": 8
+    "gf": 13,
+    "ga": 9
    }
   },
   "E0|Man United": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Coventry",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "G"
+    },
     {
      "date": "2026-12-02",
      "opp": "Newcastle",
@@ -13823,23 +13831,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Bournemouth",
-     "venue": "H",
-     "gf": 0,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 1,
+    "p": 7,
+    "g": 2,
     "b": 2,
     "m": 3,
-    "gf": 10,
-    "ga": 15
+    "gf": 13,
+    "ga": 16
    },
    "dis": {
     "p": 7,
@@ -13852,6 +13852,14 @@
   },
   "E0|Newcastle": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Sunderland",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "M"
+    },
     {
      "date": "2026-12-02",
      "opp": "Man United",
@@ -13891,23 +13899,15 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Crystal Palace",
-     "venue": "A",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 2,
     "b": 3,
-    "m": 2,
+    "m": 3,
     "gf": 10,
-    "ga": 10
+    "ga": 11
    },
    "dis": {
     "p": 6,
@@ -13920,6 +13920,14 @@
   },
   "E0|Nott'm Forest": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Brighton",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "B"
+    },
     {
      "date": "2026-12-02",
      "opp": "Hull",
@@ -13959,20 +13967,12 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-23",
-     "opp": "Ipswich",
-     "venue": "A",
-     "gf": 1,
-     "ga": 1,
-     "res": "B"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 2,
-    "b": 1,
+    "b": 2,
     "m": 3,
     "gf": 6,
     "ga": 6
@@ -13989,6 +13989,14 @@
   "E0|Sunderland": {
    "son": [
     {
+     "date": "2026-12-06",
+     "opp": "Newcastle",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "G"
+    },
+    {
      "date": "2026-12-02",
      "opp": "Liverpool",
      "venue": "A",
@@ -14027,14 +14035,6 @@
      "gf": 1,
      "ga": 3,
      "res": "M"
-    },
-    {
-     "date": "2026-10-25",
-     "opp": "Leeds",
-     "venue": "H",
-     "gf": 0,
-     "ga": 0,
-     "res": "B"
     }
    ],
    "ic": {
@@ -14046,16 +14046,24 @@
     "ga": 6
    },
    "dis": {
-    "p": 7,
-    "g": 0,
+    "p": 8,
+    "g": 1,
     "b": 2,
     "m": 5,
-    "gf": 7,
+    "gf": 8,
     "ga": 15
    }
   },
   "E0|Tottenham": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Arsenal",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-12-03",
      "opp": "Fulham",
@@ -14095,23 +14103,15 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-24",
-     "opp": "Chelsea",
-     "venue": "A",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 3,
-    "b": 2,
+    "b": 3,
     "m": 2,
-    "gf": 10,
-    "ga": 7
+    "gf": 11,
+    "ga": 8
    },
    "dis": {
     "p": 6,
@@ -14124,6 +14124,14 @@
   },
   "T1|Alanyaspor": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Amedspor",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-27",
      "opp": "Konyaspor",
@@ -14163,14 +14171,6 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Fenerbahce",
-     "venue": "A",
-     "gf": 0,
-     "ga": 3,
-     "res": "M"
     }
    ],
    "ic": {
@@ -14182,16 +14182,24 @@
     "ga": 8
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 2,
-    "b": 1,
+    "b": 2,
     "m": 4,
-    "gf": 6,
-    "ga": 14
+    "gf": 7,
+    "ga": 15
    }
   },
   "T1|Amedspor": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Alanyaspor",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-28",
      "opp": "Gaziantep",
@@ -14231,23 +14239,15 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Konyaspor",
-     "venue": "H",
-     "gf": 1,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 6,
-    "b": 0,
+    "b": 1,
     "m": 1,
-    "gf": 19,
-    "ga": 6
+    "gf": 20,
+    "ga": 7
    },
    "dis": {
     "p": 6,
@@ -14260,6 +14260,14 @@
   },
   "T1|Besiktas": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Samsunspor",
+     "venue": "H",
+     "gf": 6,
+     "ga": 2,
+     "res": "G"
+    },
     {
      "date": "2026-11-30",
      "opp": "Galatasaray",
@@ -14299,23 +14307,15 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-19",
-     "opp": "Trabzonspor",
-     "venue": "A",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 7,
-    "g": 6,
+    "p": 8,
+    "g": 7,
     "b": 1,
     "m": 0,
-    "gf": 18,
-    "ga": 4
+    "gf": 24,
+    "ga": 6
    },
    "dis": {
     "p": 6,
@@ -14328,6 +14328,14 @@
   },
   "T1|Buyuksehyr": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Fenerbahce",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Eyupspor",
@@ -14367,23 +14375,15 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Gaziantep",
-     "venue": "H",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 5,
-    "b": 1,
+    "b": 2,
     "m": 1,
-    "gf": 20,
-    "ga": 9
+    "gf": 22,
+    "ga": 11
    },
    "dis": {
     "p": 6,
@@ -14396,6 +14396,14 @@
   },
   "T1|Corum": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Trabzonspor",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-29",
      "opp": "Kocaelispor",
@@ -14435,14 +14443,6 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-16",
-     "opp": "Rizespor",
-     "venue": "H",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
@@ -14454,16 +14454,24 @@
     "ga": 10
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 3,
     "b": 1,
-    "m": 3,
+    "m": 4,
     "gf": 17,
-    "ga": 16
+    "ga": 19
    }
   },
   "T1|Erzurumspor": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Kocaelispor",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Fenerbahce",
@@ -14503,23 +14511,15 @@
      "gf": 3,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Eyupspor",
-     "venue": "H",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 3,
-    "b": 0,
+    "b": 1,
     "m": 3,
-    "gf": 5,
-    "ga": 8
+    "gf": 7,
+    "ga": 10
    },
    "dis": {
     "p": 7,
@@ -14532,6 +14532,14 @@
   },
   "T1|Eyupspor": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Genclerbirligi",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Buyuksehyr",
@@ -14571,14 +14579,6 @@
      "gf": 0,
      "ga": 1,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Erzurumspor",
-     "venue": "A",
-     "gf": 0,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -14590,9 +14590,9 @@
     "ga": 16
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 0,
-    "b": 0,
+    "b": 1,
     "m": 6,
     "gf": 1,
     "ga": 20
@@ -14600,6 +14600,14 @@
   },
   "T1|Fenerbahce": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Buyuksehyr",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Erzurumspor",
@@ -14639,14 +14647,6 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Alanyaspor",
-     "venue": "H",
-     "gf": 3,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
@@ -14658,16 +14658,24 @@
     "ga": 6
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 3,
-    "b": 2,
+    "b": 3,
     "m": 2,
-    "gf": 14,
-    "ga": 6
+    "gf": 16,
+    "ga": 8
    }
   },
   "T1|Galatasaray": {
    "son": [
+    {
+     "date": "2026-12-04",
+     "opp": "Rizespor",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "G"
+    },
     {
      "date": "2026-11-30",
      "opp": "Besiktas",
@@ -14707,23 +14715,15 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Genclerbirligi",
-     "venue": "A",
-     "gf": 1,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 7,
-    "g": 6,
+    "p": 8,
+    "g": 7,
     "b": 1,
     "m": 0,
-    "gf": 17,
-    "ga": 10
+    "gf": 20,
+    "ga": 12
    },
    "dis": {
     "p": 6,
@@ -14736,6 +14736,14 @@
   },
   "T1|Gaziantep": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Konyaspor",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "M"
+    },
     {
      "date": "2026-11-28",
      "opp": "Amedspor",
@@ -14775,14 +14783,6 @@
      "gf": 1,
      "ga": 3,
      "res": "M"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Buyuksehyr",
-     "venue": "A",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -14794,16 +14794,24 @@
     "ga": 13
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 2,
     "b": 0,
-    "m": 4,
+    "m": 5,
     "gf": 6,
-    "ga": 9
+    "ga": 11
    }
   },
   "T1|Genclerbirligi": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Eyupspor",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "B"
+    },
     {
      "date": "2026-11-28",
      "opp": "Samsunspor",
@@ -14843,20 +14851,12 @@
      "gf": 0,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Galatasaray",
-     "venue": "H",
-     "gf": 0,
-     "ga": 1,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 7,
+    "p": 8,
     "g": 3,
-    "b": 2,
+    "b": 3,
     "m": 2,
     "gf": 12,
     "ga": 7
@@ -14873,6 +14873,14 @@
   "T1|Goztep": {
    "son": [
     {
+     "date": "2026-12-07",
+     "opp": "Kasimpasa",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
+    {
      "date": "2026-11-30",
      "opp": "Trabzonspor",
      "venue": "H",
@@ -14911,14 +14919,6 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Kocaelispor",
-     "venue": "A",
-     "gf": 2,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
@@ -14930,16 +14930,24 @@
     "ga": 10
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 4,
-    "b": 2,
+    "b": 3,
     "m": 1,
-    "gf": 16,
-    "ga": 10
+    "gf": 17,
+    "ga": 11
    }
   },
   "T1|Kasimpasa": {
    "son": [
+    {
+     "date": "2026-12-07",
+     "opp": "Goztep",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "B"
+    },
     {
      "date": "2026-11-27",
      "opp": "Rizespor",
@@ -14979,23 +14987,15 @@
      "gf": 1,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Samsunspor",
-     "venue": "H",
-     "gf": 4,
-     "ga": 1,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
+    "p": 7,
     "g": 2,
-    "b": 4,
+    "b": 5,
     "m": 0,
-    "gf": 11,
-    "ga": 7
+    "gf": 12,
+    "ga": 8
    },
    "dis": {
     "p": 7,
@@ -15008,6 +15008,14 @@
   },
   "T1|Kocaelispor": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Erzurumspor",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "B"
+    },
     {
      "date": "2026-11-29",
      "opp": "Corum",
@@ -15047,14 +15055,6 @@
      "gf": 2,
      "ga": 1,
      "res": "G"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Goztep",
-     "venue": "H",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -15066,16 +15066,24 @@
     "ga": 4
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 4,
-    "b": 0,
+    "b": 1,
     "m": 3,
-    "gf": 8,
-    "ga": 7
+    "gf": 10,
+    "ga": 9
    }
   },
   "T1|Konyaspor": {
    "son": [
+    {
+     "date": "2026-12-05",
+     "opp": "Gaziantep",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-27",
      "opp": "Alanyaspor",
@@ -15115,22 +15123,14 @@
      "gf": 2,
      "ga": 0,
      "res": "G"
-    },
-    {
-     "date": "2026-10-17",
-     "opp": "Amedspor",
-     "venue": "A",
-     "gf": 0,
-     "ga": 1,
-     "res": "M"
     }
    ],
    "ic": {
-    "p": 7,
-    "g": 2,
+    "p": 8,
+    "g": 3,
     "b": 1,
     "m": 4,
-    "gf": 6,
+    "gf": 8,
     "ga": 11
    },
    "dis": {
@@ -15144,6 +15144,14 @@
   },
   "T1|Rizespor": {
    "son": [
+    {
+     "date": "2026-12-04",
+     "opp": "Galatasaray",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "M"
+    },
     {
      "date": "2026-11-27",
      "opp": "Kasimpasa",
@@ -15183,14 +15191,6 @@
      "gf": 3,
      "ga": 4,
      "res": "M"
-    },
-    {
-     "date": "2026-10-16",
-     "opp": "Corum",
-     "venue": "A",
-     "gf": 1,
-     "ga": 2,
-     "res": "M"
     }
    ],
    "ic": {
@@ -15202,16 +15202,24 @@
     "ga": 13
    },
    "dis": {
-    "p": 7,
+    "p": 8,
     "g": 4,
     "b": 2,
-    "m": 1,
-    "gf": 10,
-    "ga": 5
+    "m": 2,
+    "gf": 12,
+    "ga": 8
    }
   },
   "T1|Samsunspor": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Besiktas",
+     "venue": "A",
+     "gf": 2,
+     "ga": 6,
+     "res": "M"
+    },
     {
      "date": "2026-11-28",
      "opp": "Genclerbirligi",
@@ -15251,14 +15259,6 @@
      "gf": 1,
      "ga": 2,
      "res": "M"
-    },
-    {
-     "date": "2026-10-18",
-     "opp": "Kasimpasa",
-     "venue": "A",
-     "gf": 1,
-     "ga": 4,
-     "res": "M"
     }
    ],
    "ic": {
@@ -15270,16 +15270,24 @@
     "ga": 16
    },
    "dis": {
-    "p": 6,
+    "p": 7,
     "g": 1,
     "b": 0,
-    "m": 5,
-    "gf": 6,
-    "ga": 13
+    "m": 6,
+    "gf": 8,
+    "ga": 19
    }
   },
   "T1|Trabzonspor": {
    "son": [
+    {
+     "date": "2026-12-06",
+     "opp": "Corum",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "G"
+    },
     {
      "date": "2026-11-30",
      "opp": "Goztep",
@@ -15319,22 +15327,14 @@
      "gf": 4,
      "ga": 3,
      "res": "G"
-    },
-    {
-     "date": "2026-10-19",
-     "opp": "Besiktas",
-     "venue": "H",
-     "gf": 2,
-     "ga": 0,
-     "res": "G"
     }
    ],
    "ic": {
-    "p": 6,
-    "g": 6,
+    "p": 7,
+    "g": 7,
     "b": 0,
     "m": 0,
-    "gf": 16,
+    "gf": 19,
     "ga": 1
    },
    "dis": {
@@ -24973,95 +24973,95 @@
    "kickoff": "2026-12-06T16:00Z"
   },
   "T1|2026-12-07|Kasimpasa|Goztep": {
-   "fetched_at": "2026-12-07T16:46Z",
-   "kickoff": "2026-12-07T17:00Z",
-   "home": [
-    {
-     "title": "Göztepe’nin ilk 11’i belli oldu",
-     "source": "Boyoz Haber",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWFBPNVgxTkxSQmJ5RjVKa19UdldvYkUzRlhac2haYUlJaFlUX3hpc0JjcXRxblA2Q0lyQXVCZGRJUDZJMzNyMlJBN1d4aDBpLXMzdk1yS0d3blFkaV82UnZ3?oc=5",
-     "at": "2026-12-07T16:40Z",
-     "eksik": false
-    },
-    {
-     "title": "Kasımpaşa ile Göztepe, Trendyol Süper Lig 14. haftasında karşılaşıyor",
-     "source": "Haber TR",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW1NLUtsVTlqSnRlazJ4UjljMmRlZU5KbHlFTXV4VDhIcFhHZjBSdjhPb3B3THRtUnowdFcwNG5KSFJCSzl2QmlsWUp2RmJWdzlLb1pxWjg3elBGS092dzlRWHRiSEktbzRsbHBpdmlyTEdSMnRxZ1h4ckhDZHZHdTI3cDJGclhnRUtFNDJ3S0h6dw?oc=5",
-     "at": "2026-12-07T16:25Z",
-     "eksik": false
-    },
-    {
-     "title": "CANLI İZLE | Kasımpaşa - Göztepe maçı |İlk 11’ler belli oldu!",
-     "source": "Yeni Asır",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXJTUFlTeU55UUpqUU91U2JtZEdSRnVuVWhoWkNpX0ZTM0xDR1ZZZnhrT2VZMEVPd3YxaUNBVURoYmNOZEVTWUZRdmV0THZNODBlQjRPMDlmN2hENU42M1cyQ2NhTU1LdWpUSlVZaUszYTdSYkpaUDVKb3NvanVkcmROa2QwY3BLNlN6M1FGOXUyS0FVRnZfVElxR1dpRm9VdkhreEd6T3BWUQ?oc=5",
-     "at": "2026-12-07T16:15Z",
-     "eksik": false
-    },
-    {
-     "title": "Süper Lig’de 14. Haftanın Kapanış Maçı: Kasımpaşa – Göztepe Mücadelesi Bu Akşam Saat 20.00’de beIN SPORTS 1’de! İşte Muhtemel 11’ler",
-     "source": "Gazete Kritik",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZThmT0ZlU1FtQjk4WF9aa04yeTliYXRYSTFmZmtrYUlaM1RwaXBDY2wxbHJueUxpdXM5MEF5bkZMUjM3dEw2R0s1bkZHbHpCRVlwd01vdndwYS1sdkdKbEk1NlphdGJGcW9mYzRVaXlwYVE3cUxyTW9RQWk5OVFxMkxBRG5VSXBFTkZSQ3YxMGk2elJuR1o0SWNvbHZNZU43b0ZTMnMzSEE5Y0lLem9Qb3lzeE51eWlxbllYTE1ud1FOdUFzRUxiYk5FUTM3MEpRbDJ2cXdhTnRCNjZURnhFMGV6LWlHeGk0VG1XWHR6Vjdpc2JmVXc?oc=5",
-     "at": "2026-12-07T16:01Z",
-     "eksik": false
-    },
-    {
-     "title": "Kasımpaşa Göztepe CANLI İZLE! beIN SPORTS 1 canlı maç izle",
-     "source": "Türkgün",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGM2b3ZyS1lGbUNkYm4zTXpaOTBDaWdISFVhWWM1YlVHUzZVVS1zOEhmc2NtZnY3clJOaXIzVF9lTlRsNm9xTnU2SFVMVGVoMWFIckdSaUpHb0NaZU9zZUJJLWNPTHVwSk9YMWRHQTZrQ2ExSVZKbmNWd0xIUmZaV3lQemtuMGpZNmVUSUVaX08xcmd6aWhSelc4UQ?oc=5",
-     "at": "2026-12-07T15:27Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "Göztepe’nin ilk 11’i belli oldu",
-     "source": "Boyoz Haber",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWFBPNVgxTkxSQmJ5RjVKa19UdldvYkUzRlhac2haYUlJaFlUX3hpc0JjcXRxblA2Q0lyQXVCZGRJUDZJMzNyMlJBN1d4aDBpLXMzdk1yS0d3blFkaV82UnZ3?oc=5",
-     "at": "2026-12-07T16:40Z",
-     "eksik": false
-    },
-    {
-     "title": "CANLI İZLE | Kasımpaşa - Göztepe maçı |İlk 11’ler belli oldu!",
-     "source": "Yeni Asır",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXJTUFlTeU55UUpqUU91U2JtZEdSRnVuVWhoWkNpX0ZTM0xDR1ZZZnhrT2VZMEVPd3YxaUNBVURoYmNOZEVTWUZRdmV0THZNODBlQjRPMDlmN2hENU42M1cyQ2NhTU1LdWpUSlVZaUszYTdSYkpaUDVKb3NvanVkcmROa2QwY3BLNlN6M1FGOXUyS0FVRnZfVElxR1dpRm9VdkhreEd6T3BWUQ?oc=5",
-     "at": "2026-12-07T16:15Z",
-     "eksik": false
-    },
-    {
-     "title": "Süper Lig’de 14. Haftanın Kapanış Maçı: Kasımpaşa – Göztepe Mücadelesi Bu Akşam Saat 20.00’de beIN SPORTS 1’de! İşte Muhtemel 11’ler",
-     "source": "Gazete Kritik",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZThmT0ZlU1FtQjk4WF9aa04yeTliYXRYSTFmZmtrYUlaM1RwaXBDY2wxbHJueUxpdXM5MEF5bkZMUjM3dEw2R0s1bkZHbHpCRVlwd01vdndwYS1sdkdKbEk1NlphdGJGcW9mYzRVaXlwYVE3cUxyTW9RQWk5OVFxMkxBRG5VSXBFTkZSQ3YxMGk2elJuR1o0SWNvbHZNZU43b0ZTMnMzSEE5Y0lLem9Qb3lzeE51eWlxbllYTE1ud1FOdUFzRUxiYk5FUTM3MEpRbDJ2cXdhTnRCNjZURnhFMGV6LWlHeGk0VG1XWHR6Vjdpc2JmVXc?oc=5",
-     "at": "2026-12-07T16:01Z",
-     "eksik": false
-    },
-    {
-     "title": "Kabine sona erdi! Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
-     "source": "Manşet Haber",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcENaaDllV1RCeEd1NkxYMUdjUXU3NzNiRjhXdmdEWTRDbzAyNHJSdEVrMUdNRUxvUjJ0TUhCdVZoV1dJWmVlTTdvWXdERjE2cGdxLWRqOU1Cdk9BREdKZnAzRnNCSUZ0bjV3cWkyVzVldHZuZWRtV0dCclFSR190NEd4UzR0RUt4Y2R4SGd5M05lQ0p2eHdZ?oc=5",
-     "at": "2026-12-07T15:40Z",
-     "eksik": false
-    },
-    {
-     "title": "Kasımpaşa - Göztepe Maçı Saat Kaçta, Hangi Kanalda? Muhtemel 11’ler",
-     "source": "BirGün Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUc4Ri16aXByM3U5WUt3clZJUUZZNzhxRlVaVVN1QkVrdlA3RmZwajVsdTUwQVZUeTN4dGFsazJNcnNMTDNyVFRTZWVjQVE0MVVjWmhJd0E3OHlDUXFGalBEcnFUaUlOSE5hbVNXQnpxX19QWTJjUnZOWVdjZUVTQ1ZGbUZtb1JxVHR2aERJMHhrLWlPdU9zcC01VENNeTg?oc=5",
-     "at": "2026-12-07T14:36Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Kasımpaşa'da bu maç öncesinde resmi kaynaklara yansıyan önemli bir sakat veya cezalı oyuncu bulunmuyor."
-    },
+    "at": "2026-12-07T16:46Z",
     "away": {
      "eksikler": [],
      "ozet": "Göztepe takımında da maça saatler kala bildirilen eksik veya sakat oyuncu yer almıyor."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-07T16:46Z",
-    "hash": "e894dbf53235"
-   }
+    "hash": "e894dbf53235",
+    "home": {
+     "eksikler": [],
+     "ozet": "Kasımpaşa'da bu maç öncesinde resmi kaynaklara yansıyan önemli bir sakat veya cezalı oyuncu bulunmuyor."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-07T16:40Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWFBPNVgxTkxSQmJ5RjVKa19UdldvYkUzRlhac2haYUlJaFlUX3hpc0JjcXRxblA2Q0lyQXVCZGRJUDZJMzNyMlJBN1d4aDBpLXMzdk1yS0d3blFkaV82UnZ3?oc=5",
+     "source": "Boyoz Haber",
+     "title": "Göztepe’nin ilk 11’i belli oldu"
+    },
+    {
+     "at": "2026-12-07T16:15Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXJTUFlTeU55UUpqUU91U2JtZEdSRnVuVWhoWkNpX0ZTM0xDR1ZZZnhrT2VZMEVPd3YxaUNBVURoYmNOZEVTWUZRdmV0THZNODBlQjRPMDlmN2hENU42M1cyQ2NhTU1LdWpUSlVZaUszYTdSYkpaUDVKb3NvanVkcmROa2QwY3BLNlN6M1FGOXUyS0FVRnZfVElxR1dpRm9VdkhreEd6T3BWUQ?oc=5",
+     "source": "Yeni Asır",
+     "title": "CANLI İZLE | Kasımpaşa - Göztepe maçı |İlk 11’ler belli oldu!"
+    },
+    {
+     "at": "2026-12-07T16:01Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZThmT0ZlU1FtQjk4WF9aa04yeTliYXRYSTFmZmtrYUlaM1RwaXBDY2wxbHJueUxpdXM5MEF5bkZMUjM3dEw2R0s1bkZHbHpCRVlwd01vdndwYS1sdkdKbEk1NlphdGJGcW9mYzRVaXlwYVE3cUxyTW9RQWk5OVFxMkxBRG5VSXBFTkZSQ3YxMGk2elJuR1o0SWNvbHZNZU43b0ZTMnMzSEE5Y0lLem9Qb3lzeE51eWlxbllYTE1ud1FOdUFzRUxiYk5FUTM3MEpRbDJ2cXdhTnRCNjZURnhFMGV6LWlHeGk0VG1XWHR6Vjdpc2JmVXc?oc=5",
+     "source": "Gazete Kritik",
+     "title": "Süper Lig’de 14. Haftanın Kapanış Maçı: Kasımpaşa – Göztepe Mücadelesi Bu Akşam Saat 20.00’de beIN SPORTS 1’de! İşte Muhtemel 11’ler"
+    },
+    {
+     "at": "2026-12-07T15:40Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcENaaDllV1RCeEd1NkxYMUdjUXU3NzNiRjhXdmdEWTRDbzAyNHJSdEVrMUdNRUxvUjJ0TUhCdVZoV1dJWmVlTTdvWXdERjE2cGdxLWRqOU1Cdk9BREdKZnAzRnNCSUZ0bjV3cWkyVzVldHZuZWRtV0dCclFSR190NEd4UzR0RUt4Y2R4SGd5M05lQ0p2eHdZ?oc=5",
+     "source": "Manşet Haber",
+     "title": "Kabine sona erdi! Cumhurbaşkanı Erdoğan'dan önemli açıklamalar"
+    },
+    {
+     "at": "2026-12-07T14:36Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUc4Ri16aXByM3U5WUt3clZJUUZZNzhxRlVaVVN1QkVrdlA3RmZwajVsdTUwQVZUeTN4dGFsazJNcnNMTDNyVFRTZWVjQVE0MVVjWmhJd0E3OHlDUXFGalBEcnFUaUlOSE5hbVNXQnpxX19QWTJjUnZOWVdjZUVTQ1ZGbUZtb1JxVHR2aERJMHhrLWlPdU9zcC01VENNeTg?oc=5",
+     "source": "BirGün Gazetesi",
+     "title": "Kasımpaşa - Göztepe Maçı Saat Kaçta, Hangi Kanalda? Muhtemel 11’ler"
+    }
+   ],
+   "fetched_at": "2026-12-07T16:46Z",
+   "home": [
+    {
+     "at": "2026-12-07T16:40Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWFBPNVgxTkxSQmJ5RjVKa19UdldvYkUzRlhac2haYUlJaFlUX3hpc0JjcXRxblA2Q0lyQXVCZGRJUDZJMzNyMlJBN1d4aDBpLXMzdk1yS0d3blFkaV82UnZ3?oc=5",
+     "source": "Boyoz Haber",
+     "title": "Göztepe’nin ilk 11’i belli oldu"
+    },
+    {
+     "at": "2026-12-07T16:25Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW1NLUtsVTlqSnRlazJ4UjljMmRlZU5KbHlFTXV4VDhIcFhHZjBSdjhPb3B3THRtUnowdFcwNG5KSFJCSzl2QmlsWUp2RmJWdzlLb1pxWjg3elBGS092dzlRWHRiSEktbzRsbHBpdmlyTEdSMnRxZ1h4ckhDZHZHdTI3cDJGclhnRUtFNDJ3S0h6dw?oc=5",
+     "source": "Haber TR",
+     "title": "Kasımpaşa ile Göztepe, Trendyol Süper Lig 14. haftasında karşılaşıyor"
+    },
+    {
+     "at": "2026-12-07T16:15Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXJTUFlTeU55UUpqUU91U2JtZEdSRnVuVWhoWkNpX0ZTM0xDR1ZZZnhrT2VZMEVPd3YxaUNBVURoYmNOZEVTWUZRdmV0THZNODBlQjRPMDlmN2hENU42M1cyQ2NhTU1LdWpUSlVZaUszYTdSYkpaUDVKb3NvanVkcmROa2QwY3BLNlN6M1FGOXUyS0FVRnZfVElxR1dpRm9VdkhreEd6T3BWUQ?oc=5",
+     "source": "Yeni Asır",
+     "title": "CANLI İZLE | Kasımpaşa - Göztepe maçı |İlk 11’ler belli oldu!"
+    },
+    {
+     "at": "2026-12-07T16:01Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZThmT0ZlU1FtQjk4WF9aa04yeTliYXRYSTFmZmtrYUlaM1RwaXBDY2wxbHJueUxpdXM5MEF5bkZMUjM3dEw2R0s1bkZHbHpCRVlwd01vdndwYS1sdkdKbEk1NlphdGJGcW9mYzRVaXlwYVE3cUxyTW9RQWk5OVFxMkxBRG5VSXBFTkZSQ3YxMGk2elJuR1o0SWNvbHZNZU43b0ZTMnMzSEE5Y0lLem9Qb3lzeE51eWlxbllYTE1ud1FOdUFzRUxiYk5FUTM3MEpRbDJ2cXdhTnRCNjZURnhFMGV6LWlHeGk0VG1XWHR6Vjdpc2JmVXc?oc=5",
+     "source": "Gazete Kritik",
+     "title": "Süper Lig’de 14. Haftanın Kapanış Maçı: Kasımpaşa – Göztepe Mücadelesi Bu Akşam Saat 20.00’de beIN SPORTS 1’de! İşte Muhtemel 11’ler"
+    },
+    {
+     "at": "2026-12-07T15:27Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGM2b3ZyS1lGbUNkYm4zTXpaOTBDaWdISFVhWWM1YlVHUzZVVS1zOEhmc2NtZnY3clJOaXIzVF9lTlRsNm9xTnU2SFVMVGVoMWFIckdSaUpHb0NaZU9zZUJJLWNPTHVwSk9YMWRHQTZrQ2ExSVZKbmNWd0xIUmZaV3lQemtuMGpZNmVUSUVaX08xcmd6aWhSelc4UQ?oc=5",
+     "source": "Türkgün",
+     "title": "Kasımpaşa Göztepe CANLI İZLE! beIN SPORTS 1 canlı maç izle"
+    }
+   ],
+   "kickoff": "2026-12-07T17:00Z"
   }
  },
  "coupon_types": {
@@ -25071,14 +25071,14 @@
  },
  "coupon_stats": {
   "dusuk": {
-   "n": 21,
-   "won": 12,
-   "net": -4.57
+   "n": 23,
+   "won": 14,
+   "net": -4.13
   },
   "orta": {
-   "n": 16,
+   "n": 17,
    "won": 6,
-   "net": -1.3
+   "net": -2.3
   },
   "riskli": {
    "n": 23,
@@ -25108,7 +25108,7 @@
    "id": "dusuk-202612061416",
    "type": "dusuk",
    "created_at": "2026-12-06T14:16Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 1.29,
    "prob": 0.7034,
@@ -25122,7 +25122,7 @@
      "market": "CS",
      "prob": 0.9271,
      "odds": 1.04,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -25141,7 +25141,7 @@
    "id": "dusuk-202612052356",
    "type": "dusuk",
    "created_at": "2026-12-05T23:56Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 1.15,
    "prob": 0.7377,
@@ -25155,7 +25155,7 @@
      "market": "CS",
      "prob": 0.937,
      "odds": 1.01,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -25166,7 +25166,7 @@
      "market": "CS",
      "prob": 0.8857,
      "odds": 1.06,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -25177,7 +25177,7 @@
      "market": "CS",
      "prob": 0.8889,
      "odds": 1.07,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -25221,7 +25221,7 @@
      "market": "CS",
      "prob": 0.9396,
      "odds": 1.02,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -27231,7 +27231,7 @@
    "id": "orta-202612052356",
    "type": "orta",
    "created_at": "2026-12-05T23:56Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 2.37,
    "prob": 0.4026,
@@ -27245,7 +27245,7 @@
      "market": "1X2",
      "prob": 0.8157,
      "odds": 1.22,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -27256,7 +27256,7 @@
      "market": "1X2",
      "prob": 0.6954,
      "odds": 1.41,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "T1",
@@ -27267,7 +27267,7 @@
      "market": "1X2",
      "prob": 0.7098,
      "odds": 1.38,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -27300,7 +27300,7 @@
      "market": "1X2",
      "prob": 0.8218,
      "odds": 1.22,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -27311,7 +27311,7 @@
      "market": "1X2",
      "prob": 0.7233,
      "odds": 1.36,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -28565,7 +28565,7 @@
      "market": "1X2",
      "prob": 0.3598,
      "odds": 2.47,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -28587,7 +28587,7 @@
      "market": "1X2",
      "prob": 0.3627,
      "odds": 2.54,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "T1",
@@ -28598,7 +28598,7 @@
      "market": "OU",
      "prob": 0.5175,
      "odds": 1.8,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
@@ -28697,7 +28697,7 @@
      "market": "OU",
      "prob": 0.5265,
      "odds": 1.8,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
