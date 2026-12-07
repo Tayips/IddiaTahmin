@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T00:01Z",
+ "updated_at": "2026-12-07T16:46Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -49,13 +49,13 @@
    }
   },
   "son_30_gun": {
-   "n": 74,
-   "correct": 39,
-   "accuracy": 0.527,
-   "rps": 0.204,
-   "brier": 0.5944,
-   "log_loss": 0.9962,
-   "odds_accuracy": 0.5405
+   "n": 67,
+   "correct": 35,
+   "accuracy": 0.5224,
+   "rps": 0.2059,
+   "brier": 0.6046,
+   "log_loss": 1.0116,
+   "odds_accuracy": 0.5373
   },
   "guven": {
    "50%+": {
@@ -12719,20 +12719,20 @@
    "away": "Goztep",
    "season": "2627",
    "kickoff": "2026-12-07T17:00Z",
-   "p_h": 0.3538,
-   "p_d": 0.2955,
-   "p_a": 0.3507,
-   "pick": "H",
-   "odds_h": 2.49,
-   "odds_d": 3.35,
-   "odds_a": 2.58,
+   "p_h": 0.3348,
+   "p_d": 0.2974,
+   "p_a": 0.3678,
+   "pick": "A",
+   "odds_h": 2.64,
+   "odds_d": 3.33,
+   "odds_a": 2.52,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-07T00:01Z",
-   "p_o25": 0.5496,
-   "p_kg": 0.615,
-   "odds_o25": 1.74,
-   "odds_u25": 1.99,
-   "odds_src": "fikstur",
+   "predicted_at": "2026-12-07T16:46Z",
+   "p_o25": 0.528,
+   "p_kg": 0.6026,
+   "odds_o25": 1.82,
+   "odds_u25": 1.93,
+   "odds_src": "canli",
    "data_through": "2026-11-30",
    "features": "f3-12lig",
    "f_elo": 38.0,
@@ -12749,13 +12749,13 @@
    "ftr": null,
    "status": "yaklasan",
    "correct": null,
-   "odds_pick": "H",
+   "odds_pick": "A",
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.3715,
-   "mk_d": 0.2707,
-   "mk_a": 0.3578,
+   "mk_h": 0.3531,
+   "mk_d": 0.2761,
+   "mk_a": 0.3708,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -24973,58 +24973,94 @@
    "kickoff": "2026-12-06T16:00Z"
   },
   "T1|2026-12-07|Kasimpasa|Goztep": {
-   "fetched_at": "2026-12-07T00:01Z",
+   "fetched_at": "2026-12-07T16:46Z",
    "kickoff": "2026-12-07T17:00Z",
    "home": [
     {
-     "title": "Bnei Sakhnin vs Hapoel Tel Aviv canlı izle – Şifresiz HD yayın, hangi kanalda (İsrail Premier Ligi) | All Football",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pbkdqZ2NQVktIOVdHOTVseUNYUzhQZVp0dlZBaGl6bl9SM09VajktOHBpOXlKMkx2TGQ1LXZRMGRuai0xNXJuTENTa2FuR05w?oc=5",
-     "at": "2026-12-06T22:43Z",
+     "title": "Göztepe’nin ilk 11’i belli oldu",
+     "source": "Boyoz Haber",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWFBPNVgxTkxSQmJ5RjVKa19UdldvYkUzRlhac2haYUlJaFlUX3hpc0JjcXRxblA2Q0lyQXVCZGRJUDZJMzNyMlJBN1d4aDBpLXMzdk1yS0d3blFkaV82UnZ3?oc=5",
+     "at": "2026-12-07T16:40Z",
      "eksik": false
     },
     {
-     "title": "Göztepe, Kasımpaşa Maçına Hazır Mı? Hazırlık Süreci Tamamlandı",
-     "source": "İşçi Haber",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeTdLVzJjZE9IVVVza2lYVUx5b0hBWG5VX1hFLUJRSFQyVVRNWjFQUXdzZURHMzRsMmxVeWQ4NjBXSXNXRllnSEZMQmNfSUEtcEtVMkdBSGh5ZW9NdFZLWGd4SnJsV0RyRmNsc1FQNkVva0JUb2p5cldxSktoNWFRLUlCN3hXOUthRlYzZTR6bG9HT01MWUVrVDEzdFV3akk?oc=5",
-     "at": "2026-12-06T13:50Z",
+     "title": "Kasımpaşa ile Göztepe, Trendyol Süper Lig 14. haftasında karşılaşıyor",
+     "source": "Haber TR",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLW1NLUtsVTlqSnRlazJ4UjljMmRlZU5KbHlFTXV4VDhIcFhHZjBSdjhPb3B3THRtUnowdFcwNG5KSFJCSzl2QmlsWUp2RmJWdzlLb1pxWjg3elBGS092dzlRWHRiSEktbzRsbHBpdmlyTEdSMnRxZ1h4ckhDZHZHdTI3cDJGclhnRUtFNDJ3S0h6dw?oc=5",
+     "at": "2026-12-07T16:25Z",
      "eksik": false
     },
     {
-     "title": "İBB, kar yağışına karşı 3 bin 323 araç ve iş makinesiyle sahada olacak",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlJiRG1tYWhSUUdKbGFtMmFxZVdJMmpzcE95NXZ2TW52T0VLYXRtWEs2YUVjRmp3djV0WDRGeFlxdHFMMGI3bzk0amdkTjk4MFRHSEh1VDVoQWozOXcyMW92V1JodGpOQ0ljTzQ1aGt3eFlWWWthaUhtb0xUb214cUFiSWI3dVVmM2hNVTZRYUZSck96UkJTUFo5aWEtcml3VjhoSWhCTQ?oc=5",
-     "at": "2026-12-06T13:48Z",
+     "title": "CANLI İZLE | Kasımpaşa - Göztepe maçı |İlk 11’ler belli oldu!",
+     "source": "Yeni Asır",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXJTUFlTeU55UUpqUU91U2JtZEdSRnVuVWhoWkNpX0ZTM0xDR1ZZZnhrT2VZMEVPd3YxaUNBVURoYmNOZEVTWUZRdmV0THZNODBlQjRPMDlmN2hENU42M1cyQ2NhTU1LdWpUSlVZaUszYTdSYkpaUDVKb3NvanVkcmROa2QwY3BLNlN6M1FGOXUyS0FVRnZfVElxR1dpRm9VdkhreEd6T3BWUQ?oc=5",
+     "at": "2026-12-07T16:15Z",
      "eksik": false
     },
     {
-     "title": "Göztepe, Kasımpaşa deplasmanına hazır",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OMjZ6ckhWY01oT2VWN3NnbEFBTUVTWk4yanI3a3UxNnNndHdDWWNjX1kteU83aU55T2ZNckZnWEpzOUlabTNNeXVMRmI2Q0tGUzNZZXRLV3paZTExa3ZGR2dyLXdLU054bmRwTDdaTUVTeGM?oc=5",
-     "at": "2026-12-06T13:27Z",
+     "title": "Süper Lig’de 14. Haftanın Kapanış Maçı: Kasımpaşa – Göztepe Mücadelesi Bu Akşam Saat 20.00’de beIN SPORTS 1’de! İşte Muhtemel 11’ler",
+     "source": "Gazete Kritik",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZThmT0ZlU1FtQjk4WF9aa04yeTliYXRYSTFmZmtrYUlaM1RwaXBDY2wxbHJueUxpdXM5MEF5bkZMUjM3dEw2R0s1bkZHbHpCRVlwd01vdndwYS1sdkdKbEk1NlphdGJGcW9mYzRVaXlwYVE3cUxyTW9RQWk5OVFxMkxBRG5VSXBFTkZSQ3YxMGk2elJuR1o0SWNvbHZNZU43b0ZTMnMzSEE5Y0lLem9Qb3lzeE51eWlxbllYTE1ud1FOdUFzRUxiYk5FUTM3MEpRbDJ2cXdhTnRCNjZURnhFMGV6LWlHeGk0VG1XWHR6Vjdpc2JmVXc?oc=5",
+     "at": "2026-12-07T16:01Z",
      "eksik": false
     },
     {
-     "title": "Rusya’da akaryakıt arzı sıkıntısı sürüyor",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2hWU2pfN3NRN3c1TVM3enA0U0FnOXdrZmtjbWQ3S002OXBxTnJURGFOeEtCRG0tbWJ6S290OEI0UFZsRGdGZTliX2xvX01ZblJXbEQ3MEdialE5U212bEJhMjJILU02cXR5aTFEMU1DeVljcld1TDY3NFU0dUdVQjl0RllTMXo1MlEtc0FpQVRkZw?oc=5",
-     "at": "2026-12-06T13:27Z",
+     "title": "Kasımpaşa Göztepe CANLI İZLE! beIN SPORTS 1 canlı maç izle",
+     "source": "Türkgün",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGM2b3ZyS1lGbUNkYm4zTXpaOTBDaWdISFVhWWM1YlVHUzZVVS1zOEhmc2NtZnY3clJOaXIzVF9lTlRsNm9xTnU2SFVMVGVoMWFIckdSaUpHb0NaZU9zZUJJLWNPTHVwSk9YMWRHQTZrQ2ExSVZKbmNWd0xIUmZaV3lQemtuMGpZNmVUSUVaX08xcmd6aWhSelc4UQ?oc=5",
+     "at": "2026-12-07T15:27Z",
      "eksik": false
     }
    ],
-   "away": [],
+   "away": [
+    {
+     "title": "Göztepe’nin ilk 11’i belli oldu",
+     "source": "Boyoz Haber",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZWFBPNVgxTkxSQmJ5RjVKa19UdldvYkUzRlhac2haYUlJaFlUX3hpc0JjcXRxblA2Q0lyQXVCZGRJUDZJMzNyMlJBN1d4aDBpLXMzdk1yS0d3blFkaV82UnZ3?oc=5",
+     "at": "2026-12-07T16:40Z",
+     "eksik": false
+    },
+    {
+     "title": "CANLI İZLE | Kasımpaşa - Göztepe maçı |İlk 11’ler belli oldu!",
+     "source": "Yeni Asır",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXJTUFlTeU55UUpqUU91U2JtZEdSRnVuVWhoWkNpX0ZTM0xDR1ZZZnhrT2VZMEVPd3YxaUNBVURoYmNOZEVTWUZRdmV0THZNODBlQjRPMDlmN2hENU42M1cyQ2NhTU1LdWpUSlVZaUszYTdSYkpaUDVKb3NvanVkcmROa2QwY3BLNlN6M1FGOXUyS0FVRnZfVElxR1dpRm9VdkhreEd6T3BWUQ?oc=5",
+     "at": "2026-12-07T16:15Z",
+     "eksik": false
+    },
+    {
+     "title": "Süper Lig’de 14. Haftanın Kapanış Maçı: Kasımpaşa – Göztepe Mücadelesi Bu Akşam Saat 20.00’de beIN SPORTS 1’de! İşte Muhtemel 11’ler",
+     "source": "Gazete Kritik",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZThmT0ZlU1FtQjk4WF9aa04yeTliYXRYSTFmZmtrYUlaM1RwaXBDY2wxbHJueUxpdXM5MEF5bkZMUjM3dEw2R0s1bkZHbHpCRVlwd01vdndwYS1sdkdKbEk1NlphdGJGcW9mYzRVaXlwYVE3cUxyTW9RQWk5OVFxMkxBRG5VSXBFTkZSQ3YxMGk2elJuR1o0SWNvbHZNZU43b0ZTMnMzSEE5Y0lLem9Qb3lzeE51eWlxbllYTE1ud1FOdUFzRUxiYk5FUTM3MEpRbDJ2cXdhTnRCNjZURnhFMGV6LWlHeGk0VG1XWHR6Vjdpc2JmVXc?oc=5",
+     "at": "2026-12-07T16:01Z",
+     "eksik": false
+    },
+    {
+     "title": "Kabine sona erdi! Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+     "source": "Manşet Haber",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcENaaDllV1RCeEd1NkxYMUdjUXU3NzNiRjhXdmdEWTRDbzAyNHJSdEVrMUdNRUxvUjJ0TUhCdVZoV1dJWmVlTTdvWXdERjE2cGdxLWRqOU1Cdk9BREdKZnAzRnNCSUZ0bjV3cWkyVzVldHZuZWRtV0dCclFSR190NEd4UzR0RUt4Y2R4SGd5M05lQ0p2eHdZ?oc=5",
+     "at": "2026-12-07T15:40Z",
+     "eksik": false
+    },
+    {
+     "title": "Kasımpaşa - Göztepe Maçı Saat Kaçta, Hangi Kanalda? Muhtemel 11’ler",
+     "source": "BirGün Gazetesi",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUc4Ri16aXByM3U5WUt3clZJUUZZNzhxRlVaVVN1QkVrdlA3RmZwajVsdTUwQVZUeTN4dGFsazJNcnNMTDNyVFRTZWVjQVE0MVVjWmhJd0E3OHlDUXFGalBEcnFUaUlOSE5hbVNXQnpxX19QWTJjUnZOWVdjZUVTQ1ZGbUZtb1JxVHR2aERJMHhrLWlPdU9zcC01VENNeTg?oc=5",
+     "at": "2026-12-07T14:36Z",
+     "eksik": false
+    }
+   ],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Kasımpaşa'nın bu maç öncesinde kadrosunda yer almayan veya durumu belirsiz olan önemli bir eksik oyuncusu bulunmuyor."
+     "ozet": "Kasımpaşa'da bu maç öncesinde resmi kaynaklara yansıyan önemli bir sakat veya cezalı oyuncu bulunmuyor."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Göztepe'nin bu karşılaşma öncesi eksik veya sakat oyuncusu bulunmamaktadır."
+     "ozet": "Göztepe takımında da maça saatler kala bildirilen eksik veya sakat oyuncu yer almıyor."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-07T00:01Z",
-    "hash": "25052ee2fec5"
+    "at": "2026-12-07T16:46Z",
+    "hash": "e894dbf53235"
    }
   }
  },
@@ -30822,10 +30858,5 @@
    ]
   }
  ],
- "uyarilar": [
-  {
-   "kaynak": "Haberler",
-   "mesaj": "Goztep okunamadı: HTTPError"
-  }
- ]
+ "uyarilar": []
 }
