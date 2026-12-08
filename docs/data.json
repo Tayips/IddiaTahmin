@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T06:02Z",
+ "updated_at": "2026-12-08T16:26Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -49,13 +49,13 @@
    }
   },
   "son_30_gun": {
-   "n": 74,
-   "correct": 38,
-   "accuracy": 0.5135,
-   "rps": 0.1944,
-   "brier": 0.603,
-   "log_loss": 1.0053,
-   "odds_accuracy": 0.527
+   "n": 67,
+   "correct": 32,
+   "accuracy": 0.4776,
+   "rps": 0.1976,
+   "brier": 0.6258,
+   "log_loss": 1.0361,
+   "odds_accuracy": 0.4925
   },
   "guven": {
    "50%+": {
