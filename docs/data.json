@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T07:33Z",
+ "updated_at": "2026-12-14T22:10Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11,22 +11,22 @@
  },
  "stats": {
   "genel": {
-   "n": 273,
+   "n": 274,
    "correct": 135,
-   "accuracy": 0.4945,
-   "rps": 0.2105,
-   "brier": 0.6059,
-   "log_loss": 1.0119,
-   "odds_accuracy": 0.5238
+   "accuracy": 0.4927,
+   "rps": 0.2117,
+   "brier": 0.6077,
+   "log_loss": 1.0148,
+   "odds_accuracy": 0.5219
   },
   "canli": {
-   "n": 122,
+   "n": 123,
    "correct": 65,
-   "accuracy": 0.5328,
-   "rps": 0.1977,
-   "brier": 0.59,
-   "log_loss": 0.9875,
-   "odds_accuracy": 0.5328
+   "accuracy": 0.5285,
+   "rps": 0.2004,
+   "brier": 0.5943,
+   "log_loss": 0.9943,
+   "odds_accuracy": 0.5285
   },
   "lig": {
    "T1": {
@@ -39,42 +39,42 @@
     "odds_accuracy": 0.584
    },
    "E0": {
-    "n": 148,
+    "n": 149,
     "correct": 69,
-    "accuracy": 0.4662,
-    "rps": 0.2123,
-    "brier": 0.635,
-    "log_loss": 1.0537,
-    "odds_accuracy": 0.473
+    "accuracy": 0.4631,
+    "rps": 0.2144,
+    "brier": 0.6383,
+    "log_loss": 1.0588,
+    "odds_accuracy": 0.4698
    }
   },
   "son_30_gun": {
-   "n": 74,
+   "n": 75,
    "correct": 36,
-   "accuracy": 0.4865,
-   "rps": 0.1983,
-   "brier": 0.6253,
-   "log_loss": 1.0351,
-   "odds_accuracy": 0.5
+   "accuracy": 0.48,
+   "rps": 0.2027,
+   "brier": 0.6319,
+   "log_loss": 1.0456,
+   "odds_accuracy": 0.4933
   },
   "guven": {
    "50%+": {
-    "n": 127,
+    "n": 128,
     "correct": 74,
-    "accuracy": 0.5827,
-    "rps": 0.1858,
-    "brier": 0.5434,
-    "log_loss": 0.9235,
-    "odds_accuracy": 0.5827
+    "accuracy": 0.5781,
+    "rps": 0.1885,
+    "brier": 0.5479,
+    "log_loss": 0.9305,
+    "odds_accuracy": 0.5781
    },
    "60%+": {
-    "n": 61,
+    "n": 62,
     "correct": 44,
-    "accuracy": 0.7213,
-    "rps": 0.1493,
-    "brier": 0.4232,
-    "log_loss": 0.7526,
-    "odds_accuracy": 0.7213
+    "accuracy": 0.7097,
+    "rps": 0.1555,
+    "brier": 0.4345,
+    "log_loss": 0.7699,
+    "odds_accuracy": 0.7097
    },
    "70%+": {
     "n": 24,
@@ -13533,7 +13533,7 @@
    "date": "2026-12-14",
    "home": "Gaziantep",
    "away": "Besiktas",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-14T17:00Z",
    "p_h": 0.1733,
    "p_d": 0.1927,
@@ -13563,7 +13563,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "A",
    "odds_correct": null,
@@ -13581,7 +13581,7 @@
    "date": "2026-12-14",
    "home": "Hull",
    "away": "Tottenham",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-14T20:00Z",
    "p_h": 0.1615,
    "p_d": 0.2356,
@@ -13608,15 +13608,15 @@
    "f_a_sot": 4.44,
    "f_h_rest": 9.0,
    "f_a_rest": 8.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "yaklasan",
-   "correct": null,
+   "fthg": 2.0,
+   "ftag": 0.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 0.0,
    "mk_h": 0.2015,
    "mk_d": 0.2499,
    "mk_a": 0.5486,
@@ -22599,95 +22599,95 @@
    "kickoff": "2026-12-13T14:00Z"
   },
   "E0|2026-12-14|Hull|Tottenham": {
-   "fetched_at": "2026-12-14T07:33Z",
-   "kickoff": "2026-12-14T20:00Z",
-   "home": [
-    {
-     "title": "Hull City vs Tottenham Prediction, Betting Tips, Odds & Lineups (14 Dec 2026)",
-     "source": "FootballPredictions.com",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbE8yQkNpVW5LUVB0NkVLTVotemdvY3JrSHB2YUlHOTN4UEhCRkgxcDdHVFZKZWtMQXY3Ri1sS2hSeGJvenM5TVd0N2N6bjhTSGlGck1GNmNKTEJLVzM0OWN5YTEtRUdmLURjdlhzelhFUWhYUl9zaFIxS3BsMFBHeUdUTnI5V3kyek9ldEQxcjVOMlNTMTE4MGR1UjZwb2E3RzJJdXdwa2JWMW51QkRjQ21wSEVydVhxb2FyNm55NA?oc=5",
-     "at": "2026-12-14T07:12Z",
-     "eksik": false
-    },
-    {
-     "title": "Hull City News Today: De Zerbi Praise, Gourna Role and Gelhardt Hope (14 December)",
-     "source": "The False 9",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FbHBBcG1FWmxmb04zNThRSGljeFpNSFR2bWhmbXI5MmhvN0RRMTdIaTl5b21sdGVBQ0Y4Rm5CZ2NfalA0VW9jbk1EdnJtQ2ZGYUdDVjVVUDhGdmJ6dzVpTnVqb3BycWFDOHh6a3NrZzhZbGNWc0JYeGdEczQ?oc=5",
-     "at": "2026-12-14T06:50Z",
-     "eksik": false
-    },
-    {
-     "title": "Hull City vs Tottenham Hotspur prediction: Premier League preview, team news, lineups, odds & h2h",
-     "source": "SportPesa Blog",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGlCVFc2NzFsbHc1UzFyNE10WXNtODFtZGR2aHZScTJUTEJnR01fVTZxZVR1QTdvWjQ2ZkEzYjhGU3BKRnYyZ0tjSVRlNUFBYzRpaVFSYm9JNDVlM0xfYm10Tjd2VVhwMW5veGV0bUhYSHhBeVRIZmt0NTV3VVR3LVpzVWptLUZhaXFPdjhIb2lZclZmaVhZMmZPYWUzZTdLV3pBSmdrSm1TOGY1OHhBc1hGUE5wM1hXbzNmWmpsSzVLQVh0UWxhWVJYTlJJZw?oc=5",
-     "at": "2026-12-14T06:41Z",
-     "eksik": false
-    },
-    {
-     "title": "Spurs News Today: Tel Back, Robertson Record and Unbeaten Run (14 December)",
-     "source": "The False 9",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wTEMzQWNpdFZoRmZrVWNtcWlNenNYR2syX0E2bEI5Wk1zNzdsNnR4cE5NMEo0eUtSemZ5SEV3WTVvVUtHS1pmWTA1QTZHSW5QeFRmY1Z1NExMRVQ4WXVGcE1JWEdnU0pKcVVOTWU2WWpReG9ZRVBR?oc=5",
-     "at": "2026-12-14T05:54Z",
-     "eksik": false
-    },
-    {
-     "title": "Juventus vs Monza – Match preview and team news",
-     "source": "The Football Faithful",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBajBHekJadU9PdXFvRnVpSFgzb1RWY2dVUGxXTUdweXA5S0k2UFVSSkFoYWNkQVJJVWtXOVM4V2Y5aHJHQVk5TF8ya3lQNjVsWnh1YVNlVWUxajc0T2ozNnBncTl6WHJuakl4d2VyY195cFkzbDZvNFgtLUU3WFE?oc=5",
-     "at": "2026-12-14T05:07Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "2 Premier League clubs enter race for former NPFL defender",
-     "source": "Pulse Nigeria",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkpfWG1QUktqem1lYTV6dnhMV29JakJtRFhBY0dYbHpOV2UtQW9tMmoybUZXZzRsY25ORGx1NHRPbVM1YlZyU0w2aHZMWEltWW10S2c4RHZXQVRnTjFUMHlVY3hGLWRNRWZHbDMyQk5CS1hENk5WV2QxT3FNMXNMblk0QVlHNkRDU2NheE5rU2h5RnJEbEY0Z1hBUnpCdw?oc=5",
-     "at": "2026-12-14T07:07Z",
-     "eksik": false
-    },
-    {
-     "title": "How to watch Hull vs Tottenham: TV channel and live stream for Premier League today",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0FzWk5uVHJVdVMxV0Mzb2JvU3Z3SGZaMGlocjJ4d2V6UGQxWUlyZjFSTTdMOU9iY2h4UzFiUkhXREhJOFBIMjYtTHk3bTdtNExlX0ZXQ21kdFRCSlJVME5IZUkwalZHWFR4THlLaUQzejNrUU9HNVdyM0hlcVdhRQ?oc=5",
-     "at": "2026-12-14T07:00Z",
-     "eksik": false
-    },
-    {
-     "title": "Hull City vs Tottenham Hotspur prediction: Premier League preview, team news, lineups, odds & h2h",
-     "source": "SportPesa Blog",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGlCVFc2NzFsbHc1UzFyNE10WXNtODFtZGR2aHZScTJUTEJnR01fVTZxZVR1QTdvWjQ2ZkEzYjhGU3BKRnYyZ0tjSVRlNUFBYzRpaVFSYm9JNDVlM0xfYm10Tjd2VVhwMW5veGV0bUhYSHhBeVRIZmt0NTV3VVR3LVpzVWptLUZhaXFPdjhIb2lZclZmaVhZMmZPYWUzZTdLV3pBSmdrSm1TOGY1OHhBc1hGUE5wM1hXbzNmWmpsSzVLQVh0UWxhWVJYTlJJZw?oc=5",
-     "at": "2026-12-14T06:41Z",
-     "eksik": false
-    },
-    {
-     "title": "Spurs News Today: Tel Back, Robertson Record and Unbeaten Run (14 December)",
-     "source": "The False 9",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wTEMzQWNpdFZoRmZrVWNtcWlNenNYR2syX0E2bEI5Wk1zNzdsNnR4cE5NMEo0eUtSemZ5SEV3WTVvVUtHS1pmWTA1QTZHSW5QeFRmY1Z1NExMRVQ4WXVGcE1JWEdnU0pKcVVOTWU2WWpReG9ZRVBR?oc=5",
-     "at": "2026-12-14T05:54Z",
-     "eksik": false
-    },
-    {
-     "title": "Tottenham Hotspur XI vs Hull City – Predicted lineup and team news",
-     "source": "The Football Faithful",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fNkRqMEktb0Ryc1AtbWgyaWozd3lSVjBQcGZuempxU2dYZkNvOGlvdDBzUy1pMVJpbjFBRHlKX3hldTNpTG9XVVFDTjhlR3VxbWtOZ1UzdmY3WVlRaV9vQTBNRG9BazFpS1FQZHhQSXJEdzN3?oc=5",
-     "at": "2026-12-14T05:00Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Hull City takımında bu maç öncesinde öne çıkan önemli bir eksik bulunmamaktadır."
-    },
+    "at": "2026-12-14T07:33Z",
     "away": {
      "eksikler": [],
      "ozet": "Tottenham Hotspur cephesinde de karşılaşma öncesi bildirilen önemli bir sakat veya cezalı oyuncu yer almıyor."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-14T07:33Z",
-    "hash": "427fff1c777d"
-   }
+    "hash": "427fff1c777d",
+    "home": {
+     "eksikler": [],
+     "ozet": "Hull City takımında bu maç öncesinde öne çıkan önemli bir eksik bulunmamaktadır."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-14T07:07Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkpfWG1QUktqem1lYTV6dnhMV29JakJtRFhBY0dYbHpOV2UtQW9tMmoybUZXZzRsY25ORGx1NHRPbVM1YlZyU0w2aHZMWEltWW10S2c4RHZXQVRnTjFUMHlVY3hGLWRNRWZHbDMyQk5CS1hENk5WV2QxT3FNMXNMblk0QVlHNkRDU2NheE5rU2h5RnJEbEY0Z1hBUnpCdw?oc=5",
+     "source": "Pulse Nigeria",
+     "title": "2 Premier League clubs enter race for former NPFL defender"
+    },
+    {
+     "at": "2026-12-14T07:00Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0FzWk5uVHJVdVMxV0Mzb2JvU3Z3SGZaMGlocjJ4d2V6UGQxWUlyZjFSTTdMOU9iY2h4UzFiUkhXREhJOFBIMjYtTHk3bTdtNExlX0ZXQ21kdFRCSlJVME5IZUkwalZHWFR4THlLaUQzejNrUU9HNVdyM0hlcVdhRQ?oc=5",
+     "source": "Yahoo Sports",
+     "title": "How to watch Hull vs Tottenham: TV channel and live stream for Premier League today"
+    },
+    {
+     "at": "2026-12-14T06:41Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGlCVFc2NzFsbHc1UzFyNE10WXNtODFtZGR2aHZScTJUTEJnR01fVTZxZVR1QTdvWjQ2ZkEzYjhGU3BKRnYyZ0tjSVRlNUFBYzRpaVFSYm9JNDVlM0xfYm10Tjd2VVhwMW5veGV0bUhYSHhBeVRIZmt0NTV3VVR3LVpzVWptLUZhaXFPdjhIb2lZclZmaVhZMmZPYWUzZTdLV3pBSmdrSm1TOGY1OHhBc1hGUE5wM1hXbzNmWmpsSzVLQVh0UWxhWVJYTlJJZw?oc=5",
+     "source": "SportPesa Blog",
+     "title": "Hull City vs Tottenham Hotspur prediction: Premier League preview, team news, lineups, odds & h2h"
+    },
+    {
+     "at": "2026-12-14T05:54Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wTEMzQWNpdFZoRmZrVWNtcWlNenNYR2syX0E2bEI5Wk1zNzdsNnR4cE5NMEo0eUtSemZ5SEV3WTVvVUtHS1pmWTA1QTZHSW5QeFRmY1Z1NExMRVQ4WXVGcE1JWEdnU0pKcVVOTWU2WWpReG9ZRVBR?oc=5",
+     "source": "The False 9",
+     "title": "Spurs News Today: Tel Back, Robertson Record and Unbeaten Run (14 December)"
+    },
+    {
+     "at": "2026-12-14T05:00Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fNkRqMEktb0Ryc1AtbWgyaWozd3lSVjBQcGZuempxU2dYZkNvOGlvdDBzUy1pMVJpbjFBRHlKX3hldTNpTG9XVVFDTjhlR3VxbWtOZ1UzdmY3WVlRaV9vQTBNRG9BazFpS1FQZHhQSXJEdzN3?oc=5",
+     "source": "The Football Faithful",
+     "title": "Tottenham Hotspur XI vs Hull City – Predicted lineup and team news"
+    }
+   ],
+   "fetched_at": "2026-12-14T07:33Z",
+   "home": [
+    {
+     "at": "2026-12-14T07:12Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbE8yQkNpVW5LUVB0NkVLTVotemdvY3JrSHB2YUlHOTN4UEhCRkgxcDdHVFZKZWtMQXY3Ri1sS2hSeGJvenM5TVd0N2N6bjhTSGlGck1GNmNKTEJLVzM0OWN5YTEtRUdmLURjdlhzelhFUWhYUl9zaFIxS3BsMFBHeUdUTnI5V3kyek9ldEQxcjVOMlNTMTE4MGR1UjZwb2E3RzJJdXdwa2JWMW51QkRjQ21wSEVydVhxb2FyNm55NA?oc=5",
+     "source": "FootballPredictions.com",
+     "title": "Hull City vs Tottenham Prediction, Betting Tips, Odds & Lineups (14 Dec 2026)"
+    },
+    {
+     "at": "2026-12-14T06:50Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FbHBBcG1FWmxmb04zNThRSGljeFpNSFR2bWhmbXI5MmhvN0RRMTdIaTl5b21sdGVBQ0Y4Rm5CZ2NfalA0VW9jbk1EdnJtQ2ZGYUdDVjVVUDhGdmJ6dzVpTnVqb3BycWFDOHh6a3NrZzhZbGNWc0JYeGdEczQ?oc=5",
+     "source": "The False 9",
+     "title": "Hull City News Today: De Zerbi Praise, Gourna Role and Gelhardt Hope (14 December)"
+    },
+    {
+     "at": "2026-12-14T06:41Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGlCVFc2NzFsbHc1UzFyNE10WXNtODFtZGR2aHZScTJUTEJnR01fVTZxZVR1QTdvWjQ2ZkEzYjhGU3BKRnYyZ0tjSVRlNUFBYzRpaVFSYm9JNDVlM0xfYm10Tjd2VVhwMW5veGV0bUhYSHhBeVRIZmt0NTV3VVR3LVpzVWptLUZhaXFPdjhIb2lZclZmaVhZMmZPYWUzZTdLV3pBSmdrSm1TOGY1OHhBc1hGUE5wM1hXbzNmWmpsSzVLQVh0UWxhWVJYTlJJZw?oc=5",
+     "source": "SportPesa Blog",
+     "title": "Hull City vs Tottenham Hotspur prediction: Premier League preview, team news, lineups, odds & h2h"
+    },
+    {
+     "at": "2026-12-14T05:54Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wTEMzQWNpdFZoRmZrVWNtcWlNenNYR2syX0E2bEI5Wk1zNzdsNnR4cE5NMEo0eUtSemZ5SEV3WTVvVUtHS1pmWTA1QTZHSW5QeFRmY1Z1NExMRVQ4WXVGcE1JWEdnU0pKcVVOTWU2WWpReG9ZRVBR?oc=5",
+     "source": "The False 9",
+     "title": "Spurs News Today: Tel Back, Robertson Record and Unbeaten Run (14 December)"
+    },
+    {
+     "at": "2026-12-14T05:07Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBajBHekJadU9PdXFvRnVpSFgzb1RWY2dVUGxXTUdweXA5S0k2UFVSSkFoYWNkQVJJVWtXOVM4V2Y5aHJHQVk5TF8ya3lQNjVsWnh1YVNlVWUxajc0T2ozNnBncTl6WHJuakl4d2VyY195cFkzbDZvNFgtLUU3WFE?oc=5",
+     "source": "The Football Faithful",
+     "title": "Juventus vs Monza – Match preview and team news"
+    }
+   ],
+   "kickoff": "2026-12-14T20:00Z"
   },
   "T1|2026-10-26|Besiktas|Buyuksehyr": {
    "ai": {
@@ -27490,82 +27490,6 @@
    "kickoff": "2026-12-13T13:00Z"
   },
   "T1|2026-12-14|Gaziantep|Besiktas": {
-   "fetched_at": "2026-12-14T07:33Z",
-   "kickoff": "2026-12-14T17:00Z",
-   "home": [
-    {
-     "title": "Gaziantep FK-Beşiktaş maçı hangi kanalda, saat kaçta? İşte muhtemel 11’ler",
-     "source": "Manşet Haber",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2JVTk1LUm90ZDlRUEk5aExTVy03aloyelphcXRQOHFlQklLSFlvSU11NzYtd1FpMWRwaGhaVWtQWElFeDhIdXBHVHlBMENxNlpBVHJIS0dMV0prbVU0UGpmSWxVWXFrMEhTdUZkMUF5MVpjZmtpUE1ocHFpeWxZTVhqeXJDNXk2d2ZWM0kwXzllQ2hIdHNidklMQkpmdjJSbHc?oc=5",
-     "at": "2026-12-14T06:40Z",
-     "eksik": false
-    },
-    {
-     "title": "Gaziantep FK-Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? Muhtemel 11'ler belli oldu",
-     "source": "12punto",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWdYaTBmNkM5TU5vUlFHUGlzTHZXTkNnSVhYcXpnaXp5NERTdUV1VTc4ZnVTTTN0ZlpZVnJkTVlhNTFXdUNzakE5bkJTamkzUGpTdV9yVjF1am1tUXhYVUwyeWozVzdUa3huNTJjQ1V2eWJPZzlkdWZCaGZzQ3JZWXJzTXpoUWYtQkZ6RXFPVTVwWjlsdHZCRU5Uakd6Zm9IcGR2TmtBUWwzZUJlVmhVT2dBSjZHMmRiZ0M2RUdR?oc=5",
-     "at": "2026-12-14T06:18Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş, Süper Lig'de Gaziantep FK'ye konuk olacak",
-     "source": "Anadolu Ajansı",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbTdTeG1SeDg2RHdzYWNxb3FDbUhkUWVLZHNsT0xaZzNfM2dGMk56ci13STNkQnphOGp4NnBjeUFyZFhzREhUbnZ3WkI2YXczb0QwaXJLd2lTWlpBYnFiMHpyYXNudGtGZDNBbmV0Ql9YQkI0bTJQMkNVYjlENl9ONWZsWnBNOGZDVFlOZ3Mxbw?oc=5",
-     "at": "2026-12-14T04:21Z",
-     "eksik": false
-    },
-    {
-     "title": "Vincenzo Italiano’dan ilk 11 kararı! Gaziantep FK – Beşiktaş maçı ne zaman, saat kaçta ve hangi kanalda?",
-     "source": "Sabah",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1k1RE9JbUVoMnVvdS11cWNZZ1I0MTJqNmQ5elRZRktXTUQ1RlNqUTJ6UXpKci10LVoyNWlsX2d1SXFfLUdFZldxNlNyOURmVTlNUFFXc29BRi1vQzdZa2xwVG1scGxpU3k2V0FTb1V2blgwOGRuV1V3ZFNaTi00NmJfRXRTUHBtOE11akdtaWR1emV1WFpueU1zX3l0azRMbS1LcjN3aUZoX1RsM2g0aXpFVzZWYmJQVW80TUVvYXE3TG5pazROQ1hyOGpnQWZTcmFmMGRGeEnSAdsBQVVfeXFMT1RxR0hnUWdRMlVGM3JzSXNpZElqbmstMTJrUGpzMlFjYV8tWTlmZzF0VHpfOXprdjB0dW5oeUxMR2V3OXdDRGpGTTlPNW93THp1UmpmY1N6M3FpcHhNNUJOTTNBbE9vaUl0WTdjd05vWVIzVmNyY3B1eUNuV04xMDlIanR6dzZmaHdxWlRxeXNWQW9OeDctOWhtVDlfekluZHdSQ1hSVkw1VjhjWTYxZ3EySUczQm43Z0pQbHpUYl9RYk5CcWhQcmRuQUxuTlczZEdoWktHb2lvdC00?oc=5",
-     "at": "2026-12-14T04:09Z",
-     "eksik": false
-    },
-    {
-     "title": "Gaziantep FK - Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? kadro, puan durumu ve istatistikler",
-     "source": "Amed TV",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGFkMF9VUnF4ckVkMkFxNEFrcHY4NXU0M3A5dWI1OEwxZkEtWkd6LUI4bG1sc3ZMcnhCT0ZiM1hNUmdnLWJYTktQVEVpb0RDQnN6TVU5MTktNFh0dkUwekhENGtPQTd1eTNxamVVbWI0ak00aEV0LWxvb290TjF4SmFIQm1VMG1MN2xSNGhOMjBMY1E4OFlEMW00U3FvWWE3VXRzZ0R0cDBDWG13MTN6ekpQd0F1ankzVFJDa2Q0aXlfWFVBazluSzRR?oc=5",
-     "at": "2026-12-13T23:32Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "Gaziantep FK-Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? Muhtemel 11'ler belli oldu",
-     "source": "12punto",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWdYaTBmNkM5TU5vUlFHUGlzTHZXTkNnSVhYcXpnaXp5NERTdUV1VTc4ZnVTTTN0ZlpZVnJkTVlhNTFXdUNzakE5bkJTamkzUGpTdV9yVjF1am1tUXhYVUwyeWozVzdUa3huNTJjQ1V2eWJPZzlkdWZCaGZzQ3JZWXJzTXpoUWYtQkZ6RXFPVTVwWjlsdHZCRU5Uakd6Zm9IcGR2TmtBUWwzZUJlVmhVT2dBSjZHMmRiZ0M2RUdR?oc=5",
-     "at": "2026-12-14T06:18Z",
-     "eksik": false
-    },
-    {
-     "title": "Vincenzo Italiano’dan ilk 11 kararı! Gaziantep FK – Beşiktaş maçı ne zaman, saat kaçta ve hangi kanalda?",
-     "source": "Sabah",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1k1RE9JbUVoMnVvdS11cWNZZ1I0MTJqNmQ5elRZRktXTUQ1RlNqUTJ6UXpKci10LVoyNWlsX2d1SXFfLUdFZldxNlNyOURmVTlNUFFXc29BRi1vQzdZa2xwVG1scGxpU3k2V0FTb1V2blgwOGRuV1V3ZFNaTi00NmJfRXRTUHBtOE11akdtaWR1emV1WFpueU1zX3l0azRMbS1LcjN3aUZoX1RsM2g0aXpFVzZWYmJQVW80TUVvYXE3TG5pazROQ1hyOGpnQWZTcmFmMGRGeEnSAdsBQVVfeXFMT1RxR0hnUWdRMlVGM3JzSXNpZElqbmstMTJrUGpzMlFjYV8tWTlmZzF0VHpfOXprdjB0dW5oeUxMR2V3OXdDRGpGTTlPNW93THp1UmpmY1N6M3FpcHhNNUJOTTNBbE9vaUl0WTdjd05vWVIzVmNyY3B1eUNuV04xMDlIanR6dzZmaHdxWlRxeXNWQW9OeDctOWhtVDlfekluZHdSQ1hSVkw1VjhjWTYxZ3EySUczQm43Z0pQbHpUYl9RYk5CcWhQcmRuQUxuTlczZEdoWktHb2lvdC00?oc=5",
-     "at": "2026-12-14T04:09Z",
-     "eksik": false
-    },
-    {
-     "title": "Gaziantep FK - Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? kadro, puan durumu ve istatistikler",
-     "source": "Amed TV",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGFkMF9VUnF4ckVkMkFxNEFrcHY4NXU0M3A5dWI1OEwxZkEtWkd6LUI4bG1sc3ZMcnhCT0ZiM1hNUmdnLWJYTktQVEVpb0RDQnN6TVU5MTktNFh0dkUwekhENGtPQTd1eTNxamVVbWI0ak00aEV0LWxvb290TjF4SmFIQm1VMG1MN2xSNGhOMjBMY1E4OFlEMW00U3FvWWE3VXRzZ0R0cDBDWG13MTN6ekpQd0F1ankzVFJDa2Q0aXlfWFVBazluSzRR?oc=5",
-     "at": "2026-12-13T23:32Z",
-     "eksik": false
-    },
-    {
-     "title": "Gaziantep FK- Beşiktaş maçı muhtemel ilk 11'i ve tüm detayları",
-     "source": "Referans Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGJwVjllLTFPTHZVNHMtMXllLW9mZ0pwZUlaQW9XYVpGMkg0anpzQzBNYk5ERm83bnpFR3FaZ2tpMVQzY3VnNmF1Q3ZQU2Eway1uY1NqMHY1cUZTdG9VU240TXN6RDJxNVBqNUtpbE5PR191MGd6S1NzaHZtVTRmUjVQMURTbTJabENvQ2tXamxjUkI2eG96SVBfenRiVVk?oc=5",
-     "at": "2026-12-13T15:43Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş Gaziantep'e indi: Kritik maç öncesi 4 isim kadroda yok!",
-     "source": "Gaziantep'in Habercisi",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC12SlJwbDMxSFM0QjNBNjU5dmkzUFBEXzI2UlFUSkVuWG9WX1hZczdvZTI1Y3hxWU9JXzRzQk8ycjhnazR2ZVcwelRzUVBSQkVYZWMzakxkMEhpV2xWMVpseVpFSkg3cDhuZUY4X29SR3ZnclRCcWRHLTR6MlI4dm9zb2RvM0RDaTdzcTVzR2ZuZDZoWVM0ZjF4R09taGJEcWo2UEl2N1hoejdCOUtvUnc2MXhHcXYw0gG4AUFVX3lxTE9YLXZKUnBsMzFIUzRCM0E2NTl2aTNQUERfMjZSUVRKRW5Yb1ZfWFlzN29lMjVjeHFZT0lfNHNCTzJyOGdrNHZlVzB6VHNRUFJCRVhlYzNqTGQwSGlXbFYxWmx5WkVKSDdwOG5lRjhfb1JHdmdyVEJxZEctNHoyUjh2b3NvZG8zRENpN3NxNXNHZm5kNmhZUzRmMXhHT21oYkRxajZQSXY3WGh6N0I5S29SdzYxeEdxdjA?oc=5",
-     "at": "2026-12-13T15:04Z",
-     "eksik": true
-    }
-   ],
    "ai": {
     "at": "2026-12-14T02:54Z",
     "away": {
@@ -27594,7 +27518,83 @@
      "ozet": "Gaziantep FK'da maça çıkacak eksik veya sakat oyuncularla ilgili güncel bir bilgi bulunmamaktadır."
     },
     "model": "gemini-3.5-flash-lite (aramasız)"
-   }
+   },
+   "away": [
+    {
+     "at": "2026-12-14T06:18Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWdYaTBmNkM5TU5vUlFHUGlzTHZXTkNnSVhYcXpnaXp5NERTdUV1VTc4ZnVTTTN0ZlpZVnJkTVlhNTFXdUNzakE5bkJTamkzUGpTdV9yVjF1am1tUXhYVUwyeWozVzdUa3huNTJjQ1V2eWJPZzlkdWZCaGZzQ3JZWXJzTXpoUWYtQkZ6RXFPVTVwWjlsdHZCRU5Uakd6Zm9IcGR2TmtBUWwzZUJlVmhVT2dBSjZHMmRiZ0M2RUdR?oc=5",
+     "source": "12punto",
+     "title": "Gaziantep FK-Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? Muhtemel 11'ler belli oldu"
+    },
+    {
+     "at": "2026-12-14T04:09Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1k1RE9JbUVoMnVvdS11cWNZZ1I0MTJqNmQ5elRZRktXTUQ1RlNqUTJ6UXpKci10LVoyNWlsX2d1SXFfLUdFZldxNlNyOURmVTlNUFFXc29BRi1vQzdZa2xwVG1scGxpU3k2V0FTb1V2blgwOGRuV1V3ZFNaTi00NmJfRXRTUHBtOE11akdtaWR1emV1WFpueU1zX3l0azRMbS1LcjN3aUZoX1RsM2g0aXpFVzZWYmJQVW80TUVvYXE3TG5pazROQ1hyOGpnQWZTcmFmMGRGeEnSAdsBQVVfeXFMT1RxR0hnUWdRMlVGM3JzSXNpZElqbmstMTJrUGpzMlFjYV8tWTlmZzF0VHpfOXprdjB0dW5oeUxMR2V3OXdDRGpGTTlPNW93THp1UmpmY1N6M3FpcHhNNUJOTTNBbE9vaUl0WTdjd05vWVIzVmNyY3B1eUNuV04xMDlIanR6dzZmaHdxWlRxeXNWQW9OeDctOWhtVDlfekluZHdSQ1hSVkw1VjhjWTYxZ3EySUczQm43Z0pQbHpUYl9RYk5CcWhQcmRuQUxuTlczZEdoWktHb2lvdC00?oc=5",
+     "source": "Sabah",
+     "title": "Vincenzo Italiano’dan ilk 11 kararı! Gaziantep FK – Beşiktaş maçı ne zaman, saat kaçta ve hangi kanalda?"
+    },
+    {
+     "at": "2026-12-13T23:32Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGFkMF9VUnF4ckVkMkFxNEFrcHY4NXU0M3A5dWI1OEwxZkEtWkd6LUI4bG1sc3ZMcnhCT0ZiM1hNUmdnLWJYTktQVEVpb0RDQnN6TVU5MTktNFh0dkUwekhENGtPQTd1eTNxamVVbWI0ak00aEV0LWxvb290TjF4SmFIQm1VMG1MN2xSNGhOMjBMY1E4OFlEMW00U3FvWWE3VXRzZ0R0cDBDWG13MTN6ekpQd0F1ankzVFJDa2Q0aXlfWFVBazluSzRR?oc=5",
+     "source": "Amed TV",
+     "title": "Gaziantep FK - Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? kadro, puan durumu ve istatistikler"
+    },
+    {
+     "at": "2026-12-13T15:43Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGJwVjllLTFPTHZVNHMtMXllLW9mZ0pwZUlaQW9XYVpGMkg0anpzQzBNYk5ERm83bnpFR3FaZ2tpMVQzY3VnNmF1Q3ZQU2Eway1uY1NqMHY1cUZTdG9VU240TXN6RDJxNVBqNUtpbE5PR191MGd6S1NzaHZtVTRmUjVQMURTbTJabENvQ2tXamxjUkI2eG96SVBfenRiVVk?oc=5",
+     "source": "Referans Gazetesi",
+     "title": "Gaziantep FK- Beşiktaş maçı muhtemel ilk 11'i ve tüm detayları"
+    },
+    {
+     "at": "2026-12-13T15:04Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC12SlJwbDMxSFM0QjNBNjU5dmkzUFBEXzI2UlFUSkVuWG9WX1hZczdvZTI1Y3hxWU9JXzRzQk8ycjhnazR2ZVcwelRzUVBSQkVYZWMzakxkMEhpV2xWMVpseVpFSkg3cDhuZUY4X29SR3ZnclRCcWRHLTR6MlI4dm9zb2RvM0RDaTdzcTVzR2ZuZDZoWVM0ZjF4R09taGJEcWo2UEl2N1hoejdCOUtvUnc2MXhHcXYw0gG4AUFVX3lxTE9YLXZKUnBsMzFIUzRCM0E2NTl2aTNQUERfMjZSUVRKRW5Yb1ZfWFlzN29lMjVjeHFZT0lfNHNCTzJyOGdrNHZlVzB6VHNRUFJCRVhlYzNqTGQwSGlXbFYxWmx5WkVKSDdwOG5lRjhfb1JHdmdyVEJxZEctNHoyUjh2b3NvZG8zRENpN3NxNXNHZm5kNmhZUzRmMXhHT21oYkRxajZQSXY3WGh6N0I5S29SdzYxeEdxdjA?oc=5",
+     "source": "Gaziantep'in Habercisi",
+     "title": "Beşiktaş Gaziantep'e indi: Kritik maç öncesi 4 isim kadroda yok!"
+    }
+   ],
+   "fetched_at": "2026-12-14T07:33Z",
+   "home": [
+    {
+     "at": "2026-12-14T06:40Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2JVTk1LUm90ZDlRUEk5aExTVy03aloyelphcXRQOHFlQklLSFlvSU11NzYtd1FpMWRwaGhaVWtQWElFeDhIdXBHVHlBMENxNlpBVHJIS0dMV0prbVU0UGpmSWxVWXFrMEhTdUZkMUF5MVpjZmtpUE1ocHFpeWxZTVhqeXJDNXk2d2ZWM0kwXzllQ2hIdHNidklMQkpmdjJSbHc?oc=5",
+     "source": "Manşet Haber",
+     "title": "Gaziantep FK-Beşiktaş maçı hangi kanalda, saat kaçta? İşte muhtemel 11’ler"
+    },
+    {
+     "at": "2026-12-14T06:18Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWdYaTBmNkM5TU5vUlFHUGlzTHZXTkNnSVhYcXpnaXp5NERTdUV1VTc4ZnVTTTN0ZlpZVnJkTVlhNTFXdUNzakE5bkJTamkzUGpTdV9yVjF1am1tUXhYVUwyeWozVzdUa3huNTJjQ1V2eWJPZzlkdWZCaGZzQ3JZWXJzTXpoUWYtQkZ6RXFPVTVwWjlsdHZCRU5Uakd6Zm9IcGR2TmtBUWwzZUJlVmhVT2dBSjZHMmRiZ0M2RUdR?oc=5",
+     "source": "12punto",
+     "title": "Gaziantep FK-Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? Muhtemel 11'ler belli oldu"
+    },
+    {
+     "at": "2026-12-14T04:21Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbTdTeG1SeDg2RHdzYWNxb3FDbUhkUWVLZHNsT0xaZzNfM2dGMk56ci13STNkQnphOGp4NnBjeUFyZFhzREhUbnZ3WkI2YXczb0QwaXJLd2lTWlpBYnFiMHpyYXNudGtGZDNBbmV0Ql9YQkI0bTJQMkNVYjlENl9ONWZsWnBNOGZDVFlOZ3Mxbw?oc=5",
+     "source": "Anadolu Ajansı",
+     "title": "Beşiktaş, Süper Lig'de Gaziantep FK'ye konuk olacak"
+    },
+    {
+     "at": "2026-12-14T04:09Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1k1RE9JbUVoMnVvdS11cWNZZ1I0MTJqNmQ5elRZRktXTUQ1RlNqUTJ6UXpKci10LVoyNWlsX2d1SXFfLUdFZldxNlNyOURmVTlNUFFXc29BRi1vQzdZa2xwVG1scGxpU3k2V0FTb1V2blgwOGRuV1V3ZFNaTi00NmJfRXRTUHBtOE11akdtaWR1emV1WFpueU1zX3l0azRMbS1LcjN3aUZoX1RsM2g0aXpFVzZWYmJQVW80TUVvYXE3TG5pazROQ1hyOGpnQWZTcmFmMGRGeEnSAdsBQVVfeXFMT1RxR0hnUWdRMlVGM3JzSXNpZElqbmstMTJrUGpzMlFjYV8tWTlmZzF0VHpfOXprdjB0dW5oeUxMR2V3OXdDRGpGTTlPNW93THp1UmpmY1N6M3FpcHhNNUJOTTNBbE9vaUl0WTdjd05vWVIzVmNyY3B1eUNuV04xMDlIanR6dzZmaHdxWlRxeXNWQW9OeDctOWhtVDlfekluZHdSQ1hSVkw1VjhjWTYxZ3EySUczQm43Z0pQbHpUYl9RYk5CcWhQcmRuQUxuTlczZEdoWktHb2lvdC00?oc=5",
+     "source": "Sabah",
+     "title": "Vincenzo Italiano’dan ilk 11 kararı! Gaziantep FK – Beşiktaş maçı ne zaman, saat kaçta ve hangi kanalda?"
+    },
+    {
+     "at": "2026-12-13T23:32Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGFkMF9VUnF4ckVkMkFxNEFrcHY4NXU0M3A5dWI1OEwxZkEtWkd6LUI4bG1sc3ZMcnhCT0ZiM1hNUmdnLWJYTktQVEVpb0RDQnN6TVU5MTktNFh0dkUwekhENGtPQTd1eTNxamVVbWI0ak00aEV0LWxvb290TjF4SmFIQm1VMG1MN2xSNGhOMjBMY1E4OFlEMW00U3FvWWE3VXRzZ0R0cDBDWG13MTN6ekpQd0F1ankzVFJDa2Q0aXlfWFVBazluSzRR?oc=5",
+     "source": "Amed TV",
+     "title": "Gaziantep FK - Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? kadro, puan durumu ve istatistikler"
+    }
+   ],
+   "kickoff": "2026-12-14T17:00Z"
   }
  },
  "coupon_types": {
@@ -27604,14 +27604,14 @@
  },
  "coupon_stats": {
   "dusuk": {
-   "n": 23,
+   "n": 25,
    "won": 14,
-   "net": -4.13
+   "net": -6.13
   },
   "orta": {
-   "n": 17,
+   "n": 18,
    "won": 6,
-   "net": -2.3
+   "net": -3.3
   },
   "riskli": {
    "n": 24,
@@ -27641,7 +27641,7 @@
    "id": "dusuk-202612140733",
    "type": "dusuk",
    "created_at": "2026-12-14T07:33Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 1.3,
    "prob": 0.6933,
@@ -27666,7 +27666,7 @@
      "market": "CS",
      "prob": 0.8385,
      "odds": 1.18,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -27674,7 +27674,7 @@
    "id": "dusuk-202612130726",
    "type": "dusuk",
    "created_at": "2026-12-13T07:26Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 1.53,
    "prob": 0.5844,
@@ -27710,7 +27710,7 @@
      "market": "CS",
      "prob": 0.8334,
      "odds": 1.2,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -29885,7 +29885,7 @@
    "id": "orta-202612140733",
    "type": "orta",
    "created_at": "2026-12-14T07:33Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 2.58,
    "prob": 0.388,
@@ -29910,7 +29910,7 @@
      "market": "1X2",
      "prob": 0.6029,
      "odds": 1.74,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -31362,7 +31362,7 @@
      "market": "OU",
      "prob": 0.5212,
      "odds": 1.92,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -33688,10 +33688,5 @@
    ]
   }
  ],
- "uyarilar": [
-  {
-   "kaynak": "Gemini",
-   "mesaj": "1/2 maç analiz edilemedi"
-  }
- ]
+ "uyarilar": []
 }
