@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T15:30Z",
+ "updated_at": "2026-12-20T16:30Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11,22 +11,22 @@
  },
  "stats": {
   "genel": {
-   "n": 287,
-   "correct": 144,
-   "accuracy": 0.5017,
-   "rps": 0.2098,
-   "brier": 0.6004,
-   "log_loss": 1.004,
-   "odds_accuracy": 0.5296
+   "n": 290,
+   "correct": 146,
+   "accuracy": 0.5034,
+   "rps": 0.2088,
+   "brier": 0.5987,
+   "log_loss": 1.0015,
+   "odds_accuracy": 0.531
   },
   "canli": {
-   "n": 136,
-   "correct": 74,
-   "accuracy": 0.5441,
-   "rps": 0.1974,
-   "brier": 0.5802,
-   "log_loss": 0.9734,
-   "odds_accuracy": 0.5441
+   "n": 139,
+   "correct": 76,
+   "accuracy": 0.5468,
+   "rps": 0.1957,
+   "brier": 0.577,
+   "log_loss": 0.9688,
+   "odds_accuracy": 0.5468
   },
   "lig": {
    "T1": {
@@ -39,51 +39,51 @@
     "odds_accuracy": 0.594
    },
    "E0": {
-    "n": 154,
-    "correct": 72,
-    "accuracy": 0.4675,
-    "rps": 0.2136,
-    "brier": 0.6359,
-    "log_loss": 1.0544,
-    "odds_accuracy": 0.474
+    "n": 157,
+    "correct": 74,
+    "accuracy": 0.4713,
+    "rps": 0.2118,
+    "brier": 0.632,
+    "log_loss": 1.0488,
+    "odds_accuracy": 0.4777
    }
   },
   "son_30_gun": {
-   "n": 88,
-   "correct": 45,
-   "accuracy": 0.5114,
-   "rps": 0.1978,
-   "brier": 0.6045,
-   "log_loss": 1.0057,
-   "odds_accuracy": 0.5227
+   "n": 91,
+   "correct": 47,
+   "accuracy": 0.5165,
+   "rps": 0.1952,
+   "brier": 0.5989,
+   "log_loss": 0.9977,
+   "odds_accuracy": 0.5275
   },
   "guven": {
    "50%+": {
-    "n": 136,
-    "correct": 81,
-    "accuracy": 0.5956,
-    "rps": 0.1839,
-    "brier": 0.536,
-    "log_loss": 0.9124,
-    "odds_accuracy": 0.5956
+    "n": 137,
+    "correct": 82,
+    "accuracy": 0.5985,
+    "rps": 0.1828,
+    "brier": 0.5326,
+    "log_loss": 0.9075,
+    "odds_accuracy": 0.5985
    },
    "60%+": {
-    "n": 66,
-    "correct": 47,
-    "accuracy": 0.7121,
-    "rps": 0.1516,
-    "brier": 0.4301,
-    "log_loss": 0.7607,
-    "odds_accuracy": 0.7121
+    "n": 67,
+    "correct": 48,
+    "accuracy": 0.7164,
+    "rps": 0.1497,
+    "brier": 0.4248,
+    "log_loss": 0.753,
+    "odds_accuracy": 0.7164
    },
    "70%+": {
-    "n": 27,
-    "correct": 24,
-    "accuracy": 0.8889,
-    "rps": 0.072,
-    "brier": 0.2151,
-    "log_loss": 0.4463,
-    "odds_accuracy": 0.8889
+    "n": 28,
+    "correct": 25,
+    "accuracy": 0.8929,
+    "rps": 0.0704,
+    "brier": 0.21,
+    "log_loss": 0.4392,
+    "odds_accuracy": 0.8929
    }
   }
  },
@@ -14232,15 +14232,15 @@
    "f_a_sot": 3.05,
    "f_h_rest": 7.0,
    "f_a_rest": 8.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 4.0,
+   "ftag": 0.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.7543,
    "mk_d": 0.1581,
    "mk_a": 0.0875,
@@ -14280,15 +14280,15 @@
    "f_a_sot": 4.35,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2.0,
+   "ftag": 1.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.4286,
    "mk_d": 0.2906,
    "mk_a": 0.2808,
@@ -14328,15 +14328,15 @@
    "f_a_sot": 3.79,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2.0,
+   "ftag": 2.0,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.3962,
    "mk_d": 0.291,
    "mk_a": 0.3129,
@@ -14349,7 +14349,7 @@
    "date": "2026-12-20",
    "home": "Besiktas",
    "away": "Rizespor",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-20T16:00Z",
    "p_h": 0.7632,
    "p_d": 0.1509,
@@ -14379,7 +14379,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "H",
    "odds_correct": null,
@@ -14397,7 +14397,7 @@
    "date": "2026-12-20",
    "home": "Arsenal",
    "away": "Man United",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-20T16:30Z",
    "p_h": 0.6884,
    "p_d": 0.1928,
@@ -14427,7 +14427,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "H",
    "odds_correct": null,
@@ -14447,20 +14447,20 @@
    "away": "Kocaelispor",
    "season": "2627",
    "kickoff": "2026-12-21T17:00Z",
-   "p_h": 0.6772,
-   "p_d": 0.2008,
-   "p_a": 0.122,
+   "p_h": 0.669,
+   "p_d": 0.2037,
+   "p_a": 0.1273,
    "pick": "H",
-   "odds_h": 1.43,
+   "odds_h": 1.44,
    "odds_d": 4.49,
-   "odds_a": 6.13,
+   "odds_a": 5.89,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-20T15:30Z",
-   "p_o25": 0.6204,
-   "p_kg": 0.5678,
-   "odds_o25": 1.58,
-   "odds_u25": 2.24,
-   "odds_src": "canli",
+   "predicted_at": "2026-12-20T16:30Z",
+   "p_o25": 0.629,
+   "p_kg": 0.5775,
+   "odds_o25": 1.56,
+   "odds_u25": 2.29,
+   "odds_src": "fikstur",
    "data_through": "2026-12-14",
    "features": "f3-12lig",
    "f_elo": 238.0,
@@ -14481,9 +14481,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.664,
-   "mk_d": 0.197,
-   "mk_a": 0.139,
+   "mk_h": 0.6585,
+   "mk_d": 0.1965,
+   "mk_a": 0.1449,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -14495,20 +14495,20 @@
    "away": "Aston Villa",
    "season": "2627",
    "kickoff": "2026-12-21T20:00Z",
-   "p_h": 0.4753,
-   "p_d": 0.2731,
-   "p_a": 0.2516,
+   "p_h": 0.4873,
+   "p_d": 0.2699,
+   "p_a": 0.2428,
    "pick": "H",
-   "odds_h": 2.03,
+   "odds_h": 1.97,
    "odds_d": 3.78,
-   "odds_a": 3.35,
+   "odds_a": 3.4,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-20T15:30Z",
-   "p_o25": 0.6387,
-   "p_kg": 0.658,
-   "odds_o25": 1.5,
-   "odds_u25": 2.58,
-   "odds_src": "canli",
+   "predicted_at": "2026-12-20T16:30Z",
+   "p_o25": 0.6132,
+   "p_kg": 0.6294,
+   "odds_o25": 1.53,
+   "odds_u25": 2.38,
+   "odds_src": "fikstur",
    "data_through": "2026-12-14",
    "features": "f3-12lig",
    "f_elo": 6.0,
@@ -14529,9 +14529,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.4721,
-   "mk_d": 0.2472,
-   "mk_a": 0.2807,
+   "mk_h": 0.4831,
+   "mk_d": 0.2439,
+   "mk_a": 0.273,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -24074,95 +24074,95 @@
    "kickoff": "2026-12-19T15:00Z"
   },
   "E0|2026-12-20|Arsenal|Man United": {
-   "fetched_at": "2026-12-20T15:30Z",
-   "kickoff": "2026-12-20T16:30Z",
-   "home": [
-    {
-     "title": "Arsenal XI vs Man Utd: Starting lineup and confirmed team news",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWFSVHVEOGhQTUFKYW9uQXBpRE1VNjRaTDMtT0hndzJoMkxXelRGZmI3ellYd2NyaHRSdTRRLW9qUFhMRVFocjVpTXdrc1lvRUhaYXEwTlhIUUYzLUZTQll5V0lyR1pFLTkyVUFEbWpNZWUyNjJpNXJHOExvMVUyMUZGQWdQMjVIUlVWSmdxX3gwTTg3cHg3bE9CTzA1VnlaOEswa2lvWEZaMFVia2N4dG5SNDRiLTZVQVJTMzd4UjNUcUZOSm13REVveE5LSzhsYktRY05RTWJlc0NnUDNkSGlNQW1IY05BSGdleg?oc=5",
-     "at": "2026-12-20T15:22Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal v Manchester United confirmed lineups and team news",
-     "source": "news.bet365.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnlvdkFhUW0wTmxKQWlRS3cxR0JuQ1VvN0FiTTRJSTRKREg5R0c0eGh6WktaZENRczBIWWlBQ3dzSEttMjc0eC1DSDN0UGpzbzJDQmdJTmIyVlZScG9YQVh2cVlKSFN6TG1jak8wUFNPZW1lUjg5R05JNjFUOW5mLUxFdUhMUHFQNHNtRU81bXJsUFliUGNhTDZMbmREMHBrNXdndFh3VjV1N3I0TC1xLWNQTU9ob0ox?oc=5",
-     "at": "2026-12-20T15:20Z",
-     "eksik": false
-    },
-    {
-     "title": "🚨 Arsenal and Man Utd name starting XIs for Premier League showdown",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzM3YldRNmdvcC16SXRuaEhWVno3TzYtX2JYMlhJeVJLS0ZhSFJybkpxN1U4cEQxV01saDlvTXVIMzN0YWJ6Wnkwdi14X01lQVEzNTZYRC1FQlpCeVhwMmNtZklXXzlCbTRZRmVBMDhVS1VGT21Gam93R2dtQVRhQmhvdjRmbkprbmxORmZB?oc=5",
-     "at": "2026-12-20T15:20Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal vs Manchester United: Confirmed Lineups for Dec. 20",
-     "source": "Last Word On Sports",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORU1Qc0ltZjJ6T0xoY19EUU9jTnJmT1RlYkdTTHJHTFcyMklxNXJnSHVXbzhmb0szMm8xLU9IY08yRWhtRC1pWWNCcE5OOWJ2RjFsZlctVTFrSXJac2hqN0hMSndnZWlLaVVFclRxd2k2M0NvMnRLazRYZWpoZnlUV0xlcy1XYk43cHFhZ09PU05kRVMyLW9lcW5DU0g?oc=5",
-     "at": "2026-12-20T14:45Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal vs. Manchester United Lineups and Confirmed Team News",
-     "source": "Athlon Sports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0lWckk1UGtGZUZqSDdrdldrOTFjaWZBcUw4Z0NObnFac0tKYTAxV1hnVjhXUkZDX3hnbHNwZGthdWJmVkd3OVVxaFotWktmaUZ3cjloYXZnUEF0amVodFNWeklOazlaN1ZDNmVxT0MtajFBQmVJWnRUUTE3WmNwSWpiUk9HY21wQlhSS2U2VjlxY1BFNlJ3?oc=5",
-     "at": "2026-12-20T14:33Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "Arsenal XI vs Man Utd: Starting lineup and confirmed team news",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWFSVHVEOGhQTUFKYW9uQXBpRE1VNjRaTDMtT0hndzJoMkxXelRGZmI3ellYd2NyaHRSdTRRLW9qUFhMRVFocjVpTXdrc1lvRUhaYXEwTlhIUUYzLUZTQll5V0lyR1pFLTkyVUFEbWpNZWUyNjJpNXJHOExvMVUyMUZGQWdQMjVIUlVWSmdxX3gwTTg3cHg3bE9CTzA1VnlaOEswa2lvWEZaMFVia2N4dG5SNDRiLTZVQVJTMzd4UjNUcUZOSm13REVveE5LSzhsYktRY05RTWJlc0NnUDNkSGlNQW1IY05BSGdleg?oc=5",
-     "at": "2026-12-20T15:22Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal v Manchester United confirmed lineups and team news",
-     "source": "news.bet365.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnlvdkFhUW0wTmxKQWlRS3cxR0JuQ1VvN0FiTTRJSTRKREg5R0c0eGh6WktaZENRczBIWWlBQ3dzSEttMjc0eC1DSDN0UGpzbzJDQmdJTmIyVlZScG9YQVh2cVlKSFN6TG1jak8wUFNPZW1lUjg5R05JNjFUOW5mLUxFdUhMUHFQNHNtRU81bXJsUFliUGNhTDZMbmREMHBrNXdndFh3VjV1N3I0TC1xLWNQTU9ob0ox?oc=5",
-     "at": "2026-12-20T15:20Z",
-     "eksik": false
-    },
-    {
-     "title": "Rashford set to return to Manchester United team at Arsenal",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2oyUG44cmVEMFhVcUV1Rml3ZHR5d05mblJLa2VMbFlWTG5fWjhabDRuQWEwU3otVm1TVkI4RW1wZVBqaDQ3ZDNyMkExS204UDhtb1l2VVhWVHgwMGUtdHFsYS1hOTBUQkV4RnZlM2JVUXFramhTdEhoa2tEY2V0WUlRTXBwYlQ3aHJDRWc1cUpIUEVoRlVOaw?oc=5",
-     "at": "2026-12-20T14:46Z",
-     "eksik": false
-    },
-    {
-     "title": "Arsenal vs Manchester United: Confirmed Lineups for Dec. 20",
-     "source": "Last Word On Sports",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORU1Qc0ltZjJ6T0xoY19EUU9jTnJmT1RlYkdTTHJHTFcyMklxNXJnSHVXbzhmb0szMm8xLU9IY08yRWhtRC1pWWNCcE5OOWJ2RjFsZlctVTFrSXJac2hqN0hMSndnZWlLaVVFclRxd2k2M0NvMnRLazRYZWpoZnlUV0xlcy1XYk43cHFhZ09PU05kRVMyLW9lcW5DU0g?oc=5",
-     "at": "2026-12-20T14:45Z",
-     "eksik": false
-    },
-    {
-     "title": "Marcus Rashford 'returns for Man United' as Mauricio Pochettino makes Arsenal changes",
-     "source": "Manchester Evening News",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGp1amZ4bC0tRFA1dEg0R3FWNWxMVUdXSjNkMnViNDZwam9MUklha2EyZ1Vrd2Z6Ykk1d1NiUVJaaU5mZmVUeGlOajhMUW1vUUpLeDduNTRpMEdMdkYtN1VVVVpzYVN4YlJ2UUZLRkJJVGsyR042UllPLVdQVmd0WGlqejFPbEhTelYwTlNhOTY1RVh0T0VFNGJ0X3AwWU9UeEVpWnVQRXJxVDhwa1QtYzRJeGxJckVBMkpz0gHAAUFVX3lxTE1wZGhGUzZHdVR3LUxHd3ZKUUtaM1NENUF0YzZIdWdvZ2lUQnFRTmNQU0ZEazJGRy1MU1R3WnlYVjRxMUg0dTkxRjQ5ZFJlWHpPZm5XakhlTHNwc2d4OXQxaHh5WmdwVk9MWHRGeW9FdE16RlFSblVoUXpNcXhWN2FWQzJJSWF5WV9RbGtHSXdhaENoTVExMVoyNzJsZGJnbmV6ZUpndU9malp1V1MzdEVXejNzMUVMVm51b0RBVXJpbw?oc=5",
-     "at": "2026-12-20T14:44Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Arsenal'in kadro durumuyla ilgili güncel ve resmi bir eksik raporu bulunmamaktadır."
-    },
+    "at": "2026-12-20T15:30Z",
     "away": {
      "eksikler": [],
      "ozet": "Manchester United cephesinde maç öncesi bildirilen önemli bir eksik bulunmamaktadır."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-20T15:30Z",
-    "hash": "1e6b4012670c"
-   }
+    "hash": "1e6b4012670c",
+    "home": {
+     "eksikler": [],
+     "ozet": "Arsenal'in kadro durumuyla ilgili güncel ve resmi bir eksik raporu bulunmamaktadır."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-20T15:22Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWFSVHVEOGhQTUFKYW9uQXBpRE1VNjRaTDMtT0hndzJoMkxXelRGZmI3ellYd2NyaHRSdTRRLW9qUFhMRVFocjVpTXdrc1lvRUhaYXEwTlhIUUYzLUZTQll5V0lyR1pFLTkyVUFEbWpNZWUyNjJpNXJHOExvMVUyMUZGQWdQMjVIUlVWSmdxX3gwTTg3cHg3bE9CTzA1VnlaOEswa2lvWEZaMFVia2N4dG5SNDRiLTZVQVJTMzd4UjNUcUZOSm13REVveE5LSzhsYktRY05RTWJlc0NnUDNkSGlNQW1IY05BSGdleg?oc=5",
+     "source": "London Evening Standard",
+     "title": "Arsenal XI vs Man Utd: Starting lineup and confirmed team news"
+    },
+    {
+     "at": "2026-12-20T15:20Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnlvdkFhUW0wTmxKQWlRS3cxR0JuQ1VvN0FiTTRJSTRKREg5R0c0eGh6WktaZENRczBIWWlBQ3dzSEttMjc0eC1DSDN0UGpzbzJDQmdJTmIyVlZScG9YQVh2cVlKSFN6TG1jak8wUFNPZW1lUjg5R05JNjFUOW5mLUxFdUhMUHFQNHNtRU81bXJsUFliUGNhTDZMbmREMHBrNXdndFh3VjV1N3I0TC1xLWNQTU9ob0ox?oc=5",
+     "source": "news.bet365.com",
+     "title": "Arsenal v Manchester United confirmed lineups and team news"
+    },
+    {
+     "at": "2026-12-20T14:46Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2oyUG44cmVEMFhVcUV1Rml3ZHR5d05mblJLa2VMbFlWTG5fWjhabDRuQWEwU3otVm1TVkI4RW1wZVBqaDQ3ZDNyMkExS204UDhtb1l2VVhWVHgwMGUtdHFsYS1hOTBUQkV4RnZlM2JVUXFramhTdEhoa2tEY2V0WUlRTXBwYlQ3aHJDRWc1cUpIUEVoRlVOaw?oc=5",
+     "source": "Yahoo Sports",
+     "title": "Rashford set to return to Manchester United team at Arsenal"
+    },
+    {
+     "at": "2026-12-20T14:45Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORU1Qc0ltZjJ6T0xoY19EUU9jTnJmT1RlYkdTTHJHTFcyMklxNXJnSHVXbzhmb0szMm8xLU9IY08yRWhtRC1pWWNCcE5OOWJ2RjFsZlctVTFrSXJac2hqN0hMSndnZWlLaVVFclRxd2k2M0NvMnRLazRYZWpoZnlUV0xlcy1XYk43cHFhZ09PU05kRVMyLW9lcW5DU0g?oc=5",
+     "source": "Last Word On Sports",
+     "title": "Arsenal vs Manchester United: Confirmed Lineups for Dec. 20"
+    },
+    {
+     "at": "2026-12-20T14:44Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGp1amZ4bC0tRFA1dEg0R3FWNWxMVUdXSjNkMnViNDZwam9MUklha2EyZ1Vrd2Z6Ykk1d1NiUVJaaU5mZmVUeGlOajhMUW1vUUpLeDduNTRpMEdMdkYtN1VVVVpzYVN4YlJ2UUZLRkJJVGsyR042UllPLVdQVmd0WGlqejFPbEhTelYwTlNhOTY1RVh0T0VFNGJ0X3AwWU9UeEVpWnVQRXJxVDhwa1QtYzRJeGxJckVBMkpz0gHAAUFVX3lxTE1wZGhGUzZHdVR3LUxHd3ZKUUtaM1NENUF0YzZIdWdvZ2lUQnFRTmNQU0ZEazJGRy1MU1R3WnlYVjRxMUg0dTkxRjQ5ZFJlWHpPZm5XakhlTHNwc2d4OXQxaHh5WmdwVk9MWHRGeW9FdE16RlFSblVoUXpNcXhWN2FWQzJJSWF5WV9RbGtHSXdhaENoTVExMVoyNzJsZGJnbmV6ZUpndU9malp1V1MzdEVXejNzMUVMVm51b0RBVXJpbw?oc=5",
+     "source": "Manchester Evening News",
+     "title": "Marcus Rashford 'returns for Man United' as Mauricio Pochettino makes Arsenal changes"
+    }
+   ],
+   "fetched_at": "2026-12-20T15:30Z",
+   "home": [
+    {
+     "at": "2026-12-20T15:22Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWFSVHVEOGhQTUFKYW9uQXBpRE1VNjRaTDMtT0hndzJoMkxXelRGZmI3ellYd2NyaHRSdTRRLW9qUFhMRVFocjVpTXdrc1lvRUhaYXEwTlhIUUYzLUZTQll5V0lyR1pFLTkyVUFEbWpNZWUyNjJpNXJHOExvMVUyMUZGQWdQMjVIUlVWSmdxX3gwTTg3cHg3bE9CTzA1VnlaOEswa2lvWEZaMFVia2N4dG5SNDRiLTZVQVJTMzd4UjNUcUZOSm13REVveE5LSzhsYktRY05RTWJlc0NnUDNkSGlNQW1IY05BSGdleg?oc=5",
+     "source": "London Evening Standard",
+     "title": "Arsenal XI vs Man Utd: Starting lineup and confirmed team news"
+    },
+    {
+     "at": "2026-12-20T15:20Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnlvdkFhUW0wTmxKQWlRS3cxR0JuQ1VvN0FiTTRJSTRKREg5R0c0eGh6WktaZENRczBIWWlBQ3dzSEttMjc0eC1DSDN0UGpzbzJDQmdJTmIyVlZScG9YQVh2cVlKSFN6TG1jak8wUFNPZW1lUjg5R05JNjFUOW5mLUxFdUhMUHFQNHNtRU81bXJsUFliUGNhTDZMbmREMHBrNXdndFh3VjV1N3I0TC1xLWNQTU9ob0ox?oc=5",
+     "source": "news.bet365.com",
+     "title": "Arsenal v Manchester United confirmed lineups and team news"
+    },
+    {
+     "at": "2026-12-20T15:20Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzM3YldRNmdvcC16SXRuaEhWVno3TzYtX2JYMlhJeVJLS0ZhSFJybkpxN1U4cEQxV01saDlvTXVIMzN0YWJ6Wnkwdi14X01lQVEzNTZYRC1FQlpCeVhwMmNtZklXXzlCbTRZRmVBMDhVS1VGT21Gam93R2dtQVRhQmhvdjRmbkprbmxORmZB?oc=5",
+     "source": "Yahoo Sports",
+     "title": "🚨 Arsenal and Man Utd name starting XIs for Premier League showdown"
+    },
+    {
+     "at": "2026-12-20T14:45Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORU1Qc0ltZjJ6T0xoY19EUU9jTnJmT1RlYkdTTHJHTFcyMklxNXJnSHVXbzhmb0szMm8xLU9IY08yRWhtRC1pWWNCcE5OOWJ2RjFsZlctVTFrSXJac2hqN0hMSndnZWlLaVVFclRxd2k2M0NvMnRLazRYZWpoZnlUV0xlcy1XYk43cHFhZ09PU05kRVMyLW9lcW5DU0g?oc=5",
+     "source": "Last Word On Sports",
+     "title": "Arsenal vs Manchester United: Confirmed Lineups for Dec. 20"
+    },
+    {
+     "at": "2026-12-20T14:33Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0lWckk1UGtGZUZqSDdrdldrOTFjaWZBcUw4Z0NObnFac0tKYTAxV1hnVjhXUkZDX3hnbHNwZGthdWJmVkd3OVVxaFotWktmaUZ3cjloYXZnUEF0amVodFNWeklOazlaN1ZDNmVxT0MtajFBQmVJWnRUUTE3WmNwSWpiUk9HY21wQlhSS2U2VjlxY1BFNlJ3?oc=5",
+     "source": "Athlon Sports",
+     "title": "Arsenal vs. Manchester United Lineups and Confirmed Team News"
+    }
+   ],
+   "kickoff": "2026-12-20T16:30Z"
   },
   "E0|2026-12-20|Brighton|Ipswich": {
    "ai": {
@@ -24438,14 +24438,14 @@
    "kickoff": "2026-12-20T14:00Z"
   },
   "E0|2026-12-21|Chelsea|Aston Villa": {
-   "fetched_at": "2026-12-20T15:30Z",
+   "fetched_at": "2026-12-20T16:30Z",
    "kickoff": "2026-12-21T20:00Z",
    "home": [
     {
      "title": "When Emmanuel Emegha Is Expected To Return As Chelsea Injury Timeline Revealed",
-     "source": "roundtable.io",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORVlkSkpPT21VOURrVnJrT2lqRDdMTnRaazk5MldKZmdwaVd4U0wwZkMzR0UtbXBoMzk3NktXaDBqb3pTcHF4bGNLanpHTWhXQjlYajRvRWlfcjVlMkYzUjdZcWtldzZjTEVVTkdQeDh6elV5YjViUERsWWY5V2laZE02VUJrRDVFX1V1Qm8xTUYxWmd5dXRZZjN0SDNtSmszUHFQdEtrb18yQlJGaTJMdjkySW9tLV9wSnJoMDdUUzRtdzRJcTBEYXhqRzVXN1VqMU4xWENOcUlTUQ?oc=5",
-     "at": "2026-12-20T15:14Z",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGJCMUgxdklMaWhYTk5neWFpNWdSN3NMSE1YS1FUdkJtaG9LU0RjbWl4ZkVmcG1SOEw1ekdlNjJSUnlZbnJnaDN1aEgwMl8wZUFmLXk3Zm9tTWVEODJiREJJMV92SEctQWNmTW5sYmhIZGNHeVlDQnFYN25reVFaYWtsN1Bhd2d0dFFVYTFDWWh6OV9oeVdWanJ0NA?oc=5",
+     "at": "2026-12-20T14:35Z",
      "eksik": true
     },
     {
@@ -24470,62 +24470,26 @@
      "eksik": false
     },
     {
-     "title": "Chelsea vs Aston Villa Preview, prediction, injury news & lineups | Premier League 2026-27",
-     "source": "Khel Now",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
-     "at": "2026-12-20T10:55Z",
-     "eksik": true
+     "title": "Danny Welbeck: Alonso says “he will give it” as Emegha is out",
+     "source": "Read Chelsea",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2l3d2c3OEtMb2tNbzFzSXJ5OWs3dEoteHdETDVqUU5OenUtYUVrMEhNd1Q1eU9qNVZIRWJ3UENmeW9PaWw1NzRWWGVBeFRXV1pkNUFINHlraWt6X0kyZUkzOXpLMHhWTUxGWUprbFVyWnZIRXAzWDFUU091X1Rqd28tZEdpX0hlUXZ6azAxVzdmZVFtYnlzQURVb3VLNmVpejZLajlFMHc2c2VlMGY0?oc=5",
+     "at": "2026-12-20T11:07Z",
+     "eksik": false
     }
    ],
-   "away": [
-    {
-     "title": "Chelsea vs Aston Villa predictions: 7-2 Bet Builder tip, team news and odds",
-     "source": "Racing Post",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaEduTV9ZY3FndlRGdFpDRTNfTnJvYm1pcmZSQ1NQQmZ4WWJwUW5vREV4ZEF5VVVkNy1wTU5iQlJ2ZS1EdDJBclpiSmJCUl9UNlFESkVtUU95aHgwcmZfVHRmaEpQMTBHQzhkTG9FeXZCV0RvY25JdHpHSWktcC1YVjBiSU02bW11cW12ajR0OUF3T0JCWlhMeFM1b2NJSmRCeE9hT2RXZkd3TGd3RFA5S0Mwd0ZiX2FkSTVKNDlQWVJTNlhzWmhpdkh1QVlES2dieFpfdThGOWgxWlhYMC1sdFRzZi0?oc=5",
-     "at": "2026-12-20T14:31Z",
-     "eksik": false
-    },
-    {
-     "title": "Chelsea vs Aston Villa prediction: Strike duo can net in high-scoring Stamford Bridge draw",
-     "source": "Football365",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOckx5SUlud1NSdWV5Ym9ZdzBIYmQ3QmFMX3A5RTUzOVJldm00VWNVNS1pWjVHOTZ6R3hhbFFXXzhSSTFMNzc1bXdpeVhLRWw4a1F0X1U0OERQYzlpcnV0M2hSaWxtUXVfaEgyOU9CajRLelBpWVB4OHNsd19vZzl0akpZZUZna1Nic1N3WmtnZDJ1S01uOHhRYzZpVTBIY2lQSWs0LTBISG1ha2YwUEVBZ1k5cXJYeDgtMW9KN0Q4Uzdha0c2RGticVZSNA?oc=5",
-     "at": "2026-12-20T14:10Z",
-     "eksik": false
-    },
-    {
-     "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
-     "source": "Football London",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORHNOVS05YU5PNzk3X0ZnRXZ4Mk9BcmxidzRoVkhhRWpTN1UwYURuQ1F6b2tIVWh5Nk5hZXExN3dsQWVreWs4U2hRcVdaZWRWWHROZHhDQTl3a1F4SXZPQzM1ODZkNmp3eHhKak9IcWE4V3ZTeXNJckoxMTU1VUN6emdiakY1VVhIQ0FtSXBzdk5iQdIBlwFBVV95cUxOZ1JJZjQxZVV6ZVcyYzBtaHY4M2NkblQ3NE1DTEpLMG95LURQUUJybVdwbjhicmNvTkZEZVlZQ3AxSW5vTEdBOFM2ajMxNVloR00ySXNXbE1CUDRoX09oMGkza181RnVweUpxamxud2U4MzlmaUctSXE1RWxmUmtfaFluOEdqYlBsZVBlNVlaUlhtVDF3SzM0?oc=5",
-     "at": "2026-12-20T12:09Z",
-     "eksik": false
-    },
-    {
-     "title": "Galatasaray - Aston Villa 1-0",
-     "source": "Soccerway",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZWExqSHJ0SlBHWHNiamMzRVJ6cVNOT3B0a1VyS0hBMjB4ZFRlQjBzdlEyTHBMSnotX1JPNlZyeFY1ZHVVU3FDeWRhaGRzU25DME53aU9ZRTl6akY1XzQ2WE5rUkpKVXZWLWVpMmNoT1dSMzJWaVNhdGotM0RReWc?oc=5",
-     "at": "2026-12-20T11:10Z",
-     "eksik": false
-    },
-    {
-     "title": "Chelsea vs Aston Villa Preview, prediction, injury news & lineups | Premier League 2026-27",
-     "source": "Khel Now",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
-     "at": "2026-12-20T10:55Z",
-     "eksik": true
-    }
-   ],
+   "away": [],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Chelsea'de bu maç öncesinde resmi olarak duyurulan önemli bir eksik bulunmamaktadır."
+     "ozet": "Bugünkü verilere göre Chelsea takımında maça çıkamayacak veya durumu belirsiz resmi bir eksik bulunmamaktadır."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Aston Villa'da bu maç öncesinde bildirilen güncel bir sakat veya cezalı oyuncu yer almamaktadır."
+     "ozet": "Aston Villa cephesinde bu maç öncesi rapor edilen önemli bir eksik bulunmuyor."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-20T15:30Z",
-    "hash": "988ad4a6d5a8"
+    "at": "2026-12-20T16:30Z",
+    "hash": "d7d6e88d6a9c"
    }
   },
   "T1|2026-10-26|Besiktas|Buyuksehyr": {
@@ -29907,95 +29871,95 @@
    "kickoff": "2026-12-19T10:30Z"
   },
   "T1|2026-12-20|Besiktas|Rizespor": {
-   "fetched_at": "2026-12-20T15:30Z",
-   "kickoff": "2026-12-20T16:00Z",
-   "home": [
-    {
-     "title": "Rizespor'da sürpriz karar! Beşiktaş - Rizespor maçının ilk 11'leri belli oldu",
-     "source": "Türkinform",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRGxETDB3a3VwdEZmcEJOZXlDRmlTQkhjOG1YaE5BR282ZHlxaDB5eUVvQ0NGbWtsNEdCamZIbUZZVlNUUU9oU1ItSmFWN3FpcE9VT3FDSkhPcnpnaDN4VmhvdFdnaW5fWUtaMVEzZTB2NElyUVdUQ2tjNWtRdE1JRHc2bmozbDhaUzdQUjBIem9SOWlVb1JwNkY1ZGlSREk?oc=5",
-     "at": "2026-12-20T15:22Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş - Çaykur Rizespor maçının ilk 11’leri açıklandı! Vlahovic ilk 11’de, Oh kadroda mı?",
-     "source": "Şok Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0lxLUhtdzdkUEc0Y1U0bGNQQnB5UGFSUzloaVQ4WlFWX1VVVVkwTVotNlBuWW1YemFvYkVOYWRYOE9RNW8zZ3lPSzl1MnpVYzluMHBBMTF5ejJwMTR5aDRoa1Y5V3Fmcmk4WG1BNGJEM2V2Y2paMmVmdVJhb3lHUmh1cEV0UVB4cmFTcDJIdndMOExqUEQtdTk5X2NUWG9kWXFNUUo1MFdrY1JJaENCNklWVl9mbThlZDE2MUc0UGUtTloxd2N3?oc=5",
-     "at": "2026-12-20T15:20Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş-Rizespor maçı hangi kanalda, saat kaçta? İlk 11'ler belli oldu",
-     "source": "İstanbul Ticaret Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMERNZG54V3VONFVtNVZOOEh6dUtIYjJrS2FUeXl1aGxfQXZ2S3pTV2tINW9NXzluWHJrZ2JYYm5LRk5waWlOcXQ5OHUzOHI2bC1mNmo1YmZoV3U4R1M2Q28za0FBYmxPMHhQLUpHYWN0am9VN1d1c0RDSDBZZEpyUklkbzZ5cURqeGYyZXhuTndMS3lFaTJMd2FzaS1ETlcyWWRxMWl5bw?oc=5",
-     "at": "2026-12-20T15:18Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş-Çaykur Rizespor ilk 11'leri belli oldu! İşte maç kadroları",
-     "source": "Nirvana Haber",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVF1enpGT1Z2clN0bnR0djZYS0ZtLUFPVlZERksxb2lqUmk3TEpudHhWY29MaHBiWTJRYWJ0UDd1Zm9waHZvWXlhODhaa0VaU0t2OHhJRzNCUGNGbzFRM081a0pvZGVNNjBUaWNvUmhKSXlxaWxvNjhOUkM2MFpwRFA0N2k3RDdWMEFWMG8wbTY2Ym9jWmRmZm1lanpMQQ?oc=5",
-     "at": "2026-12-20T15:10Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş Rizespor maçının ilk 11'leri açıklandı! İşte kadrolar",
-     "source": "Afyon Ana Haber",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWThHbFg5WWxmY0Vwal9KUEpiSFFMSmFaaGJaakt0TE80UEdGdW42aFdmeHNMOTR0SFgzdEl5T3N1emxKYjJnWmhERF9qRDgtVV9Rb1k2NXRHNXJEQ0p6bXFYMW00QUJvcXdCeU15enF5THF1SHlYakhiZ2RFLXhxQWNMdXNyU1hmcEhpek14QjVBcHctXzNYcW5vclJ3eXZBRnNJV0xXVi0?oc=5",
-     "at": "2026-12-20T15:10Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "Rizespor'da sürpriz karar! Beşiktaş - Rizespor maçının ilk 11'leri belli oldu",
-     "source": "Türkinform",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRGxETDB3a3VwdEZmcEJOZXlDRmlTQkhjOG1YaE5BR282ZHlxaDB5eUVvQ0NGbWtsNEdCamZIbUZZVlNUUU9oU1ItSmFWN3FpcE9VT3FDSkhPcnpnaDN4VmhvdFdnaW5fWUtaMVEzZTB2NElyUVdUQ2tjNWtRdE1JRHc2bmozbDhaUzdQUjBIem9SOWlVb1JwNkY1ZGlSREk?oc=5",
-     "at": "2026-12-20T15:22Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş - Çaykur Rizespor maçının ilk 11’leri açıklandı! Vlahovic ilk 11’de, Oh kadroda mı?",
-     "source": "Şok Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0lxLUhtdzdkUEc0Y1U0bGNQQnB5UGFSUzloaVQ4WlFWX1VVVVkwTVotNlBuWW1YemFvYkVOYWRYOE9RNW8zZ3lPSzl1MnpVYzluMHBBMTF5ejJwMTR5aDRoa1Y5V3Fmcmk4WG1BNGJEM2V2Y2paMmVmdVJhb3lHUmh1cEV0UVB4cmFTcDJIdndMOExqUEQtdTk5X2NUWG9kWXFNUUo1MFdrY1JJaENCNklWVl9mbThlZDE2MUc0UGUtTloxd2N3?oc=5",
-     "at": "2026-12-20T15:20Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş-Rizespor maçı hangi kanalda, saat kaçta? İlk 11'ler belli oldu",
-     "source": "İstanbul Ticaret Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMERNZG54V3VONFVtNVZOOEh6dUtIYjJrS2FUeXl1aGxfQXZ2S3pTV2tINW9NXzluWHJrZ2JYYm5LRk5waWlOcXQ5OHUzOHI2bC1mNmo1YmZoV3U4R1M2Q28za0FBYmxPMHhQLUpHYWN0am9VN1d1c0RDSDBZZEpyUklkbzZ5cURqeGYyZXhuTndMS3lFaTJMd2FzaS1ETlcyWWRxMWl5bw?oc=5",
-     "at": "2026-12-20T15:18Z",
-     "eksik": false
-    },
-    {
-     "title": "CANLI | Beşiktaş-Çaykur Rizespor maçı!",
-     "source": "Yeni Asır",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWd2VVliY0NZM3dOaGJDU1BZSlRmUTQzNFVxY0ctbGpTUHZJRHdqUEJXbm01d0NraVRMc2UwdE05NGxmQlROX0x1ZlB5VXZSMEpjVHhGbkRlYWVTQ3lXZFZza0lUeThvM1c3cFNWbFlURWNPcHBhb1JTNkk5UWQ0RGJLWGJWQQ?oc=5",
-     "at": "2026-12-20T15:13Z",
-     "eksik": false
-    },
-    {
-     "title": "Beşiktaş-Çaykur Rizespor ilk 11'leri belli oldu! İşte maç kadroları",
-     "source": "Nirvana Haber",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVF1enpGT1Z2clN0bnR0djZYS0ZtLUFPVlZERksxb2lqUmk3TEpudHhWY29MaHBiWTJRYWJ0UDd1Zm9waHZvWXlhODhaa0VaU0t2OHhJRzNCUGNGbzFRM081a0pvZGVNNjBUaWNvUmhKSXlxaWxvNjhOUkM2MFpwRFA0N2k3RDdWMEFWMG8wbTY2Ym9jWmRmZm1lanpMQQ?oc=5",
-     "at": "2026-12-20T15:10Z",
-     "eksik": false
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Beşiktaş'ta bu maç öncesinde resmi olarak bildirilen önemli bir eksik veya sakatlık bulunmamaktadır."
-    },
+    "at": "2026-12-20T15:30Z",
     "away": {
      "eksikler": [],
      "ozet": "Çaykur Rizespor'da bu karşılaşma öncesi eksik veya sakat oyuncu rapor edilmemiştir."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-20T15:30Z",
-    "hash": "e38738e3926c"
-   }
+    "hash": "e38738e3926c",
+    "home": {
+     "eksikler": [],
+     "ozet": "Beşiktaş'ta bu maç öncesinde resmi olarak bildirilen önemli bir eksik veya sakatlık bulunmamaktadır."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-20T15:22Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRGxETDB3a3VwdEZmcEJOZXlDRmlTQkhjOG1YaE5BR282ZHlxaDB5eUVvQ0NGbWtsNEdCamZIbUZZVlNUUU9oU1ItSmFWN3FpcE9VT3FDSkhPcnpnaDN4VmhvdFdnaW5fWUtaMVEzZTB2NElyUVdUQ2tjNWtRdE1JRHc2bmozbDhaUzdQUjBIem9SOWlVb1JwNkY1ZGlSREk?oc=5",
+     "source": "Türkinform",
+     "title": "Rizespor'da sürpriz karar! Beşiktaş - Rizespor maçının ilk 11'leri belli oldu"
+    },
+    {
+     "at": "2026-12-20T15:20Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0lxLUhtdzdkUEc0Y1U0bGNQQnB5UGFSUzloaVQ4WlFWX1VVVVkwTVotNlBuWW1YemFvYkVOYWRYOE9RNW8zZ3lPSzl1MnpVYzluMHBBMTF5ejJwMTR5aDRoa1Y5V3Fmcmk4WG1BNGJEM2V2Y2paMmVmdVJhb3lHUmh1cEV0UVB4cmFTcDJIdndMOExqUEQtdTk5X2NUWG9kWXFNUUo1MFdrY1JJaENCNklWVl9mbThlZDE2MUc0UGUtTloxd2N3?oc=5",
+     "source": "Şok Gazetesi",
+     "title": "Beşiktaş - Çaykur Rizespor maçının ilk 11’leri açıklandı! Vlahovic ilk 11’de, Oh kadroda mı?"
+    },
+    {
+     "at": "2026-12-20T15:18Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMERNZG54V3VONFVtNVZOOEh6dUtIYjJrS2FUeXl1aGxfQXZ2S3pTV2tINW9NXzluWHJrZ2JYYm5LRk5waWlOcXQ5OHUzOHI2bC1mNmo1YmZoV3U4R1M2Q28za0FBYmxPMHhQLUpHYWN0am9VN1d1c0RDSDBZZEpyUklkbzZ5cURqeGYyZXhuTndMS3lFaTJMd2FzaS1ETlcyWWRxMWl5bw?oc=5",
+     "source": "İstanbul Ticaret Gazetesi",
+     "title": "Beşiktaş-Rizespor maçı hangi kanalda, saat kaçta? İlk 11'ler belli oldu"
+    },
+    {
+     "at": "2026-12-20T15:13Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWd2VVliY0NZM3dOaGJDU1BZSlRmUTQzNFVxY0ctbGpTUHZJRHdqUEJXbm01d0NraVRMc2UwdE05NGxmQlROX0x1ZlB5VXZSMEpjVHhGbkRlYWVTQ3lXZFZza0lUeThvM1c3cFNWbFlURWNPcHBhb1JTNkk5UWQ0RGJLWGJWQQ?oc=5",
+     "source": "Yeni Asır",
+     "title": "CANLI | Beşiktaş-Çaykur Rizespor maçı!"
+    },
+    {
+     "at": "2026-12-20T15:10Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVF1enpGT1Z2clN0bnR0djZYS0ZtLUFPVlZERksxb2lqUmk3TEpudHhWY29MaHBiWTJRYWJ0UDd1Zm9waHZvWXlhODhaa0VaU0t2OHhJRzNCUGNGbzFRM081a0pvZGVNNjBUaWNvUmhKSXlxaWxvNjhOUkM2MFpwRFA0N2k3RDdWMEFWMG8wbTY2Ym9jWmRmZm1lanpMQQ?oc=5",
+     "source": "Nirvana Haber",
+     "title": "Beşiktaş-Çaykur Rizespor ilk 11'leri belli oldu! İşte maç kadroları"
+    }
+   ],
+   "fetched_at": "2026-12-20T15:30Z",
+   "home": [
+    {
+     "at": "2026-12-20T15:22Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRGxETDB3a3VwdEZmcEJOZXlDRmlTQkhjOG1YaE5BR282ZHlxaDB5eUVvQ0NGbWtsNEdCamZIbUZZVlNUUU9oU1ItSmFWN3FpcE9VT3FDSkhPcnpnaDN4VmhvdFdnaW5fWUtaMVEzZTB2NElyUVdUQ2tjNWtRdE1JRHc2bmozbDhaUzdQUjBIem9SOWlVb1JwNkY1ZGlSREk?oc=5",
+     "source": "Türkinform",
+     "title": "Rizespor'da sürpriz karar! Beşiktaş - Rizespor maçının ilk 11'leri belli oldu"
+    },
+    {
+     "at": "2026-12-20T15:20Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0lxLUhtdzdkUEc0Y1U0bGNQQnB5UGFSUzloaVQ4WlFWX1VVVVkwTVotNlBuWW1YemFvYkVOYWRYOE9RNW8zZ3lPSzl1MnpVYzluMHBBMTF5ejJwMTR5aDRoa1Y5V3Fmcmk4WG1BNGJEM2V2Y2paMmVmdVJhb3lHUmh1cEV0UVB4cmFTcDJIdndMOExqUEQtdTk5X2NUWG9kWXFNUUo1MFdrY1JJaENCNklWVl9mbThlZDE2MUc0UGUtTloxd2N3?oc=5",
+     "source": "Şok Gazetesi",
+     "title": "Beşiktaş - Çaykur Rizespor maçının ilk 11’leri açıklandı! Vlahovic ilk 11’de, Oh kadroda mı?"
+    },
+    {
+     "at": "2026-12-20T15:18Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMERNZG54V3VONFVtNVZOOEh6dUtIYjJrS2FUeXl1aGxfQXZ2S3pTV2tINW9NXzluWHJrZ2JYYm5LRk5waWlOcXQ5OHUzOHI2bC1mNmo1YmZoV3U4R1M2Q28za0FBYmxPMHhQLUpHYWN0am9VN1d1c0RDSDBZZEpyUklkbzZ5cURqeGYyZXhuTndMS3lFaTJMd2FzaS1ETlcyWWRxMWl5bw?oc=5",
+     "source": "İstanbul Ticaret Gazetesi",
+     "title": "Beşiktaş-Rizespor maçı hangi kanalda, saat kaçta? İlk 11'ler belli oldu"
+    },
+    {
+     "at": "2026-12-20T15:10Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVF1enpGT1Z2clN0bnR0djZYS0ZtLUFPVlZERksxb2lqUmk3TEpudHhWY29MaHBiWTJRYWJ0UDd1Zm9waHZvWXlhODhaa0VaU0t2OHhJRzNCUGNGbzFRM081a0pvZGVNNjBUaWNvUmhKSXlxaWxvNjhOUkM2MFpwRFA0N2k3RDdWMEFWMG8wbTY2Ym9jWmRmZm1lanpMQQ?oc=5",
+     "source": "Nirvana Haber",
+     "title": "Beşiktaş-Çaykur Rizespor ilk 11'leri belli oldu! İşte maç kadroları"
+    },
+    {
+     "at": "2026-12-20T15:10Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWThHbFg5WWxmY0Vwal9KUEpiSFFMSmFaaGJaakt0TE80UEdGdW42aFdmeHNMOTR0SFgzdEl5T3N1emxKYjJnWmhERF9qRDgtVV9Rb1k2NXRHNXJEQ0p6bXFYMW00QUJvcXdCeU15enF5THF1SHlYakhiZ2RFLXhxQWNMdXNyU1hmcEhpek14QjVBcHctXzNYcW5vclJ3eXZBRnNJV0xXVi0?oc=5",
+     "source": "Afyon Ana Haber",
+     "title": "Beşiktaş Rizespor maçının ilk 11'leri açıklandı! İşte kadrolar"
+    }
+   ],
+   "kickoff": "2026-12-20T16:00Z"
   },
   "T1|2026-12-20|Genclerbirligi|Corum": {
    "ai": {
@@ -30186,45 +30150,9 @@
    "kickoff": "2026-12-20T13:00Z"
   },
   "T1|2026-12-21|Trabzonspor|Kocaelispor": {
-   "fetched_at": "2026-12-20T15:30Z",
+   "fetched_at": "2026-12-20T16:30Z",
    "kickoff": "2026-12-21T17:00Z",
-   "home": [
-    {
-     "title": "Trabzonspor ile Kocaelispor Maçı Ne Zaman ve Hangi Kanalda Yayınlanacak?",
-     "source": "İşçi Haber",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlZoZ1oxUlJkOU5BUVExM0VBSDQ0MnFBbWhDVFdTUUp4ZWdYUGdadk9JNFB5MWwyeTAwclhXWWEtV002ODdqXzk4MlBiSjZfdmNRZHNGem92RkdtMzFVVHpRX0pHM3lIZHRPaGo4ZzRtNzNGRm5wY3Y4X2dBYndQcE91bE1CbzRCb2JBa3BPSTA4RFVUSVpRbmlVRW9GQkRDTTJMckRkVEEzaUl4LXc?oc=5",
-     "at": "2026-12-20T14:45Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor'da Mohamed Salah'ın tedavisi tamamlandı, Kocaelispor maçı öncesi döndü",
-     "source": "İzmir’de Son Dakika",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3M5c0xfSlgyN0dLeGtza29IdzVjNmoxbzJvOTM3ckxRTi1fenB3UTU1UV9Kd0tJaEtCUlNpX190cUhpb0MtYURhTUV1MS15SDBnbm55WlFTZGMydjFieTZkdl9HRnk4LVUyVkVMZVZFUHVoSkg1aGFlZVpEdml3RFJfZUJPOUN6V0tMVmVrdE1mZjlNMVJhSG1TX0hVaGVMa2Q1dXR4aVRhRWtraUxYd3JxQkVUUQ?oc=5",
-     "at": "2026-12-20T13:38Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor’da Salah faktörü: Liverpool’dan Karadeniz’e",
-     "source": "Kanal 362",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpSTnd2QW51Y2xiM1EySllXMGlIUnNXSHRNM3ZyR1Q1Yl9OUVhVOXREeGZPV0h4NWdlSk44OTFKWGVxT21ZYkVUNGtyMmwxVU83ME9fZ0Z3R3h0b2FVSWdQVG9xUFcycjk2Yk1PMmYzZmRUZ1dxZ0ZKWnAtNlVjUGlidzdtVmtXWGhoMVp3?oc=5",
-     "at": "2026-12-20T12:50Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor-Kocaelispor maçında kimler yok?",
-     "source": "Nokta Gazetesi",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkE0Ul9MUklBQWRuLWpnQS02cENid2U4cnZ4WENTMHpoOGdqcHVmdU85TjBUZXRaOTNqUnVHVW1mR19PcTJRYy01cHRkTEpMY2U4Snktd0hMUEJoUHlXa0d2dnZHNGxfaThNQU1QbWoybkgzdUN2T3ZpLWVBLXhkc2p1TFgtWTRDSURLbWp1OHpvVHQ1ekhPekxVU3doOHpPQUFLRjNZOA?oc=5",
-     "at": "2026-12-20T12:15Z",
-     "eksik": false
-    },
-    {
-     "title": "Trabzonspor'da Thomas Reis'tan sürpriz karar! İki yıldız kulübeye çekiliyor",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMU1SaWVabkhwckVjQ245ZVg1c1otQVNzVEh4Zko1aUFBOWhZdVFCVTVZWG5QTm5NeG43c3VpRFA5VE80ckJvdFJDemRwaGJPSUxuSGdwQ1ZxcGg3dVVyUmJMMEhvdnRJUmVWWVU5ZkI0cHF0Z0U1a01pdnh4QWRxY2tETWRRd25ja2tYNU5HR3duUFdRN1BHdVQwZ1AtMVRyWWdKYnA0V1RRX0NpVzUwTEhOd0V5emM?oc=5",
-     "at": "2026-12-20T09:17Z",
-     "eksik": false
-    }
-   ],
+   "home": [],
    "away": [
     {
      "title": "Trabzonspor’da bayram havası! Dünya yıldızı maç öncesinde müjdeyi verdi",
@@ -30241,6 +30169,13 @@
      "eksik": false
     },
     {
+     "title": "Papara Park’ta yenelim, araya 5’inci girelim",
+     "source": "Özgür Kocaeli",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0dYeU1ESF9GclRRZ2ttZTJSeGRpdklDdjhMYW02TlIzUERwX2ZvU0dEWjZKcWhRczN0VjhvSlpGSXZoalNrTzZkdmZWLVZRVXo3NnROQnNKX1NVa2RDb3NBbnlYMWJ0R2ZRbkROeGxhVWk1djc5NXpyMjl2cGhUbjF4cldENm1QTTZmTE1XZjZQT01CYzMwMjJwanBMYVFjXzhIOXhKZWxpNk9Z0gGyAUFVX3lxTFBjZkFRZk5OV2xJV245TkFMQkJ1eTZPeTZBUkZxUS1ZdmpMUDM5dUpoY2I2VzhycERwV2IybVV6UG9xQ056MDJIV1hqaHExS21pdlMtTS1KSGkxR0VpNW1IOHdpc1o3dkRNSEVpcEdHRWRybmdyaW1rQUNJQllMTTlMLXFSRHV4UmVXLXVva2V2Smc5ZlU0ZXdjS0x2MWtHY3ktcEtUUTA3bGIzSFUtUjUwcnc?oc=5",
+     "at": "2026-12-20T15:00Z",
+     "eksik": false
+    },
+    {
      "title": "Trabzonspor ile Kocaelispor Maçı Ne Zaman ve Hangi Kanalda Yayınlanacak?",
      "source": "İşçi Haber",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlZoZ1oxUlJkOU5BUVExM0VBSDQ0MnFBbWhDVFdTUUp4ZWdYUGdadk9JNFB5MWwyeTAwclhXWWEtV002ODdqXzk4MlBiSjZfdmNRZHNGem92RkdtMzFVVHpRX0pHM3lIZHRPaGo4ZzRtNzNGRm5wY3Y4X2dBYndQcE91bE1CbzRCb2JBa3BPSTA4RFVUSVpRbmlVRW9GQkRDTTJMckRkVEEzaUl4LXc?oc=5",
@@ -30253,27 +30188,20 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOem1QQkdkSGFkVEpVQTZxcGVLWDJPNjdXeU9BYVpWdzBoZXhiLThnLUJzYmplT1BwWkkwQ1ZieXhRU29JOW5tT01kUzQ4VktSNXFlTXdKQkQxTnB2NUpCWWo4REktYldMem53UlZtQWpLOXpMNFhPeGhrQzdpRTBVSV9KTHc1YUpuQWozbzZJcWtZUQ?oc=5",
      "at": "2026-12-20T13:43Z",
      "eksik": false
-    },
-    {
-     "title": "Trabzonspor'da Mohamed Salah'ın tedavisi tamamlandı, Kocaelispor maçı öncesi döndü",
-     "source": "İzmir’de Son Dakika",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3M5c0xfSlgyN0dLeGtza29IdzVjNmoxbzJvOTM3ckxRTi1fenB3UTU1UV9Kd0tJaEtCUlNpX190cUhpb0MtYURhTUV1MS15SDBnbm55WlFTZGMydjFieTZkdl9HRnk4LVUyVkVMZVZFUHVoSkg1aGFlZVpEdml3RFJfZUJPOUN6V0tMVmVrdE1mZjlNMVJhSG1TX0hVaGVMa2Q1dXR4aVRhRWtraUxYd3JxQkVUUQ?oc=5",
-     "at": "2026-12-20T13:38Z",
-     "eksik": false
     }
    ],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Trabzonspor'da Mohamed Salah'ın sakatlığı düzelmiş olup maç öncesi takıma dönmüştür. Takımda bu maç öncesi resmi olarak açıklanan önemli bir eksik bulunmamaktadır."
+     "ozet": "Trabzonspor'da bu maç öncesinde resmi olarak açıklanan önemli bir sakat veya cezalı oyuncu bulunmuyor, tam kadro sahaya çıkması bekleniyor."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Kocaelispor cephesinde maç öncesi bildirilen önemli bir eksik veya sakat oyuncu yer almamaktadır."
+     "ozet": "Kocaelispor cephesinde de karşılaşma öncesi bildirilen eksik veya sakat oyuncu bilgisi yer almıyor."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-20T15:30Z",
-    "hash": "f22c91c93c0b"
+    "at": "2026-12-20T16:30Z",
+    "hash": "52e39bd9d2fa"
    }
   }
  },
@@ -30294,9 +30222,9 @@
    "net": -3.06
   },
   "riskli": {
-   "n": 24,
+   "n": 27,
    "won": 3,
-   "net": 0.13
+   "net": -2.87
   }
  },
  "coupon_stats_backfill": {
@@ -30317,6 +30245,39 @@
   }
  },
  "coupons": [
+  {
+   "id": "dusuk-202612201630",
+   "type": "dusuk",
+   "created_at": "2026-12-20T16:30Z",
+   "status": "bekliyor",
+   "backfill": false,
+   "odds": 1.42,
+   "prob": 0.6608,
+   "legs": [
+    {
+     "league": "T1",
+     "home": "Trabzonspor",
+     "away": "Kocaelispor",
+     "kickoff": "2026-12-21T17:00Z",
+     "selection": "1X",
+     "market": "CS",
+     "prob": 0.8727,
+     "odds": 1.09,
+     "result": "bekliyor"
+    },
+    {
+     "league": "E0",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "kickoff": "2026-12-21T20:00Z",
+     "selection": "1X",
+     "market": "CS",
+     "prob": 0.7572,
+     "odds": 1.3,
+     "result": "bekliyor"
+    }
+   ]
+  },
   {
    "id": "dusuk-202612201530",
    "type": "dusuk",
@@ -30379,7 +30340,7 @@
      "market": "CS",
      "prob": 0.9237,
      "odds": 1.06,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -30434,7 +30395,7 @@
      "market": "CS",
      "prob": 0.9162,
      "odds": 1.06,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -30489,7 +30450,7 @@
      "market": "CS",
      "prob": 0.9156,
      "odds": 1.06,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -32738,46 +32699,35 @@
    ]
   },
   {
-   "id": "dusuk-202608131530-gd",
-   "type": "dusuk",
-   "created_at": "2026-08-13T15:30Z",
-   "status": "kazandi",
-   "backfill": true,
-   "odds": 1.25,
-   "prob": 0.6914,
+   "id": "orta-202612201630",
+   "type": "orta",
+   "created_at": "2026-12-20T16:30Z",
+   "status": "bekliyor",
+   "backfill": false,
+   "odds": 2.2,
+   "prob": 0.4102,
    "legs": [
     {
      "league": "T1",
-     "home": "Galatasaray",
-     "away": "Corum",
-     "kickoff": "2026-08-14T00:00Z",
-     "selection": "1X",
-     "market": "CS",
-     "prob": 0.9326,
-     "odds": 1.05,
-     "result": "kazandi"
-    },
-    {
-     "league": "T1",
-     "home": "Buyuksehyr",
+     "home": "Trabzonspor",
      "away": "Kocaelispor",
-     "kickoff": "2026-08-16T00:00Z",
-     "selection": "1X",
-     "market": "CS",
-     "prob": 0.8776,
-     "odds": 1.13,
-     "result": "kazandi"
+     "kickoff": "2026-12-21T17:00Z",
+     "selection": "1",
+     "market": "1X2",
+     "prob": 0.669,
+     "odds": 1.44,
+     "result": "bekliyor"
     },
     {
-     "league": "T1",
-     "home": "Besiktas",
-     "away": "Eyupspor",
-     "kickoff": "2026-08-16T00:00Z",
-     "selection": "1X",
-     "market": "CS",
-     "prob": 0.8448,
-     "odds": 1.05,
-     "result": "kazandi"
+     "league": "E0",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "kickoff": "2026-12-21T20:00Z",
+     "selection": "Üst 2.5",
+     "market": "OU",
+     "prob": 0.6132,
+     "odds": 1.53,
+     "result": "bekliyor"
     }
    ]
   },
@@ -32843,7 +32793,7 @@
      "market": "1X2",
      "prob": 0.7808,
      "odds": 1.29,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -32898,7 +32848,7 @@
      "market": "1X2",
      "prob": 0.7648,
      "odds": 1.31,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "T1",
@@ -32953,7 +32903,7 @@
      "market": "1X2",
      "prob": 0.763,
      "odds": 1.31,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -34435,7 +34385,7 @@
    "id": "riskli-202612201040",
    "type": "riskli",
    "created_at": "2026-12-20T10:40Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 22.12,
    "prob": 0.0333,
@@ -34460,7 +34410,7 @@
      "market": "1X2",
      "prob": 0.4205,
      "odds": 2.24,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -34471,7 +34421,7 @@
      "market": "1X2",
      "prob": 0.3857,
      "odds": 2.42,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
@@ -34490,7 +34440,7 @@
    "id": "riskli-202612192103",
    "type": "riskli",
    "created_at": "2026-12-19T21:03Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 18.92,
    "prob": 0.0439,
@@ -34515,7 +34465,7 @@
      "market": "OU",
      "prob": 0.5302,
      "odds": 1.81,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
@@ -34526,7 +34476,7 @@
      "market": "1X2",
      "prob": 0.4372,
      "odds": 2.14,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -34545,7 +34495,7 @@
    "id": "riskli-202612181601",
    "type": "riskli",
    "created_at": "2026-12-18T16:01Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 21.72,
    "prob": 0.0374,
@@ -34581,7 +34531,7 @@
      "market": "OU",
      "prob": 0.5304,
      "odds": 1.81,
-     "result": "bekliyor"
+     "result": "kaybetti"
     },
     {
      "league": "E0",
@@ -34592,7 +34542,7 @@
      "market": "1X2",
      "prob": 0.4371,
      "odds": 2.14,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -36973,5 +36923,14 @@
    ]
   }
  ],
- "uyarilar": []
+ "uyarilar": [
+  {
+   "kaynak": "Haberler",
+   "mesaj": "Trabzonspor okunamadı: HTTPError"
+  },
+  {
+   "kaynak": "Haberler",
+   "mesaj": "Aston Villa okunamadı: HTTPError"
+  }
+ ]
 }
