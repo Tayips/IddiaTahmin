@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T12:47Z",
+ "updated_at": "2026-12-21T19:38Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -49,13 +49,13 @@
    }
   },
   "son_30_gun": {
-   "n": 90,
-   "correct": 47,
-   "accuracy": 0.5222,
-   "rps": 0.1924,
-   "brier": 0.5878,
-   "log_loss": 0.9835,
-   "odds_accuracy": 0.5333
+   "n": 81,
+   "correct": 44,
+   "accuracy": 0.5432,
+   "rps": 0.1893,
+   "brier": 0.5773,
+   "log_loss": 0.9702,
+   "odds_accuracy": 0.5432
   },
   "guven": {
    "50%+": {
@@ -14445,7 +14445,7 @@
    "date": "2026-12-21",
    "home": "Trabzonspor",
    "away": "Kocaelispor",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-21T17:00Z",
    "p_h": 0.6496,
    "p_d": 0.2166,
@@ -14475,7 +14475,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "H",
    "odds_correct": null,
@@ -14495,19 +14495,19 @@
    "away": "Aston Villa",
    "season": "2627",
    "kickoff": "2026-12-21T20:00Z",
-   "p_h": 0.4763,
-   "p_d": 0.275,
-   "p_a": 0.2486,
+   "p_h": 0.478,
+   "p_d": 0.2765,
+   "p_a": 0.2455,
    "pick": "H",
-   "odds_h": 2.04,
-   "odds_d": 3.76,
-   "odds_a": 3.42,
+   "odds_h": 2.03,
+   "odds_d": 3.7,
+   "odds_a": 3.45,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-21T12:47Z",
-   "p_o25": 0.6124,
-   "p_kg": 0.6384,
-   "odds_o25": 1.56,
-   "odds_u25": 2.42,
+   "predicted_at": "2026-12-21T19:38Z",
+   "p_o25": 0.6221,
+   "p_kg": 0.6519,
+   "odds_o25": 1.52,
+   "odds_u25": 2.45,
    "odds_src": "canli",
    "data_through": "2026-12-14",
    "features": "f3-12lig",
@@ -14529,9 +14529,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.4723,
-   "mk_d": 0.2508,
-   "mk_a": 0.2769,
+   "mk_h": 0.4732,
+   "mk_d": 0.2537,
+   "mk_a": 0.2731,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -24438,94 +24438,94 @@
    "kickoff": "2026-12-20T14:00Z"
   },
   "E0|2026-12-21|Chelsea|Aston Villa": {
-   "fetched_at": "2026-12-21T12:47Z",
+   "fetched_at": "2026-12-21T19:38Z",
    "kickoff": "2026-12-21T20:00Z",
    "home": [
     {
-     "title": "Chelsea vs Aston Villa Predicted Lineups & Formation",
-     "source": "Last Word On Sports",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3VzU01WOGdPV3dnUUFmWlRMbVJzekVId3Z4SExjQ3pNbGM4U25tS3l5UnlxRllLWFVqT3V0UjBmVG4tNkVaVDR3NTJHQUxHLTJjVlhpOVJ3NjRxcVVfY3NmX2R5OTk1eXF5eXI3aDJqQy1GVkNFcVhYQXNURmc4STh1czFrNUd2cHVxVTQ1N0VIVFhr?oc=5",
-     "at": "2026-12-21T12:00Z",
+     "title": "Chelsea vs Aston Villa LIVE: Latest updates",
+     "source": "Daily Mail",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2lfTkYxY1Z3NzY1WHN2Mm5wdlA2ZHpaVExnYmJ3WmJ1U05UTl9FaWppdUdGTWpKUi0yVHBFVGNiM2lpc3pQV0FhU09Wdkdtel9LTkZPLUEyNU9jRGZiTWpfZ1dSVWptZU5kNnVtQzJRekpwdkVpRFZ1RkpNdExsYnR2b2NvMVdJNUxNQ094OTFyQ2ZzVzBCT081NFZQSUx0NGROS1RScV8?oc=5",
+     "at": "2026-12-21T19:22Z",
      "eksik": false
     },
     {
-     "title": "When Will Reece James And Jorrel Hato Be Back? Chelsea Injury News And Return Dates",
-     "source": "Chelsea News",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZUZ2cnU5UlBleFg2aDJxU05FUklCdGtRS1JSRzVuS0xEM0xtTnRXWTVWWmVtVm4yNllKMzBDa0tqZkw3elFrSmhQRjl3TUhQZE94eWV6VFkwRWZpSUUzYWNseTBnQ1Z6ZXp5bGJoZjBtanpBdzM5eUI4VkluZG9ibkVIN2NpM1pKVmQ3Y29NczBWT29ERzdiT09seWEySDRaV2dhV1VZNTZFLWtfYlBnbHJJUVZuMVF4RE1ZYmtIQmFZSmtLYlVWQXctbGJwNUhKbDR1WXJ0TFRxQURVYlE?oc=5",
-     "at": "2026-12-21T12:00Z",
-     "eksik": true
-    },
-    {
-     "title": "Chelsea vs Aston Villa preview, team news and how to watch - Speedline",
-     "source": "Howl.link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnazVpVlQ5dGt5Y2JhWUhheDlIT25GQk9iZERnUHo3OW5hZ0pFTnhJOGt3R2NSU2ROc0tF?oc=5",
-     "at": "2026-12-21T11:30Z",
+     "title": "Why Chelsea dropped Cole Palmer as Xabi Alonso explains squad decision for Aston Villa clash",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3ZFclhkazBDMzhTV0QzU3dGYjhRQnl6cXBHSUNhbnROYjVWYjAta0RsYVdMZXQyYkRJeUNmVWxaTG53MllkdFFJaDZBUXVKejJrLWsxaVd3TWIwNXZ3SkFyTDk0dVctMExDZTdDM1dJWEdnczlfS2o3aUx0OFRDVkJCQQ?oc=5",
+     "at": "2026-12-21T19:18Z",
      "eksik": false
     },
     {
-     "title": "Leeds vs Chelsea FREE: Live stream, TV channel, kick-off time and team news",
-     "source": "The Irish Sun",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmVzcklqME5Lb2VZYWZzMFp4dy15ZXFTZUkwY1NPR2QwcGxfTlVmdy1ZUmN1dWV2am1jdXpjWU9xVTMzbnN2aG84T3ZNVVpKRm9TaFdHWXdaRkdBYk9hMmcta0tnUmNYbGFBRnBoZlhVWGgybkE0Und4R0xQQVBNaEJfRU1FYldlSWhWUllya1VaV1ZhbWhfakJITHdoN3FhSXlZVw?oc=5",
-     "at": "2026-12-21T11:07Z",
+     "title": "Why Cole Palmer has been dropped to Chelsea bench for Aston Villa showdown",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXRQUkFpSm03YmNwdm1sVkQtaDJIa1dtc01mSWxNUW9uaUpHTHFWdWxsMFlrVk1TTFpSMEVKemtubmJJUWFTZENPWmNfSE5rQ2VYVG9wWFZZREh6UTViTkUxVldYS2c4UTBHdTZCaVJpZXdBN0U5QW5oOTVDY1RfWDF0aw?oc=5",
+     "at": "2026-12-21T19:11Z",
      "eksik": false
     },
     {
-     "title": "Aston Villa hit with double injury blow ahead of Chelsea clash",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVhvck5QQXJoZFlfODFlZjFVRmVPQjh2NWNnU2pKU2R4Rm5YUmxYYWRhNDk4Qlp6RVF3T1NwdloxQWlWZWJDVjIwaDVVcGU4cGVkMjBJR2lWUEk1Yy1KVktoaEVSaG5fV25yX0lwcDNaQjhXbGppN3QxUnFCR1pFUU9iVzNxa2hwNkZnc0ZpMUloSmRt?oc=5",
-     "at": "2026-12-21T10:49Z",
+     "title": "Chelsea lineup vs. Aston Villa: Confirmed XI, team news",
+     "source": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0hia0diR1lCVzRSeGF6c0tTM1BCRjVVZDRUTkNveklUZ0hZYWEtZzlCcVAzNzF2Q3BObVlKRThoMlZNQzdHTGdqMVp3clhJYXdaMEdPZ3k2VlVyTHZCSUQ1YW1JbUlpbDNvSnZwOXp3eVpMUldxMG5vdlJxVmFmNHIxZTVwV1V0VUNJSl9vOW5hb081czJxNkRjcE04MjNhNVRRajNxUVJ0MnVkUmJZdWE3dnM?oc=5",
+     "at": "2026-12-21T19:02Z",
+     "eksik": false
+    },
+    {
+     "title": "João Pedro is back: on Chelsea's bench after long injury",
+     "source": "Tu Futbolero",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVVBieHhhVjU5Z0FHVWMtNng3NGpOOUlMODFGczlLUjNNTzNKNlROS0x4bnJtTGF5eEFlZkxwa2hsMlhOVmwzWXZoNC1SM0N3ZlQxYllTbzVpSVZ2cWNMNkltcW5qOUI0c3NlaWQ4MHNGWW5mSlJTYTVINmNINXhqY2JvekR0QV9TN3BBczV1UXhOOUd2NDBxWGdqS2N3LU0?oc=5",
+     "at": "2026-12-21T19:00Z",
      "eksik": true
     }
    ],
    "away": [
     {
-     "title": "Aston Villa transfer news: 'Enquiry made' for in-demand 19-year-old AZ Alkmaar starlet",
-     "source": "Sports Mole",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeW5WOFlwZURaWkVOVEtob0VoTkd3dWtKeGQwMkhoTHFZSV9CaFE1eVlPMDd0VW1mVFRiSkpqU2RRa0tKeUVyMEFiWWVkYXpWTnJuWUhWRG81aWREWTZKMDV6Q29IczJhMnlKbk51ck5TQzNqUGllMkdhZ2x0SzZCbV8tdGx6LVRxNTFVdlJhN3NWb0JhR2V1VVVubG5iR0YxaTZiemFlc3d5S0QweVlpOFBicEM3MDAyM1o4eDBJUV9yMnNFeXh1RHZZNXNmWW54dmZ6NQ?oc=5",
-     "at": "2026-12-21T12:08Z",
+     "title": "Chelsea v Aston Villa team news: Palmer + Pedro subs",
+     "source": "Fantasy Football Scout",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2FPWUt0eWw4Z3lPUG8tTHpYbThXUUJYSlFXandscVFWU3FfT3VwVkFqemJTT0ZfS1BucnZ6XzduNHRibzVGajJCWjhTeG10NXZ0dG5uc3RtaUs2eFJQdXdjamxRN3NkSXBmdjVJb0ZOREREcENIYjZaeV90U0F1R0hUS0NzRzEtMGpLOVNLSkI4YkJtNElnVEdia1I5eUVT?oc=5",
+     "at": "2026-12-21T19:20Z",
      "eksik": false
     },
     {
-     "title": "Chelsea take on Aston Villa with one point between them, as Joao Pedro and Caicedo await fitness news",
-     "source": "Read Chelsea",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRW56bm12VkJwYW1iSjdzMDgycmlsTzRQYVBkZzZoZzZSQTNrekx5MmVETWVxX3BVcXVnall3QXpKVXdMZUVfYTNfWUk3S0t2SzBCcDFuMF9qZjFtX3IxbjUxa0RDRWFQY2RyNmQxMEE3X1FNQ0RSRHFxdlB6MnJWQUlvYWZDYTg?oc=5",
-     "at": "2026-12-21T12:07Z",
+     "title": "Why Chelsea dropped Cole Palmer as Xabi Alonso explains squad decision for Aston Villa clash",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3ZFclhkazBDMzhTV0QzU3dGYjhRQnl6cXBHSUNhbnROYjVWYjAta0RsYVdMZXQyYkRJeUNmVWxaTG53MllkdFFJaDZBUXVKejJrLWsxaVd3TWIwNXZ3SkFyTDk0dVctMExDZTdDM1dJWEdnczlfS2o3aUx0OFRDVkJCQQ?oc=5",
+     "at": "2026-12-21T19:18Z",
      "eksik": false
     },
     {
-     "title": "Chelsea vs Aston Villa: Lineups, Prediction, Odds & Bet Builder Tip",
-     "source": "WhoScored.com",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbGY0cnV5ZHRZOG5qN2hfZGpFdk1Pajg1MTd6QTB4c2EyLWkwRl83TDNWWkV2SkNzcFZaQWpwTnBHOS1vYUMxSzgyVEF1ME53b1JzOUJjLXFNM1o1SFlhX0l6Sl9YcVJGSzExRmp6UVBtMFh0aVNzaFo3aFJOS2xja3RQaXFQNEhic0trRmRvOFBjUTk1Z0RjQlp0Z0NvNUxvdzBkNlEwYzVuZmhPZWd3bnhnZGU1eVpWcGllQTRRbkg?oc=5",
-     "at": "2026-12-21T12:05Z",
+     "title": "Why Cole Palmer Isn’t Starting for Chelsea vs Aston Villa",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNekFNSHJ1dFoycE1SWm02WlM1YkhXLW1Ja2ZWQmxWMlRKaHBYVXVGZng5XzB4c3RZUHRvdmhJU1YyY0VUUWswSkY1SjN3YjNDdS1iWUk1VWFmeVlCQmNBSy1XREVickFwdFczRWVXWUhTSjFTQ2xlQXgtcjRyZS1CeklwMA?oc=5",
+     "at": "2026-12-21T19:18Z",
      "eksik": false
     },
     {
-     "title": "Chelsea vs Aston Villa Predicted Lineups & Formation",
-     "source": "Last Word On Sports",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3VzU01WOGdPV3dnUUFmWlRMbVJzekVId3Z4SExjQ3pNbGM4U25tS3l5UnlxRllLWFVqT3V0UjBmVG4tNkVaVDR3NTJHQUxHLTJjVlhpOVJ3NjRxcVVfY3NmX2R5OTk1eXF5eXI3aDJqQy1GVkNFcVhYQXNURmc4STh1czFrNUd2cHVxVTQ1N0VIVFhr?oc=5",
-     "at": "2026-12-21T12:00Z",
+     "title": "Why Cole Palmer has been dropped to Chelsea bench for Aston Villa showdown",
+     "source": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXRQUkFpSm03YmNwdm1sVkQtaDJIa1dtc01mSWxNUW9uaUpHTHFWdWxsMFlrVk1TTFpSMEVKemtubmJJUWFTZENPWmNfSE5rQ2VYVG9wWFZZREh6UTViTkUxVldYS2c4UTBHdTZCaVJpZXdBN0U5QW5oOTVDY1RfWDF0aw?oc=5",
+     "at": "2026-12-21T19:11Z",
      "eksik": false
     },
     {
-     "title": "Will Joao Pedro play tonight for Chelsea vs Aston Villa in Premier League 2026-27?",
-     "source": "Khel Now",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeS02QXc0blpJaVNMTGw2WWQ4ODFsNElfZ3NCRVhfczRlMGJfZUotQnJYak5BRTQ2U0pBT3dUblJYVnJBSWJmaE9XMFNUdHhYbWJmZ0sxZF9NU1dvZERfbnNHR3dwaW9NM3RrSVJ0YzNsdFdsd1dGdU9Qdmk4eElWUU1WbTkyaF8zOFEtMEp1azJzZUlLdW5hbmJ3?oc=5",
-     "at": "2026-12-21T11:59Z",
+     "title": "Chelsea lineup vs. Aston Villa: Confirmed XI, team news",
+     "source": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0hia0diR1lCVzRSeGF6c0tTM1BCRjVVZDRUTkNveklUZ0hZYWEtZzlCcVAzNzF2Q3BObVlKRThoMlZNQzdHTGdqMVp3clhJYXdaMEdPZ3k2VlVyTHZCSUQ1YW1JbUlpbDNvSnZwOXp3eVpMUldxMG5vdlJxVmFmNHIxZTVwV1V0VUNJSl9vOW5hb081czJxNkRjcE04MjNhNVRRajNxUVJ0MnVkUmJZdWE3dnM?oc=5",
+     "at": "2026-12-21T19:02Z",
      "eksik": false
     }
    ],
    "ai": {
     "home": {
      "eksikler": [],
-     "ozet": "Chelsea'nin bu maç öncesi güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+     "ozet": "Chelsea'de Cole Palmer yedek kulübesinde yer alırken, João Pedro sakatlığını atarak maça yedekler arasında başladı."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Aston Villa'nın bu maç öncesi güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+     "ozet": "Aston Villa'nın bu maç öncesinde önemli bir eksik veya sakat oyuncu raporu bulunmuyor."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-21T12:47Z",
-    "hash": "d5cf93b46ddb"
+    "at": "2026-12-21T19:38Z",
+    "hash": "f109da05e996"
    }
   },
   "T1|2026-10-26|Besiktas|Buyuksehyr": {
@@ -30186,101 +30186,101 @@
    "kickoff": "2026-12-20T13:00Z"
   },
   "T1|2026-12-21|Trabzonspor|Kocaelispor": {
-   "fetched_at": "2026-12-21T12:47Z",
-   "kickoff": "2026-12-21T17:00Z",
-   "home": [
-    {
-     "title": "TRABZONSPOR-KOCAELİSPOR MAÇI HANGİ KANALDA? Trabzonspor-Kocaelispor maçı ne zaman, saat kaçta? Trabzonspor - Kocaelispor maç kadrosu-ilk 11’ler!",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3MzQ1o3WFh3YnJhd1diMTVfWTFsZEhGSS1pdDZ0b1p2RVBnajVJc0pXQkU4YzBncUg0Y1RpN3V3TmJ5SkpvcXp0V25YVUJ2OWd6UlMyRDBBeVNxRnJrdnpvY1B6cWxyekdIXzhfTDVDX3htUXlPeTBtWWpXSVhHSkV3eUhkUkpCY2dkX0x2emxrcEpmYzdOTnpUeGE3dklPMnBjczlqLUdUZm55RWYtWGVFejBJV3FJS0I0anBDX29Wcm9FMngxalZQY28wbG5ITENERk1jV0lIRGVfUXZVMlMwS3VEeVZXakVBb1RNeXpLbm9FRHc?oc=5",
-     "at": "2026-12-21T12:08Z",
-     "eksik": false
-    },
-    {
-     "title": "Muçi neden kadroda yok? Trabzonspor - Kocaelispor maçı öncesi",
-     "source": "Haberci TV",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlZEZF91SFI2MWhRQWJkN0pfU3pjcmh5TlFoQ1JFaVl0ank1am5JV0kzZVNBV1JIOVBPZURZbXdSRUEwOWdLcUFVNjQ1Y1lvcGJwbTdnU1BtaFdKb1hDdTh3Yy1jSV9jV2IxamNPVFp2YTlQOXNxbmNwNXY1ODZCS1pkc08xZ1Z1ZmJWRmRiYjE?oc=5",
-     "at": "2026-12-21T12:00Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor'da Maç Öncesi Ernest Muçi Şoku: Kadroda Yok!",
-     "source": "politikam.com",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW81c3ZmV1lSMnY5SGNzTUtQWlFRR2hmbnFzNGt5ZE52cFNkRG92LWdHTHZlVDAwSFpIWWVJT0YyUFlfQTZJYzZZXy1tbGhQYlcySmFUNXRFRFhMbUZsc2k2WllKOGR3ZHpReWpFNzNyQ0dvbXR2Z1BHZ0ZBS29NU0FTNmM5ZW5HS1hMT0ozYVg?oc=5",
-     "at": "2026-12-21T11:54Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor’da Muçi, Kocaelispor maçında kadroda yok",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0hXU3FBZFBFc3k5TnlQX0dsZ0NDTGtYNzE2QmIwQTNfRzItdzJzNzNybkJVX2RIUVJRZWI2OFNBMHBES1d5aXdaVTJ2SXM1Q2dkaF9jQ3VkaS01R1dZSUNSSE9jY0w1eXdaOGxMalowSjFXSWxXWVdHVGZ3ZnJyZ3J2WWhPYURJbTNycHlQYw?oc=5",
-     "at": "2026-12-21T11:37Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor'da şok sakatlık: Kocaelispor'a karşı forma giyemeyecek",
-     "source": "Odatv",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2hBU3ZZaXF3RFVfeUZ0QkJYekV5ZEl4ZWNWQkplX0tUYzBfZGlwNHh3d05iZ01FUU1keTRFYS1xem9INkRTemRzOEpGRmFxQW9TMnFRX3FHbW14T3N5cEkxUFRRRklhUEg3ZzllVzlnXzFTRGtfLVNLSFB0SmlENXg3cHJvd1gyTnB6N0ttcXd4d2hSMWI5T1dYYVN0Z2pRMkE?oc=5",
-     "at": "2026-12-21T11:23Z",
-     "eksik": true
-    }
-   ],
-   "away": [
-    {
-     "title": "TRABZONSPOR-KOCAELİSPOR MAÇI HANGİ KANALDA? Trabzonspor-Kocaelispor maçı ne zaman, saat kaçta? Trabzonspor - Kocaelispor maç kadrosu-ilk 11’ler!",
-     "source": "CNN Türk",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3MzQ1o3WFh3YnJhd1diMTVfWTFsZEhGSS1pdDZ0b1p2RVBnajVJc0pXQkU4YzBncUg0Y1RpN3V3TmJ5SkpvcXp0V25YVUJ2OWd6UlMyRDBBeVNxRnJrdnpvY1B6cWxyekdIXzhfTDVDX3htUXlPeTBtWWpXSVhHSkV3eUhkUkpCY2dkX0x2emxrcEpmYzdOTnpUeGE3dklPMnBjczlqLUdUZm55RWYtWGVFejBJV3FJS0I0anBDX29Wcm9FMngxalZQY28wbG5ITENERk1jV0lIRGVfUXZVMlMwS3VEeVZXakVBb1RNeXpLbm9FRHc?oc=5",
-     "at": "2026-12-21T12:08Z",
-     "eksik": false
-    },
-    {
-     "title": "Muçi neden kadroda yok? Trabzonspor - Kocaelispor maçı öncesi",
-     "source": "Haberci TV",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlZEZF91SFI2MWhRQWJkN0pfU3pjcmh5TlFoQ1JFaVl0ank1am5JV0kzZVNBV1JIOVBPZURZbXdSRUEwOWdLcUFVNjQ1Y1lvcGJwbTdnU1BtaFdKb1hDdTh3Yy1jSV9jV2IxamNPVFp2YTlQOXNxbmNwNXY1ODZCS1pkc08xZ1Z1ZmJWRmRiYjE?oc=5",
-     "at": "2026-12-21T12:00Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor'da Maç Öncesi Ernest Muçi Şoku: Kadroda Yok!",
-     "source": "politikam.com",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW81c3ZmV1lSMnY5SGNzTUtQWlFRR2hmbnFzNGt5ZE52cFNkRG92LWdHTHZlVDAwSFpIWWVJT0YyUFlfQTZJYzZZXy1tbGhQYlcySmFUNXRFRFhMbUZsc2k2WllKOGR3ZHpReWpFNzNyQ0dvbXR2Z1BHZ0ZBS29NU0FTNmM5ZW5HS1hMT0ozYVg?oc=5",
-     "at": "2026-12-21T11:54Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor’da Muçi, Kocaelispor maçında kadroda yok",
-     "source": "Canlı Gaste",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0hXU3FBZFBFc3k5TnlQX0dsZ0NDTGtYNzE2QmIwQTNfRzItdzJzNzNybkJVX2RIUVJRZWI2OFNBMHBES1d5aXdaVTJ2SXM1Q2dkaF9jQ3VkaS01R1dZSUNSSE9jY0w1eXdaOGxMalowSjFXSWxXWVdHVGZ3ZnJyZ3J2WWhPYURJbTNycHlQYw?oc=5",
-     "at": "2026-12-21T11:37Z",
-     "eksik": true
-    },
-    {
-     "title": "Trabzonspor'da şok sakatlık: Kocaelispor'a karşı forma giyemeyecek",
-     "source": "Odatv",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2hBU3ZZaXF3RFVfeUZ0QkJYekV5ZEl4ZWNWQkplX0tUYzBfZGlwNHh3d05iZ01FUU1keTRFYS1xem9INkRTemRzOEpGRmFxQW9TMnFRX3FHbW14T3N5cEkxUFRRRklhUEg3ZzllVzlnXzFTRGtfLVNLSFB0SmlENXg3cHJvd1gyTnB6N0ttcXd4d2hSMWI5T1dYYVN0Z2pRMkE?oc=5",
-     "at": "2026-12-21T11:23Z",
-     "eksik": true
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [
-      {
-       "oyuncu": "Ernest Muçi",
-       "neden": "sakat",
-       "onem": "kilit"
-      }
-     ],
-     "ozet": "Trabzonspor'da sakatlığı bulunan Ernest Muçi, Kocaelispor maçında kadroda yer alamayacak."
-    },
+    "at": "2026-12-21T12:47Z",
     "away": {
      "eksikler": [],
      "ozet": "Kocaelispor cephesinde maça saatler kala bildirilen önemli bir eksik bulunmuyor."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-21T12:47Z",
-    "hash": "a3ae94a080ab"
-   }
+    "hash": "a3ae94a080ab",
+    "home": {
+     "eksikler": [
+      {
+       "neden": "sakat",
+       "onem": "kilit",
+       "oyuncu": "Ernest Muçi"
+      }
+     ],
+     "ozet": "Trabzonspor'da sakatlığı bulunan Ernest Muçi, Kocaelispor maçında kadroda yer alamayacak."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-21T12:08Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3MzQ1o3WFh3YnJhd1diMTVfWTFsZEhGSS1pdDZ0b1p2RVBnajVJc0pXQkU4YzBncUg0Y1RpN3V3TmJ5SkpvcXp0V25YVUJ2OWd6UlMyRDBBeVNxRnJrdnpvY1B6cWxyekdIXzhfTDVDX3htUXlPeTBtWWpXSVhHSkV3eUhkUkpCY2dkX0x2emxrcEpmYzdOTnpUeGE3dklPMnBjczlqLUdUZm55RWYtWGVFejBJV3FJS0I0anBDX29Wcm9FMngxalZQY28wbG5ITENERk1jV0lIRGVfUXZVMlMwS3VEeVZXakVBb1RNeXpLbm9FRHc?oc=5",
+     "source": "CNN Türk",
+     "title": "TRABZONSPOR-KOCAELİSPOR MAÇI HANGİ KANALDA? Trabzonspor-Kocaelispor maçı ne zaman, saat kaçta? Trabzonspor - Kocaelispor maç kadrosu-ilk 11’ler!"
+    },
+    {
+     "at": "2026-12-21T12:00Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlZEZF91SFI2MWhRQWJkN0pfU3pjcmh5TlFoQ1JFaVl0ank1am5JV0kzZVNBV1JIOVBPZURZbXdSRUEwOWdLcUFVNjQ1Y1lvcGJwbTdnU1BtaFdKb1hDdTh3Yy1jSV9jV2IxamNPVFp2YTlQOXNxbmNwNXY1ODZCS1pkc08xZ1Z1ZmJWRmRiYjE?oc=5",
+     "source": "Haberci TV",
+     "title": "Muçi neden kadroda yok? Trabzonspor - Kocaelispor maçı öncesi"
+    },
+    {
+     "at": "2026-12-21T11:54Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW81c3ZmV1lSMnY5SGNzTUtQWlFRR2hmbnFzNGt5ZE52cFNkRG92LWdHTHZlVDAwSFpIWWVJT0YyUFlfQTZJYzZZXy1tbGhQYlcySmFUNXRFRFhMbUZsc2k2WllKOGR3ZHpReWpFNzNyQ0dvbXR2Z1BHZ0ZBS29NU0FTNmM5ZW5HS1hMT0ozYVg?oc=5",
+     "source": "politikam.com",
+     "title": "Trabzonspor'da Maç Öncesi Ernest Muçi Şoku: Kadroda Yok!"
+    },
+    {
+     "at": "2026-12-21T11:37Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0hXU3FBZFBFc3k5TnlQX0dsZ0NDTGtYNzE2QmIwQTNfRzItdzJzNzNybkJVX2RIUVJRZWI2OFNBMHBES1d5aXdaVTJ2SXM1Q2dkaF9jQ3VkaS01R1dZSUNSSE9jY0w1eXdaOGxMalowSjFXSWxXWVdHVGZ3ZnJyZ3J2WWhPYURJbTNycHlQYw?oc=5",
+     "source": "Canlı Gaste",
+     "title": "Trabzonspor’da Muçi, Kocaelispor maçında kadroda yok"
+    },
+    {
+     "at": "2026-12-21T11:23Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2hBU3ZZaXF3RFVfeUZ0QkJYekV5ZEl4ZWNWQkplX0tUYzBfZGlwNHh3d05iZ01FUU1keTRFYS1xem9INkRTemRzOEpGRmFxQW9TMnFRX3FHbW14T3N5cEkxUFRRRklhUEg3ZzllVzlnXzFTRGtfLVNLSFB0SmlENXg3cHJvd1gyTnB6N0ttcXd4d2hSMWI5T1dYYVN0Z2pRMkE?oc=5",
+     "source": "Odatv",
+     "title": "Trabzonspor'da şok sakatlık: Kocaelispor'a karşı forma giyemeyecek"
+    }
+   ],
+   "fetched_at": "2026-12-21T12:47Z",
+   "home": [
+    {
+     "at": "2026-12-21T12:08Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3MzQ1o3WFh3YnJhd1diMTVfWTFsZEhGSS1pdDZ0b1p2RVBnajVJc0pXQkU4YzBncUg0Y1RpN3V3TmJ5SkpvcXp0V25YVUJ2OWd6UlMyRDBBeVNxRnJrdnpvY1B6cWxyekdIXzhfTDVDX3htUXlPeTBtWWpXSVhHSkV3eUhkUkpCY2dkX0x2emxrcEpmYzdOTnpUeGE3dklPMnBjczlqLUdUZm55RWYtWGVFejBJV3FJS0I0anBDX29Wcm9FMngxalZQY28wbG5ITENERk1jV0lIRGVfUXZVMlMwS3VEeVZXakVBb1RNeXpLbm9FRHc?oc=5",
+     "source": "CNN Türk",
+     "title": "TRABZONSPOR-KOCAELİSPOR MAÇI HANGİ KANALDA? Trabzonspor-Kocaelispor maçı ne zaman, saat kaçta? Trabzonspor - Kocaelispor maç kadrosu-ilk 11’ler!"
+    },
+    {
+     "at": "2026-12-21T12:00Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlZEZF91SFI2MWhRQWJkN0pfU3pjcmh5TlFoQ1JFaVl0ank1am5JV0kzZVNBV1JIOVBPZURZbXdSRUEwOWdLcUFVNjQ1Y1lvcGJwbTdnU1BtaFdKb1hDdTh3Yy1jSV9jV2IxamNPVFp2YTlQOXNxbmNwNXY1ODZCS1pkc08xZ1Z1ZmJWRmRiYjE?oc=5",
+     "source": "Haberci TV",
+     "title": "Muçi neden kadroda yok? Trabzonspor - Kocaelispor maçı öncesi"
+    },
+    {
+     "at": "2026-12-21T11:54Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW81c3ZmV1lSMnY5SGNzTUtQWlFRR2hmbnFzNGt5ZE52cFNkRG92LWdHTHZlVDAwSFpIWWVJT0YyUFlfQTZJYzZZXy1tbGhQYlcySmFUNXRFRFhMbUZsc2k2WllKOGR3ZHpReWpFNzNyQ0dvbXR2Z1BHZ0ZBS29NU0FTNmM5ZW5HS1hMT0ozYVg?oc=5",
+     "source": "politikam.com",
+     "title": "Trabzonspor'da Maç Öncesi Ernest Muçi Şoku: Kadroda Yok!"
+    },
+    {
+     "at": "2026-12-21T11:37Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0hXU3FBZFBFc3k5TnlQX0dsZ0NDTGtYNzE2QmIwQTNfRzItdzJzNzNybkJVX2RIUVJRZWI2OFNBMHBES1d5aXdaVTJ2SXM1Q2dkaF9jQ3VkaS01R1dZSUNSSE9jY0w1eXdaOGxMalowSjFXSWxXWVdHVGZ3ZnJyZ3J2WWhPYURJbTNycHlQYw?oc=5",
+     "source": "Canlı Gaste",
+     "title": "Trabzonspor’da Muçi, Kocaelispor maçında kadroda yok"
+    },
+    {
+     "at": "2026-12-21T11:23Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2hBU3ZZaXF3RFVfeUZ0QkJYekV5ZEl4ZWNWQkplX0tUYzBfZGlwNHh3d05iZ01FUU1keTRFYS1xem9INkRTemRzOEpGRmFxQW9TMnFRX3FHbW14T3N5cEkxUFRRRklhUEg3ZzllVzlnXzFTRGtfLVNLSFB0SmlENXg3cHJvd1gyTnB6N0ttcXd4d2hSMWI5T1dYYVN0Z2pRMkE?oc=5",
+     "source": "Odatv",
+     "title": "Trabzonspor'da şok sakatlık: Kocaelispor'a karşı forma giyemeyecek"
+    }
+   ],
+   "kickoff": "2026-12-21T17:00Z"
   }
  },
  "coupon_types": {
