@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:34Z",
+ "updated_at": "2026-12-21T22:41Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11,22 +11,22 @@
  },
  "stats": {
   "genel": {
-   "n": 291,
+   "n": 292,
    "correct": 147,
-   "accuracy": 0.5052,
-   "rps": 0.2083,
-   "brier": 0.5972,
-   "log_loss": 0.9993,
-   "odds_accuracy": 0.5326
+   "accuracy": 0.5034,
+   "rps": 0.2089,
+   "brier": 0.5981,
+   "log_loss": 1.0007,
+   "odds_accuracy": 0.5308
   },
   "canli": {
-   "n": 140,
+   "n": 141,
    "correct": 77,
-   "accuracy": 0.55,
-   "rps": 0.1947,
-   "brier": 0.574,
-   "log_loss": 0.9646,
-   "odds_accuracy": 0.55
+   "accuracy": 0.5461,
+   "rps": 0.1962,
+   "brier": 0.5761,
+   "log_loss": 0.9677,
+   "odds_accuracy": 0.5461
   },
   "lig": {
    "T1": {
@@ -39,23 +39,23 @@
     "odds_accuracy": 0.594
    },
    "E0": {
-    "n": 158,
+    "n": 159,
     "correct": 75,
-    "accuracy": 0.4747,
-    "rps": 0.2108,
-    "brier": 0.6289,
-    "log_loss": 1.0445,
-    "odds_accuracy": 0.481
+    "accuracy": 0.4717,
+    "rps": 0.212,
+    "brier": 0.6305,
+    "log_loss": 1.0468,
+    "odds_accuracy": 0.478
    }
   },
   "son_30_gun": {
-   "n": 81,
+   "n": 82,
    "correct": 44,
-   "accuracy": 0.5432,
-   "rps": 0.1893,
-   "brier": 0.5773,
-   "log_loss": 0.9702,
-   "odds_accuracy": 0.5432
+   "accuracy": 0.5366,
+   "rps": 0.1918,
+   "brier": 0.5809,
+   "log_loss": 0.9755,
+   "odds_accuracy": 0.5366
   },
   "guven": {
    "50%+": {
@@ -14520,15 +14520,15 @@
    "f_a_sot": 5.27,
    "f_h_rest": 9.0,
    "f_a_rest": 8.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 0.0,
+   "ftag": 2.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 0.0,
    "mk_h": 0.4732,
    "mk_d": 0.2537,
    "mk_a": 0.2731,
@@ -30290,14 +30290,14 @@
  },
  "coupon_stats": {
   "dusuk": {
-   "n": 26,
+   "n": 27,
    "won": 15,
-   "net": -5.88
+   "net": -6.88
   },
   "orta": {
-   "n": 20,
+   "n": 21,
    "won": 7,
-   "net": -3.06
+   "net": -4.06
   },
   "riskli": {
    "n": 27,
@@ -30327,7 +30327,7 @@
    "id": "dusuk-202612211247",
    "type": "dusuk",
    "created_at": "2026-12-21T12:47Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 1.47,
    "prob": 0.6508,
@@ -30352,7 +30352,7 @@
      "market": "CS",
      "prob": 0.7513,
      "odds": 1.32,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -32780,7 +32780,7 @@
    "id": "orta-202612211247",
    "type": "orta",
    "created_at": "2026-12-21T12:47Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 2.34,
    "prob": 0.3978,
@@ -32805,7 +32805,7 @@
      "market": "OU",
      "prob": 0.6124,
      "odds": 1.56,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -34510,7 +34510,7 @@
      "market": "1X2",
      "prob": 0.4775,
      "odds": 2.02,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -34565,7 +34565,7 @@
      "market": "1X2",
      "prob": 0.4873,
      "odds": 1.97,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
