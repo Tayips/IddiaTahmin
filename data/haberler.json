@@ -7169,36 +7169,46 @@
  },
  "E0|2026-12-26|Aston Villa|Leeds": {
   "ai": {
-   "at": "2026-12-24T16:59Z",
+   "at": "2026-12-24T18:03Z",
    "away": {
+    "eksikler": [],
+    "ozet": "Leeds United cephesinde bu maç öncesi öne çıkan önemli bir eksik bulunmuyor."
+   },
+   "hash": "74d9d80b213b",
+   "home": {
     "eksikler": [
      {
       "neden": "cezalı",
       "onem": "ilk11",
       "oyuncu": "Gomes"
-     },
-     {
-      "neden": "cezalı",
-      "onem": "kilit",
-      "oyuncu": "Ampadu"
      }
     ],
-    "ozet": "Leeds United'da Gomes ve Ampadu cezaları nedeniyle bu maçta forma giyemeyecek."
-   },
-   "hash": "38cebafeb742",
-   "home": {
-    "eksikler": [
-     {
-      "neden": "sakat",
-      "onem": "rotasyon",
-      "oyuncu": "Victor Lindelöf"
-     }
-    ],
-    "ozet": "Aston Villa cephesinde Victor Lindelöf'ün sahalara dönüşü yakılaşsa da Leeds United maçında forma giyemeyeceği doğrulandı."
+    "ozet": "Aston Villa'da Gomes cezası sebebiyle Leeds United karşısında forma giyemeyecek."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2026-12-24T17:17Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUU1MZFhOcTNzSlBhVW1fdnJjZUtQTXRITkp6T25YdWI1eGVaVTJwRF9vTWFkd2FPbnctSnlSbXU0aVdiYld3dmU5V0RNN0l2YUFUa0xEelFidGt4b2s2Z19PWVZrdnpkR2lheGF3MmNWbUpvdUtkSHQwNEhQRDlySWhZX2NFcXFxVkN4WTZJRkJ3Z0M1V1g1SFNFZXNEUQ?oc=5",
+    "source": "Aston Villa Review",
+    "title": "Aston Villa team news, predicted line-up, TV details and match preview for Boxing Day match v Leeds United"
+   },
+   {
+    "at": "2026-12-24T17:12Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0dURmQjlIZGx1RE9TQlFCc3JQeXNaZ1kwUC1UMlZ4ZmpWLUZMYkhobkgweE5Fek9GVjR4VWUyRHZicGF2OWllU0NzNkRXVjJaSUo4TFJLc19lQ3l3UUdpVTJtby1YUjA?oc=5",
+    "source": "cwibc.co.id",
+    "title": "Aston Villa Face Leeds Without Gomes and Three Injured Players"
+   },
+   {
+    "at": "2026-12-24T17:12Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ObVpVV3M2MDE5Y0lNVThUYTJPYkYwcTdHd01uWXQ1WlJTYnhlaThvQklKbGVnS3A0TXlLTVdjZ0dEd2drRUUwamI3Rm1IV19wSi02Vm5OVVdKdTF6a2tkTkFVMU1wWmM?oc=5",
+    "source": "Demokratis.co.id",
+    "title": "Leeds Target Villa Victory as Emery Confirms Injury Absences"
+   },
    {
     "at": "2026-12-24T16:50Z",
     "eksik": true,
@@ -7212,31 +7222,31 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWh0R2dDUkZ5SS15V2kxWDJEcTNselBKSGdUOUJTWkVVZUFjZ2lrVklETjl4Xzl6ekxYMWhHNGQtYzR6dU9HdTFkWlpZWlNjSnJBTEFNYnVlNlhTczRMWW1JNDV3VkF1REdIV3JYZ0RjV084eS1pajRXYkFnS1ktNU5HSnB2TGk3QmFuLW14cncwNGFnU1pEVmxvczVnSy1Qc09rU3BkWUVuQTJfT25PQg?oc=5",
     "source": "Yorkshire Evening Post",
     "title": "Leeds backed to land Villa result with ‘big shout’ & Bahoya Christmas prediction"
-   },
-   {
-    "at": "2026-12-24T15:45Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZi05bkNiNkxGOWFURkVueVQzWXlzMzNxUWRsbHRLc21FRTBkaDJlZTE2MjlPUjgyOUpUWXZhUjNWcFVKVVhyOXYtb0RsS1A2YU13NktHMkx0NHo4dVY1SUtVcUJTZWV0WXlibEo3LWlSX3R0OEN0SVQ2UUdPT0JzYVdMZ0JIZkZoXzZzdWFjNDBCYXcyN0NpWnpoTUh0REN3UFpQSmZScXk?oc=5",
-    "source": "The False 9",
-    "title": "Aston Villa vs Leeds United Lineups and Team News: Gomes and Ampadu Banned"
-   },
-   {
-    "at": "2026-12-24T15:10Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZnF3UHk2djByVm1hVGRSb2djeDNuY0N0Y1FFVkVSZkgxSVNuSkNaOXhVdG5uOGhMVWtfbDlQYWF0S1o5ajFpYVphemJBcmJrVm9KOVNzYWNqQkVCckp0OXJuSDRWb3FoUmU2SDNjSDg5a05DS2tNLUZTRUFDbG50VFpjS1RWRDBfTXlCRmJqdTFPSzZiLTg0a3NwTWk0SDhrb0lfTGxJYkxRWXZ4eUxSOXRHeTh5SFEwVm1fR09wSExLc05FX3c?oc=5",
-    "source": "Yorkshire Evening Post",
-    "title": "‘They are fantastic’: Emery’s Leeds verdict amid triple Villa injury update"
-   },
-   {
-    "at": "2026-12-24T15:03Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0YyemhXWld4d210dHotc0lRSWJiaTd1WTg3TE1hcGc4VGRVaEREeGZyNElGeEFwU3dtSzFFQ2dDOGk1a0NBVi1qbUNvdm5LNDZOZk5yMVhySGxQTzBRUzZmUy1vNTRGUXh2TWR1QzZTdVVZenJaOHB2XzBYYWtiMkloQ1dqbGxpcExTTjNCUlkyWHc4cU04RGs0eHRIbVNmeEVCZkxUUlJSNGd2bi1UX1phb1p3R2tWTmdadllTWktOZnlWTEE?oc=5",
-    "source": "FootballPredictions.com",
-    "title": "Aston Villa vs Leeds United Prediction, Betting Tips, Odds & Lineups (26 Dec 2026)"
    }
   ],
-  "fetched_at": "2026-12-24T16:59Z",
+  "fetched_at": "2026-12-24T18:03Z",
   "home": [
+   {
+    "at": "2026-12-24T17:17Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUU1MZFhOcTNzSlBhVW1fdnJjZUtQTXRITkp6T25YdWI1eGVaVTJwRF9vTWFkd2FPbnctSnlSbXU0aVdiYld3dmU5V0RNN0l2YUFUa0xEelFidGt4b2s2Z19PWVZrdnpkR2lheGF3MmNWbUpvdUtkSHQwNEhQRDlySWhZX2NFcXFxVkN4WTZJRkJ3Z0M1V1g1SFNFZXNEUQ?oc=5",
+    "source": "Aston Villa Review",
+    "title": "Aston Villa team news, predicted line-up, TV details and match preview for Boxing Day match v Leeds United"
+   },
+   {
+    "at": "2026-12-24T17:13Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUWljTWZTek5vNzZFejhndGpHZ2FyTG9HR19TQ0tDal9YUVFUcWRZTndwSHJMT093cWdteWVLSjJLZ0gyczFOYktkVHRKS2I2SmFQdjlSVFdnSXlIVmZiVFZxeFhtQ2t3LWVYWHV2b0NGUQ?oc=5",
+    "source": "Dave.Sport",
+    "title": "Aston Villa News Today: Emery wants Villa Park ‘fortress’ for Leeds as Gomes suspended and midfield links build"
+   },
+   {
+    "at": "2026-12-24T17:12Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0dURmQjlIZGx1RE9TQlFCc3JQeXNaZ1kwUC1UMlZ4ZmpWLUZMYkhobkgweE5Fek9GVjR4VWUyRHZicGF2OWllU0NzNkRXVjJaSUo4TFJLc19lQ3l3UUdpVTJtby1YUjA?oc=5",
+    "source": "cwibc.co.id",
+    "title": "Aston Villa Face Leeds Without Gomes and Three Injured Players"
+   },
    {
     "at": "2026-12-24T15:59Z",
     "eksik": false,
@@ -7250,39 +7260,18 @@
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTTFPRHRycFB5VTcxRWF5VmgySnhGeXJRQzV5a3VMRFJmR05HM2w3TlQxMjQ0cHhaSmFTcnVFak1pNG12b2RNR0UzdUpSLXRJWkE0LVBDOTZHcTlfcGJuWGl5VnY0Qk9HcDJ3empBV1hiSUVXTk1VTnZ6T1B2ZUVSR2toVWEyU3VUVFZ6YVZkQXRSUFYwU0lyZHdvNjhaQS1vUEpNUGtTUFNIMC13ejRYRFZkVFJFcmFBdnJDMVVkLWJyYzMyaVdnOUZfSGZObkc5MHE2SQ?oc=5",
     "source": "Sports Mole",
     "title": "Emiliano Buendia: Aston Villa playmaker's future 'turns murky' as Turkish heavyweights 'weigh' move"
-   },
-   {
-    "at": "2026-12-24T15:10Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZnF3UHk2djByVm1hVGRSb2djeDNuY0N0Y1FFVkVSZkgxSVNuSkNaOXhVdG5uOGhMVWtfbDlQYWF0S1o5ajFpYVphemJBcmJrVm9KOVNzYWNqQkVCckp0OXJuSDRWb3FoUmU2SDNjSDg5a05DS2tNLUZTRUFDbG50VFpjS1RWRDBfTXlCRmJqdTFPSzZiLTg0a3NwTWk0SDhrb0lfTGxJYkxRWXZ4eUxSOXRHeTh5SFEwVm1fR09wSExLc05FX3c?oc=5",
-    "source": "Yorkshire Evening Post",
-    "title": "‘They are fantastic’: Emery’s Leeds verdict amid triple Villa injury update"
-   },
-   {
-    "at": "2026-12-24T14:45Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOSTc5djRKcTlkOVk0azV4aWs4RFJRckdEb2NfRGNsSWR1d1hWdlc2Qmp1Z29Mc19rQTdpc1VHcjNrQUZpRDVBV01DSzJOQXk0S3RHSjNIdE5FZDRUbWduQ3dyRUxWa0F4SE1JbTBNdw?oc=5",
-    "source": "Dave.Sport",
-    "title": "Aston Villa Transfer Rumour: Villans Handed Conor Gallagher January Boost"
-   },
-   {
-    "at": "2026-12-24T14:35Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejg2OTQ1ZW8zTVFQS2NKSkdESEVibXZ3X295ZGFpZXNsYloxXzRwRmRxN2NoT09vOVlTdTRTdl9IbGx2YzN0ZHpPSWpVX0JhRzlrbzFLNzVqOWp6OWxYR1loZ2lSVTZubERRaGRSYWRNMXNoR2s5SURpdnlpUjhJeDZfN2JpWXlSNGJQNWkwVU0wXzg?oc=5",
-    "source": "AllFootball",
-    "title": "Aston Villa confirm Lindelof close to return, but he will out for Leeds United match"
    }
   ],
   "kickoff": "2026-12-26T12:30Z"
  },
  "E0|2026-12-26|Everton|Sunderland": {
   "ai": {
-   "at": "2026-12-24T16:59Z",
+   "at": "2026-12-24T18:03Z",
    "away": {
     "eksikler": [],
-    "ozet": "Sunderland cephesinde maç öncesi bildirilen kesin bir eksik bulunmuyor."
+    "ozet": "Sunderland cephesinde maçı kaçırma ihtimali olan oyuncularla ilgili güncel kadro raporları henüz netleşmedi."
    },
-   "hash": "8567c19e0e63",
+   "hash": "cb401f014fa2",
    "home": {
     "eksikler": [
      {
@@ -7296,7 +7285,7 @@
       "oyuncu": "James Garner"
      }
     ],
-    "ozet": "Everton'da Christian Norgaard ve James Garner sakatlıkları nedeniyle Sunderland maçında forma giyemeyecek."
+    "ozet": "Everton, Sunderland maçı öncesinde Christian Norgaard ve James Garner gibi önemli isimlerden mahrum kalacak."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
@@ -7323,21 +7312,21 @@
     "title": "PREVIEW | Everton vs Sunderland: team news, lineups, predictions (Premier League 26/12)"
    },
    {
+    "at": "2026-12-24T14:04Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNTV0anNTNFpQVTBXUHdaRXFVQW1zcjkxZ3lNWlZHcUdaSDBVT0J3TFl0SU9JRS1WN3d6alpGTXJSeE9XVWNmQ0pFVU1jam51YmV5cE90UUdFOUNpUHdNZXN0YThObWIwRmxFZVVyOTNKbUhadllKOGZaR1hCT2gyR3kteWxsaEc2ZmZJVkwxVUd0TTdvOG54ZnRXdVN6dW9pQklZekVLd0luVXFDWFBVTnY3RVNELVhQblJHeThQck1yZUZPeDhyUVZTYW5rSGdaTkp1ZA?oc=5",
+    "source": "Sunderland Echo",
+    "title": "Middlesbrough’s away allocation and Sunderland ticket details revealed"
+   },
+   {
     "at": "2026-12-24T12:50Z",
     "eksik": true,
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43NGk4LVZzNUhaQUhNM1IySEtQUXc3RUZpTjluVmNBNXdWTXRydjREd2FlVWJTVkpjVTI0ZTFVTFZ0b1BETmxkZXVpN0RWWGkyU2RYU3JhS3dLeFBUV090bXhMRDFDQ19oTlB2ODItZw?oc=5",
     "source": "Dave.Sport",
     "title": "Everton Injury Update: David Moyes Without Christian Norgaard and James Garner for Sunderland as Winless Run Reaches Six"
-   },
-   {
-    "at": "2026-12-24T12:10Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnpLN3VEMU1TM01sU3ZVa1ZtQ3lRSVlJdDVxcEJ1bXZoaDN2bDNSdlJDYVdXOFMtZU9jemRZTUdCMVdxd0hPbmUxdWh5U3ZUbnlPSm1LaXcta1NWWHBUNlJOSjUtM2l0aVVFQ1BtUUtRQTctampjbm9ybUlHS2doUU1wcU1hbGRYSnk1YzdlY2RLTHpMdkEwajdBQ19GT0tJ0gGmAUFVX3lxTFBmb3paT0ZkSHRDZzFlcjR1ckZqOWNSeUJvbUM5OHBIakREVE43ZDBOVmIzTU1VWWNKV1ZEMVFnZW4xQ0VkTnhjVG9WaGpwV21Mc3Q4NlNfczZVcFFkejdBZEJNYWtyZmxnSG1oeXlCRENFMEc3aGtIQ21mcS12eGNOVDdQVkdwbTU3YUtEWUdsWXdSSmVJaS1zMkFMLXB5UWREUlFTLXc?oc=5",
-    "source": "Manchester Evening News",
-    "title": "Manchester United receive huge team news boost ahead of Premier League clash"
    }
   ],
-  "fetched_at": "2026-12-24T16:59Z",
+  "fetched_at": "2026-12-24T18:03Z",
   "home": [
    {
     "at": "2026-12-24T16:26Z",
@@ -7368,7 +7357,7 @@
     "title": "Everton Transfer Rumour: David Moyes Striker Shortlist Twist as 3 January Targets Ruled Out"
    },
    {
-    "at": "2026-12-24T13:28Z",
+    "at": "2026-12-24T13:33Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEc4UDJRUlU3M2lMV3pRZHpOcXRhX1p1OHhhS0hod0lLM1BlbDd4S0Y0dERCV0RzeUx2azFDRjZvejB2eURGVVVHWUNHVlhjdW5JcjgtYlV4aXpEdVVMWFQ2dVJPSi1yWVVoWmliRmJaRmwxUnVkREdTU0lvaEpCNVdtRjFteU8xM2l6S1A3QlExaGpKX0hOWUhmODdSOWluQkVWUDY2c9IBrAFBVV95cUxPYS1qTWpzV2RVMS00OElTRVNKbks2eGo5MWE1alBCbDZCcDg0ZWtkb2JwaVJFcFJNVU1MWG9rRm1MTW5LQTJuWmI4U1NoX25mMW5tYm8tNlRFb0N2M19DRmxHelhBelRaVjJXR2dIblpkTHdVZzFhaW84WWFYNXNKQ05pRXlCcGRvXzA1dWE2bk10ZTFBanQ3eng2RHgxQm40QXJocGtKa291WjRE?oc=5",
     "source": "Liverpool Echo",
@@ -7379,25 +7368,25 @@
  },
  "E0|2026-12-26|Fulham|Brighton": {
   "ai": {
-   "at": "2026-12-24T16:59Z",
+   "at": "2026-12-24T18:03Z",
    "away": {
     "eksikler": [],
-    "ozet": "Brighton cephesinde de bu karşılaşma öncesi resmi kaynaklara yansıyan eksik veya durumu belirsiz oyuncu bilgisi yer almamaktadır."
+    "ozet": "Brighton cephesinde de maç öncesi rapor edilen güncel bir eksik yer almıyor."
    },
-   "hash": "c9e0d18a7305",
+   "hash": "a4a672964970",
    "home": {
     "eksikler": [],
-    "ozet": "Fulham takımında Fulham - Brighton maçı öncesinde güncel ve doğrulanmış önemli bir sakat veya cezalı oyuncu raporu bulunmamaktadır."
+    "ozet": "Maç öncesi Fulham'da sakat veya cezalı olduğu kesinleşen önemli bir eksik bulunmuyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2026-12-24T16:48Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lVFA4Nkt0NWRRdFB0b1RHN3M3SnNHUXowaGxDVUpBRkZweGpEeDBtdGhLNVZrMnJTZ2Nlbllfc3p1X2lsY2JiNDRzN1FGaVJHa3ppVEdEcGQ1ZzI5TklQZk9KRmhTaFd6S2pOUXhrUkpQTnBoZFBhN0pjbw?oc=5",
-    "source": "Football365",
-    "title": "Liverpool 'still' want Brighton star Yankuba Minteh as Reds attacker looks to escape in January"
+    "at": "2026-12-24T17:56Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVFfLWtrdjFWOEx5VHFIUGdLZm5zWGxvN3BEZ29nQ1JjVER2MVpEQmNMdDZQS3BudnN2RG5rZURoOTVTLUQxdXNob0FrLUFDTnd6R1ZQSjhjb051QjE2LTdMTFl4c2xjVmY3d1NHQkZDZDVRSzZ0ZXZQOGxTcEswa1pqT3AzREtHSU16bXI1c3pPUm1kVjNsN0ZjdDl0bGV5MXpYb1pRRll5Y01TM2xVQ3dKUjVpT212b3lUbk9TaWY2ZTlTc2k1cDVn?oc=5",
+    "source": "Sports Mole",
+    "title": "Fulham injury news: Alvaro Arbeloa provides Emile Smith Rowe, Hugo Larsson fitness updates ahead of Brighton clash"
    },
    {
     "at": "2026-12-24T15:33Z",
@@ -7428,8 +7417,22 @@
     "title": "Fulham vs Brighton & Hove Albion Prediction: The Seagulls will continue their chase for the leaders"
    }
   ],
-  "fetched_at": "2026-12-24T16:59Z",
+  "fetched_at": "2026-12-24T18:03Z",
   "home": [
+   {
+    "at": "2026-12-24T17:56Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVFfLWtrdjFWOEx5VHFIUGdLZm5zWGxvN3BEZ29nQ1JjVER2MVpEQmNMdDZQS3BudnN2RG5rZURoOTVTLUQxdXNob0FrLUFDTnd6R1ZQSjhjb051QjE2LTdMTFl4c2xjVmY3d1NHQkZDZDVRSzZ0ZXZQOGxTcEswa1pqT3AzREtHSU16bXI1c3pPUm1kVjNsN0ZjdDl0bGV5MXpYb1pRRll5Y01TM2xVQ3dKUjVpT212b3lUbk9TaWY2ZTlTc2k1cDVn?oc=5",
+    "source": "Sports Mole",
+    "title": "Fulham injury news: Alvaro Arbeloa provides Emile Smith Rowe, Hugo Larsson fitness updates ahead of Brighton clash"
+   },
+   {
+    "at": "2026-12-24T17:35Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbWdkeS00RzlOQ1NnUG0zeGdkLWI2Rnk4Q0NkRDd2clFweDJFa1F0eW5VREo3dTBtS25NYzhyNUFWcW9WVnc0dDVpcThXYVZ2TzlqVi1GX215eW9LN2Y4bGM2OURyXzRzVy1Jc0VvSndueENjNV91bG1JWU40ejNPVzFBdUdNVHljT2M1X09lVmRGbkY2eUFTb2txd2VfbVZZdFdUZXVhZXBjMEFCV1RhUURMMmVKQXg5Q0tzQWtzUVFGNk1pVFEyS2NaSkxmUQ?oc=5",
+    "source": "RatingBet",
+    "title": "Fulham vs Brighton & Hove Albion prediction: teams form analysis, possible lineups on December 26, 2026"
+   },
    {
     "at": "2026-12-24T15:45Z",
     "eksik": false,
@@ -7450,39 +7453,123 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVlRXRmFTY2I0YktvY05SSXZCaFpybmpmbXJJN2k5NkR1enE1Z0V5NkphUEt3ZUhjVTVMRlFFU3lIY3ZlWFkwSWtuRnhGTUNRREloSVVhNkNtSzNnMk56RkRsZjh1Ymw4cUlaVUZ2MnZvTDR1ZzlUNGNBVUE2Mk1Zbnl5UmR2YUw3Z05DRU9XaFhGU0Z1RWRESFp2RlZISEtGOEppUXh5d0NOMWRtZjRnXy0wSS1DbnktN1NNQU5vN2lMdUkzWmxkRHFUYmU0Zw?oc=5",
     "source": "playmakerstats.com",
     "title": "PREVIEW | Fulham vs Brighton & Hove Albion: team news, lineups, predictions (Premier League 26/12)"
-   },
-   {
-    "at": "2026-12-24T14:05Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3JYVFJvdGhQN0hNcjZfZ3p4c29xU3VPaWVSVUFzSlJXWUI0SzlCTURYYUM4QW9fcUk5TnFiVnNpVHpRaDltNWdKWEJhOUpkSmZKY0J4bXNBa2F6UGkxSHN0cHMzeTc4Y0F0bHpWdkdnSW9CUnZnUkxfd1laS2VNSnZnTjIxVUp5RVFqelR1THc?oc=5",
-    "source": "Yahoo Sports",
-    "title": "PREVIEW | Fulham vs Brighton & Hove Albion: team news, lineups, predictions (Premier League 26/12)"
-   },
-   {
-    "at": "2026-12-24T12:47Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RcmFwXzJyYXVJLUdSZzRfQVl0MS1kS0FEdDd1U3A5aUR0Wm9ncU05ZFVqWjV0V2FzTjltSmNBUERMemZySFNwWlpCZWh6TDlHaF9Xa09UNG5kbC1BTVo4MTB1MTNJb1UwRFhmVGVJWWhCcl9VSFV5TQ?oc=5",
-    "source": "Dave.Sport",
-    "title": "Fulham injury news as Alvaro Arbeloa receives Hugo Larsson boost despite double suspension"
    }
   ],
   "kickoff": "2026-12-26T15:00Z"
  },
- "E0|2026-12-26|Ipswich|Brentford": {
+ "E0|2026-12-26|Hull|Liverpool": {
   "ai": {
-   "at": "2026-12-24T16:59Z",
+   "at": "2026-12-24T18:03Z",
    "away": {
     "eksikler": [],
-    "ozet": "Brentford cephesinde maç öncesi bildirilen önemli bir sakat veya cezalı oyuncu yer almamaktadır."
+    "ozet": "Liverpool takımında maç öncesi sakat veya cezalı oyuncu rapor edilmemiştir."
    },
-   "hash": "4aab50b2e1eb",
+   "hash": "d476b6651747",
    "home": {
     "eksikler": [],
-    "ozet": "Ipswich Town ve Brentford maçı öncesinde güncel sakatlık veya ceza raporları doğrultusunda resmi ve net bir eksik oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Hull City takımında maç öncesi önemli bir eksik bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2026-12-24T16:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVpndF9Yc1lVd0tHd1JLbFZ6Y3hEcDBkcDhHSUllb0RFbUphM1JjRzdxWmxNYUR2NkRQQk5QUkVsS1pjZHVsLWNHdjEzaGF0cWNpeFVLbFdoVHNxeDN1SXRLRzFJM3NUZERRcnhqU2U5VUl6OTRBLWtoRGpSRUp2a2hBc2R4NXNvNjJPZVBnaw?oc=5",
+    "source": "Yahoo Sports",
+    "title": "PREVIEW | Hull City vs Liverpool: team news, lineups, predictions (Premier League 26/12)"
+   },
+   {
+    "at": "2026-12-24T16:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2dlQWJZNWp0ZjJSbHdVR3dGODdoRTgzTXhZdEZmRHM5ckJiRjBfa2VHMFF6Vjc5NHd6dEdWY1dFZWhlcTZwNUVrNFh6LTRjcnlvcTBETEtLWVZhUmxmUGZJT1JjQ3FDUDFGWU14QV85bDZUbGRCN2hMUDRjamlNM3BrSEk3N0MtZkVmRlBTTXhwYklLQmxDX1p0bw?oc=5",
+    "source": "This Is Anfield",
+    "title": "Hull vs. Liverpool Preview: Team News, Lineups, TV Info & More"
+   },
+   {
+    "at": "2026-12-24T16:02Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjBNd042LW1hUGN0Z0ZnZ3R1eTNXcGRjUkQ5ZS0yT0IybER1bmZ2al9wMS1VbC1QeGxQVWhHR3V0MEdQMzVSTjZRTmNlQnB3S2JDZDZUUDZrVy1fYXozVVkzUUtGUmhyR3ppRkJuZE1FMTg2RHB1R1FMSm9wVndrX2d0RWV4R2MzZzdIU0w0TTgyYWxUbkwwU1FxRF9pY1l6OTN6SlZpQ0tYWW10M29IcElMUkg3R2h0d0hzUG5NbUg1WU8ydDgzUWkxZHFkdkVx?oc=5",
+    "source": "The Liverpool Offside",
+    "title": "Liverpool to Appoint New Technical Director After January Window"
+   },
+   {
+    "at": "2026-12-24T14:10Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGFCempfd3d3YWlFMm13RW9DLVc5Qk50M2NYSDdQLVJMbHAtOU40ckEwRGcxT0J0bDdYQ3hTZTVEemZadW42ejA1Wm9LVTVLT1Awd0VoZlpmRTNLUnFvazlmVkgzRU9IcEJDWVdZMVFNZEF4X3FWbnN3Ujk3Q3N2ekhMLUJMaFJGN2hTT2xvcTJoeEF2WmNBMTZKdw?oc=5",
+    "source": "ESPN",
+    "title": "Liverpool team news, injury updates vs. Hull City"
+   },
+   {
+    "at": "2026-12-24T13:22Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ0ZkSjVPTGxJUWJUaC1nb1VRdHVFSUcxczU2a0J4X25sSUFlNGdJT1dQSVRXOTlzSm1fb3E3R3NYdUlzbVlfZlc1X1lNbkV6ZmhiNjNGeWM0TWo5YjR4SnE1b1ZKYkNsYUxzblZIQ3dZVTF6ZWYwTXd1SGNlQXMyNkhlSlE1U2tCNHdRZXZvNGxlUENzM2hIUExaNGhPdnZiZWlVQkFsODgzRmNydTd0SjdmdV9pQUtmZHE3YXQ4ZXMyMG1PYXhuNEJaSDU4RG9hbmhGbzEtYXJtc1N0OHc?oc=5",
+    "source": "Racing Post",
+    "title": "Hull vs Liverpool predictions: 4-1 Bet Builder tip, team news and odds"
+   }
+  ],
+  "fetched_at": "2026-12-24T18:03Z",
+  "home": [
+   {
+    "at": "2026-12-24T16:50Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQzFkWWlwWWJPOEYwVnFtM2tHaU4xWm5naHNoTHdxbGZJYjhzVUhDTkM3b0ZpYkhfajFrYWFfU3hOeWpYcy1HTlpKWnRFNk80T3JmNTRFSkNuaGlJSFlwa2toQXZhNTRnbFdOc3hBWE81TDFzRkY3RlVFelRVR0s3WDRHNzZPUTJfcTU0SjdfSUUzUGh6S245dkNhN0FVZzBx?oc=5",
+    "source": "The False 9",
+    "title": "Newcastle vs Man City Lineups and Team News: Burn Doubt, Kovačić Out"
+   },
+   {
+    "at": "2026-12-24T16:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVpndF9Yc1lVd0tHd1JLbFZ6Y3hEcDBkcDhHSUllb0RFbUphM1JjRzdxWmxNYUR2NkRQQk5QUkVsS1pjZHVsLWNHdjEzaGF0cWNpeFVLbFdoVHNxeDN1SXRLRzFJM3NUZERRcnhqU2U5VUl6OTRBLWtoRGpSRUp2a2hBc2R4NXNvNjJPZVBnaw?oc=5",
+    "source": "Yahoo Sports",
+    "title": "PREVIEW | Hull City vs Liverpool: team news, lineups, predictions (Premier League 26/12)"
+   },
+   {
+    "at": "2026-12-24T16:18Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHdYWDZXbnNpRjRyQTBkLVY1Y1U4N3dVdGYxRldjd2x2RWRzQm9oVXd2U0VUcXliWE42blJ0NkJLNndGMkJTZTI4UGoyM2dQNm1kcXcxRFRWcE5xOHJJckJZTWNvd2M4VnZXWTNDd0c4djhQcWpZZGhVaURVM2R1VHdtdElYNDdK?oc=5",
+    "source": "Khel Now",
+    "title": "Hull City vs Liverpool Preview, prediction, injury news & lineups | Premier League Boxing Day 2026-27"
+   },
+   {
+    "at": "2026-12-24T16:03Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2dlQWJZNWp0ZjJSbHdVR3dGODdoRTgzTXhZdEZmRHM5ckJiRjBfa2VHMFF6Vjc5NHd6dEdWY1dFZWhlcTZwNUVrNFh6LTRjcnlvcTBETEtLWVZhUmxmUGZJT1JjQ3FDUDFGWU14QV85bDZUbGRCN2hMUDRjamlNM3BrSEk3N0MtZkVmRlBTTXhwYklLQmxDX1p0bw?oc=5",
+    "source": "This Is Anfield",
+    "title": "Hull vs. Liverpool Preview: Team News, Lineups, TV Info & More"
+   },
+   {
+    "at": "2026-12-24T14:10Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGFCempfd3d3YWlFMm13RW9DLVc5Qk50M2NYSDdQLVJMbHAtOU40ckEwRGcxT0J0bDdYQ3hTZTVEemZadW42ejA1Wm9LVTVLT1Awd0VoZlpmRTNLUnFvazlmVkgzRU9IcEJDWVdZMVFNZEF4X3FWbnN3Ujk3Q3N2ekhMLUJMaFJGN2hTT2xvcTJoeEF2WmNBMTZKdw?oc=5",
+    "source": "ESPN",
+    "title": "Liverpool team news, injury updates vs. Hull City"
+   }
+  ],
+  "kickoff": "2026-12-26T17:30Z"
+ },
+ "E0|2026-12-26|Ipswich|Brentford": {
+  "ai": {
+   "at": "2026-12-24T18:03Z",
+   "away": {
+    "eksikler": [],
+    "ozet": "Brentford takımında Ipswich Town maçı öncesinde bildirilen önemli bir eksik bulunmamaktadır."
+   },
+   "hash": "318983b344c3",
+   "home": {
+    "eksikler": [],
+    "ozet": "Ipswich Town takımında Brentford maçı öncesinde güncel sakat veya cezalı oyuncu bilgisi resmi kaynaklarda yer almamaktadır."
+   },
+   "model": "gemini-3.5-flash-lite (aramasız)"
+  },
+  "away": [
+   {
+    "at": "2026-12-24T17:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc2tMOW90WjBhN3pLc0R1cTd0YlVJUlBGbEZKV0IyZlRKQmdtYlBGRHI5elVzV2FDUjVxUVQ3Mm1GaWZfMGUzdUFnUmUzMGpZaW1uaFZVR0NOSEhGTm1LaHphZWhheUdnNGQ3dlpHQWl3R2Q4eGtwa09jTmRsbk5nbWlBZFgxRjMxdmdVV1Rha0N1SXNXS1N6SGk2ek11V2dudGV3?oc=5",
+    "source": "Brentford FC",
+    "title": "Ipswich Town v Brentford - match preview, kick-off time and more"
+   },
    {
     "at": "2026-12-24T16:50Z",
     "eksik": true,
@@ -7510,17 +7597,24 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUxpeUIzTm1xUGRZNU1fek1xMWVwdTN3LXFUcnZQcTJReUd5T1ZBYkJia2NIalZpbGMxbUpoc0l6ZGxuRm8zSnhWZWJ3RE9DNWpaOU15OE1BeXVQNEF0am5qV2xpZkUtMjIzRXBxN21YTVVObDNhaFFlSkhRc3dtc1RMdXNyTUF6aWxYYUFoMlc?oc=5",
     "source": "Premier League",
     "title": "The Scout’s FPL Gameweek 17 transfer radar"
-   },
-   {
-    "at": "2026-12-24T14:10Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElWMEMxMWxDakxpSzVLOU9IWEc0SzdJaFdWS0hzdzFLeTkxcnpVZkN4ZjhkRmk4cTFQN05rVEdoQ0swOEVPODY1c1ZpUTNFM2RfY0ZLYWJFZXlwcmN1akVKM3c0SnFSdGJTaTlST0NtVzZVcjU0eE0tNWFhREp6X2pseElBeTBYRk0tZkN1UTgzMjQ?oc=5",
-    "source": "Yahoo Sports",
-    "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)"
    }
   ],
-  "fetched_at": "2026-12-24T16:59Z",
+  "fetched_at": "2026-12-24T18:03Z",
   "home": [
+   {
+    "at": "2026-12-24T17:14Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53Qnh6UEJJc3lRWUdWeU9iaXd4Sko0bGt4cHhSTGFsZ2hlVDFNWWVDNm9ZUm1naFUwMVU2ay1pYmJBaG8ycmdRS0J4MmUwLWUwZWt1QVdkTEhGN3o2NUk1b3J3?oc=5",
+    "source": "Dave.Sport",
+    "title": "Anthony Barry stays with England after 10-game Ipswich slump"
+   },
+   {
+    "at": "2026-12-24T17:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc2tMOW90WjBhN3pLc0R1cTd0YlVJUlBGbEZKV0IyZlRKQmdtYlBGRHI5elVzV2FDUjVxUVQ3Mm1GaWZfMGUzdUFnUmUzMGpZaW1uaFZVR0NOSEhGTm1LaHphZWhheUdnNGQ3dlpHQWl3R2Q4eGtwa09jTmRsbk5nbWlBZFgxRjMxdmdVV1Rha0N1SXNXS1N6SGk2ek11V2dudGV3?oc=5",
+    "source": "Brentford FC",
+    "title": "Ipswich Town v Brentford - match preview, kick-off time and more"
+   },
    {
     "at": "2026-12-24T16:18Z",
     "eksik": true,
@@ -7536,44 +7630,51 @@
     "title": "'Ipswich need to act fast' - what next in manager hunt?"
    },
    {
-    "at": "2026-12-24T15:11Z",
+    "at": "2026-12-24T15:55Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEhXb2FUeXFhRDFIaVYzWnVDaFVuWE8wdFNqZnU1bmtDR2dSUVU0OXp6aER1dEtIcUJ1NllzU1lLSE92VGhfdklzRU9lY3RlOGtqcmxFUGFfQndXcUJHZUZ2QVRkbnZGMHc4dFZBZFl4emRWNXJRRXJzVE16eHdEZHBMNS1kQmppNHFQdGRkN2xidWJyM1pOM2ZmdlNHYzRxd000Y25aVkZKR3RmdkZrYVVaNi1IbVZiRXQ5ekwzVVJIaEs5c1dj?oc=5",
-    "source": "playmakerstats.com",
-    "title": "PREVIEW | Ipswich Town vs Brentford: team news, lineups, predictions (Premier League 26/12)"
-   },
-   {
-    "at": "2026-12-24T15:05Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1ctT1VSNHBLWUc2cDJseEhDbmh0djMzUGRaZXdlSGNfWDlKNjhJbmE0YnA4aXM3SWJfM2VzQnNDUzFlVklaMXcyZlhFWHlWRjFhb1hRZjVnSmFpRjZzQlFGYzlCRDhwQlUwTTlQTXg5dHNXbC0welBLb003VjRScTU2bi12ajdaaHdrbQ?oc=5",
-    "source": "premierleaguenewsnow.com",
-    "title": "Chelsea injury news on Joao Pedro before Coventry"
-   },
-   {
-    "at": "2026-12-24T15:04Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMm5mSHhVSTN4aTZSdUsyZWY3SVJNOWYxM0ZJWHBGSVNLWk11WFVNejZrSUNoa1pLY2hGSWEwd1N2VUVDZDBnQy12dzZqQjNoeHh6SUY0UDdKWDh3QXVrS3ZrRS1ZQVQwUDFVZ3E0Nk5kWDlRN1FITE9DTzRsRTRjUGo4LXFad3BpaTczMXBRelZFLTdKaGI0dVdXazRKWFRGbm50TFMybFU0QQ?oc=5",
-    "source": "Fantasy Football Scout",
-    "title": "FPL Gameweek 17 team news: Xmas Eve’s live injury updates"
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHJ1bF9pZzM1OHl1NEkzbEM0YjhxVEE5bHpUMF82bXpVZC1WUm5ObExNd1dyLTYzR2hEWk5ER2t0MGQ1LUZQTGkxS1R3Z2hTZG1HWVloaERXV0ljdmxwc0k5dXVfSnpxVUpLZEIxdVR3OXExT25fWjRMdUJGNUFOYy1sMmRVc3ZXR0l6UklJWQ?oc=5",
+    "source": "Yahoo Sports",
+    "title": "'Ipswich need to act fast' - what next in manager hunt?"
    }
   ],
   "kickoff": "2026-12-26T15:00Z"
  },
  "E0|2026-12-26|Tottenham|Bournemouth": {
   "ai": {
-   "at": "2026-12-24T16:59Z",
+   "at": "2026-12-24T18:03Z",
    "away": {
     "eksikler": [],
-    "ozet": "Bournemouth ekibinde bu maç öncesi güncel sakat veya cezalı oyuncu raporu yer almıyor."
+    "ozet": "Bournemouth cephesinde maç öncesi güncel eksik veya sakat oyuncu bilgisi bulunmuyor."
    },
-   "hash": "7c720e39ecbe",
+   "hash": "7a5dd7714dd4",
    "home": {
     "eksikler": [],
-    "ozet": "Tottenham takımında maça iki gün kala resmi olarak bildirilen önemli bir eksik bulunmuyor."
+    "ozet": "Tottenham cephesinde maç öncesi güncel eksik veya sakat oyuncu bilgisi bulunmuyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2026-12-24T17:48Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDVIQ3dXNzZSUG1UbGNFY1hQUEltSFFZZGhoTE9QVVhLM0ZMT083Q0hna1p5TVM5cm5xOEpua2FnbGtGcV9ORzF2U05sLVBCSnNrVHJOWUJzZXBfSDdxT1JvUU05aDFVN2llb1NPSFhycWlGN0NRakRFQmFFQjZBX2ctb3FFTzZacUJhWGpFaTFuZDJZTkZ1VC1QOVlqSE9fc2ZWRm5yWnFkOHI3MTBaLV93?oc=5",
+    "source": "The False 9",
+    "title": "Tottenham vs Bournemouth Lineups and Team News: Williams-Barnett Back, Tosin Out"
+   },
+   {
+    "at": "2026-12-24T17:27Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmplN0lkcTJZXy03TWYwMmdocWpLUlZmaTU4RFlHWnVLSjhrVzBNUzZoUGhKbkttbzZTLVFDZXVfOUtYcDdfLXp6bUhNQ0hadG1EM2Q0WEZraUZJMGpBVVJqb1NNQnc4Qy11V1oxcEZrWlBSakFaWUF1emUyOVpuWTVBdnZ6bk1rY003RnZhV1RsMzItd0kzbERiMnlZdGM?oc=5",
+    "source": "Yahoo Sports",
+    "title": "How Many Points Should AFC Bournemouth Get In Their Next 5 Games?"
+   },
+   {
+    "at": "2026-12-24T16:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObXg3c2JpN0lxckZwWjhNNEpnU1RHNG1yem5scmZTdDEwOTdMVHVseWhaZFRQV3RIVU9SSGNRUkFyY2FTWUxseldhaGRwLTdsdzMwWVFSeEFYTmstcXEwd19JOVc0ZEFtQnZFUHlfc1prOEEyWXk4VDkxS04zczhPa1BxV1FITkJKSC1VdHVWWEdLd283ZHhEbENwdWdpaWI0YmhlUm9tczhMRjZwRzl3M0F6ZkNZN0E?oc=5",
+    "source": "news.bet365.com",
+    "title": "Tottenham Hotspur v Bournemouth Predictions, Team News & H2H Record"
+   },
    {
     "at": "2026-12-24T16:35Z",
     "eksik": false,
@@ -7587,31 +7688,24 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYm9MbkVzYURYSllxb28xY3RUU19QQ202blZmQWpxbm55cUxlTWtFMjhVUXlDZnFwOXpvSUpZZV93TF8tUXlXZ25YTWNXdXNDMlNUa1MxZ3ZpUXU0MHhjR2c1eHJaejZON2FtY1NpSUI0QkkwU1p5cWd5WEJKZUsxVlhmeTZVZ2xvamhB?oc=5",
     "source": "Khel Now",
     "title": "Tottenham vs Bournemouth Preview, prediction, injury news & lineups | Premier League Boxing Day 2026-27"
-   },
-   {
-    "at": "2026-12-24T14:15Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWJmcm9NYTFEaXNBZnppTm0wWXg2d2RreTRMYUMyOWtIM2N4QktIV3ZSMEthdXpqcU50TGxRd0c4RmFOZy1FeXBnZGdEcDNsX2oza3hUWHQtNjFUcm1sTnJaalAxd3VJd05WR2NDNGt5cnJDVjl0djF6QlpGeHRFaWI1UFc3VmJxc3l4R3hrOUwtRGdNOWtzWg?oc=5",
-    "source": "Yahoo Sports",
-    "title": "PREVIEW | Tottenham vs Bournemouth: team news, lineups, predictions (Premier League 26/12)"
-   },
-   {
-    "at": "2026-12-24T14:00Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjFWMFZvYmxtUmk5eEZlWnRnUmttSEs5Vy1mMnhmMC1CVlJ2SWZRMXpGQ2xubTNNczFhSV93cE05bDNBaFdHTDhoaDFGbzVkS3BHWVNVZjFPeV9mWVpET3lTUFdZdnE5QjdUTkc4RmZjemZod1JNZjRWR1BkdldQYzBmaEVuZmY0XzVwZg?oc=5",
-    "source": "AOL.co.uk",
-    "title": "The Tottenham player Roberto De Zerbi can finally unleash as boost confirmed for Bournemouth"
-   },
-   {
-    "at": "2026-12-24T13:26Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFQtSFh5eXFjemtuNW1DdTRERU5uZzhLdUxyTDl4dUZiNG9qQWpjT2Vxd0RNUVJLcklVVURRcGNlNkZhRnRRVDdoeXRWZ0tkMS00V044YVA0ckJuTDNfakdmTFZWYTRaQzZXQnRfQ1NDSXFna0NaRERhNVF2d3lseHBzQ3JBNnF4akl6eEpFU05FS0hnV2pZbi1Rdk84d1ZteGNUdEtYRlc4RHBLbmgyY1ZBbw?oc=5",
-    "source": "Sports Mole",
-    "title": "Preview: Tottenham Hotspur vs. Bournemouth - prediction, team news, lineups"
    }
   ],
-  "fetched_at": "2026-12-24T16:59Z",
+  "fetched_at": "2026-12-24T18:03Z",
   "home": [
+   {
+    "at": "2026-12-24T17:48Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDVIQ3dXNzZSUG1UbGNFY1hQUEltSFFZZGhoTE9QVVhLM0ZMT083Q0hna1p5TVM5cm5xOEpua2FnbGtGcV9ORzF2U05sLVBCSnNrVHJOWUJzZXBfSDdxT1JvUU05aDFVN2llb1NPSFhycWlGN0NRakRFQmFFQjZBX2ctb3FFTzZacUJhWGpFaTFuZDJZTkZ1VC1QOVlqSE9fc2ZWRm5yWnFkOHI3MTBaLV93?oc=5",
+    "source": "The False 9",
+    "title": "Tottenham vs Bournemouth Lineups and Team News: Williams-Barnett Back, Tosin Out"
+   },
+   {
+    "at": "2026-12-24T16:57Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObXg3c2JpN0lxckZwWjhNNEpnU1RHNG1yem5scmZTdDEwOTdMVHVseWhaZFRQV3RIVU9SSGNRUkFyY2FTWUxseldhaGRwLTdsdzMwWVFSeEFYTmstcXEwd19JOVc0ZEFtQnZFUHlfc1prOEEyWXk4VDkxS04zczhPa1BxV1FITkJKSC1VdHVWWEdLd283ZHhEbENwdWdpaWI0YmhlUm9tczhMRjZwRzl3M0F6ZkNZN0E?oc=5",
+    "source": "news.bet365.com",
+    "title": "Tottenham Hotspur v Bournemouth Predictions, Team News & H2H Record"
+   },
    {
     "at": "2026-12-24T16:35Z",
     "eksik": false,
@@ -7632,20 +7726,6 @@
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SVnRMQUVTdnlwUHV6UWlpcFVsSGZ3Y1pWQVFieW5kSFRfSGJ1WFNRTVhfcV9ZQXBUbndRMzQ4UzJMTUVBT0ZyemFlb1ZsU04zZGhCMjZQQnhpWjhzWW5uQllVUzRDYmp1NUxPMXh3?oc=5",
     "source": "cwibc.co.id",
     "title": "Tottenham Consider Ending Mudryk Loan as Chelsea Reject Recall"
-   },
-   {
-    "at": "2026-12-24T14:22Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYm9MbkVzYURYSllxb28xY3RUU19QQ202blZmQWpxbm55cUxlTWtFMjhVUXlDZnFwOXpvSUpZZV93TF8tUXlXZ25YTWNXdXNDMlNUa1MxZ3ZpUXU0MHhjR2c1eHJaejZON2FtY1NpSUI0QkkwU1p5cWd5WEJKZUsxVlhmeTZVZ2xvamhB?oc=5",
-    "source": "Khel Now",
-    "title": "Tottenham vs Bournemouth Preview, prediction, injury news & lineups | Premier League Boxing Day 2026-27"
-   },
-   {
-    "at": "2026-12-24T14:15Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWJmcm9NYTFEaXNBZnppTm0wWXg2d2RreTRMYUMyOWtIM2N4QktIV3ZSMEthdXpqcU50TGxRd0c4RmFOZy1FeXBnZGdEcDNsX2oza3hUWHQtNjFUcm1sTnJaalAxd3VJd05WR2NDNGt5cnJDVjl0djF6QlpGeHRFaWI1UFc3VmJxc3l4R3hrOUwtRGdNOWtzWg?oc=5",
-    "source": "Yahoo Sports",
-    "title": "PREVIEW | Tottenham vs Bournemouth: team news, lineups, predictions (Premier League 26/12)"
    }
   ],
   "kickoff": "2026-12-26T15:00Z"
