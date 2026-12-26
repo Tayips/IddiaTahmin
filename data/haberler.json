@@ -7442,91 +7442,107 @@
  },
  "E0|2026-12-26|Hull|Liverpool": {
   "ai": {
-   "at": "2026-12-26T15:59Z",
+   "at": "2026-12-26T17:06Z",
    "away": {
-    "eksikler": [],
-    "ozet": "Liverpool'un bu karşılaşma öncesi eksik veya sakat oyuncularına dair güncel güvenilir bir resmi açıklama yer almamaktadır."
+    "eksikler": [
+     {
+      "neden": "sakat",
+      "onem": "kilit",
+      "oyuncu": "Virgil van Dijk"
+     },
+     {
+      "neden": "sakat",
+      "onem": "ilk11",
+      "oyuncu": "Cody Gakpo"
+     },
+     {
+      "neden": "sakat",
+      "onem": "ilk11",
+      "oyuncu": "Bradley Barcola"
+     }
+    ],
+    "ozet": "Liverpool'da Virgil van Dijk, Cody Gakpo ve Bradley Barcola sakatlıkları nedeniyle Hull City karşısında forma giyemeyecek."
    },
-   "hash": "74a775b658f2",
+   "hash": "79e89f8161a0",
    "home": {
     "eksikler": [],
-    "ozet": "Hull City'nin bu maç öncesi güncel sakat veya cezalı oyuncu durumu hakkında doğrulanmış bir eksik raporu bulunmamaktadır."
+    "ozet": "Hull City'de bu maç öncesinde öne çıkan önemli bir eksik veya sakatlık raporu bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2026-12-26T15:56Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVlSaG5IS1hqTTVQbnlfdEY4RnY5bVBSYWJsZjB1Y051NE1YMFZuSGpNOGVnbzZCM1ViM2xSek41c0tudGxvWkt1WjFuYmFabHVJLTcyQmNPRk5pTnVRd1p0bl8xTXl6d2otdFBZRTVJeWFMamkxVmtLX3ZQaXpPenMtcU9zRjYwTkU3MF9FT0ZUN3lMbEtybzVpXy0wU1NINFNLOTVDamXSAa4BQVVfeXFMTUJ3OHF5YU1lQXo5cjBZbFFrV3FQeEF1QURoRmVVNnNFbXZtTF85VWI0dHE0VUhhWnc3ZW51clAzRmppU3lERFp3Ym5zaWRYWktWTWVDXzFVV1c4VUhKVjFfUll5bktrNmN1b0tjU1B4LUp0aXZMWDRVcnF1clBWYTBsaXFVMXNvZWdFVFhybHFYQlJZU2RzUk1WRHNmUGRQN1VoSXdybEp5eXZZV2tB?oc=5",
-    "source": "Liverpool.com",
-    "title": "Two Liverpool players at risk of suspension as Andoni Iraola could face fresh dilemma"
-   },
-   {
-    "at": "2026-12-26T15:46Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRjA3QndVWTExYWloWHRJY2pqMkdXVUpZajhralMtekhXSG4yWDJtUUdocWtvTWJyaHdDSXFmdGxfeERBS0dpRmJza1NXWHNQa1puSkV2M3VhWTJzT2RzaENqVkxZVUlKTzV3WjFJWV84NEJMV3NVZVFHYThfWFRsaU9MTldpakpreWFjX1Y2UGlMX0xNek1mekFDbVZVRUZoN0tIOEF1dE5YdGJwbUVJb3lJWTN0bEFWSldvb1U0c2Nfa296YVlIdjd4dFlXekI3cURyMUdtM3lMMWxwV1FEZWl1RFZYaHF3U2c?oc=5",
-    "source": "Sports Mole",
-    "title": "Liverpool transfer news: Interest in Premier League midfielder 'denied' as Andoni Iraola aims for Dominik Szoboszlai solution"
-   },
-   {
-    "at": "2026-12-26T15:17Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWUZ4S2ZHa0lTbGxTOVZBa2QwSU5EYnpyVmYtWjlTcHNJVEYzeG5HYm03NTFGYy1VTERBb1Fiazl3NGZ5dEdwWU5fTjFCMmthZjJycHBWdHVGdzlhMEwxUVhOMy14REEyd0o2Rlo0M1Q2dzJtUUZiQlpzMnJoM0QwYkdOS29kOU9zOFJ6UTZxVkJEam9HNEJPNDlUeUtuSnBfeVYzWFVhdUp2RmFFY1hhREpvNXNjWlpRN2VIUU5XeHVZWUFsRjdTZXFKYzhDN3ZaM29adlFxYnVILTl1TGhRMG55UFQwUW1hSTlGV3ZZTVFkSHFDSzduOQ?oc=5",
+    "at": "2026-12-26T16:42Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGs3OTVXLUp6cjBtbE1tZ1RxeTNJZEx1dEViRlFFV051VWNRX1l1UEg1bWpyVzluMzBTUlpGT2poUXAteUJvVS1aQWpMSDJ0Snc3ZXFtYmdnNWs3V2M0N1c3V3FfbFBDck0xZUFxb2dLeXdfUlZnWWdBU2djbUpGajlXS3hlbXMyWkZtcVl5OWViWXJSRm1LcjF6bWtBUTQ?oc=5",
     "source": "London Evening Standard",
-    "title": "Liverpool XI vs Hull: Van Dijk latest, predicted lineup and team news"
+    "title": "Giovanni Leoni: Liverpool handed major injury boost as star makes long-awaited return"
    },
    {
-    "at": "2026-12-26T15:17Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkdPeTNXSmluNnpMbW9sRnFWOFlGSFk5LUlSa2VwWFl4dUxpdGQ3QWZLNmQxYTRoR1NRSmZzc0FzRjdJRG54aFhIZklxcGhJUEVHRUxyNDVRQ3Q3OVVmODZZa01NUGxZUHhEUlRqMGN2Y2pvM3FyNWltR1RGdDJmWGwxNE1yRzJOOUtYeXc4RWxRRGc0M2swMFBaN19GSXhhNVRkUlJEejcyVExNNVQ4ckduVkVUdGs?oc=5",
-    "source": "Steady",
-    "title": "[(LIVE.EPL)] Hull City vs Liverpool LIVE STREAMS On TV"
+    "at": "2026-12-26T16:42Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdV9kOVZNMl9jVWZEdVg1UTdMbFNabGhPZFVUbWxSZk1ReGViOGQ0MUptZHMwU3FFeUkxazZHdzhLLUN6Umk1VG03MDVmSE1RaFlvcmlFbkt1UlZia2FhQlJnd3dVUm1seW1pd3BzaWo1U1FHUWh2WndCQWhOTHlNX0haSF9QR1RIaTJpWEZ3UzhEZHhkRkQwUG5kVFVnT2NxVDVnUUJxSW1aYzNO?oc=5",
+    "source": "Metro.co.uk",
+    "title": "Bradley Barcola and Cody Gakpo injury update as duo miss Hull vs Liverpool"
    },
    {
-    "at": "2026-12-26T14:37Z",
+    "at": "2026-12-26T16:39Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlpnQ0tMeU43T1FLWEg2eXhscDd0UFhzS0t4T3JLQ3YwZ3BSRURRck83TXZUc1VlYmJ6VTFNb1drWHBySWY2MGVZRUktRmRYVHpQNGdyRlhXUE1SQ1R1MkFxdVo3OGFrcXZ4ak5ieW5DVkdSU2JSNnRQc0NoWmtkTVhwcVVpTjJmQ2hIVE9pUmVvVkJTUFFvQnpXTEFadXZqbk4zUnotaFVxOG8yRnV0dXZsTENqNHFWQm5rcC1NbDY5QjNYZWdiTFJLdGc0dw?oc=5",
+    "source": "Sports Mole",
+    "title": "Why Bradley Barcola, Cody Gakpo are out for Liverpool against Hull"
+   },
+   {
+    "at": "2026-12-26T16:32Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbWdjRHhnODI4RDY4RDlyb1BIMWx4R0U1SFFiQlc5OXIydkZJbFY0UFRFLVgzOUlrNndJTUJKVUpmNGtGc2JxNTBtZ1pIZC1tU3gxMDVYaVlZQkdpWV9zT1VnRjEtTW9DTXlrVWdKMzl4Z2pVT2pIdW5PX2gwZE1EckJuYThzRFdQejZZdlI3MUlXQmNOcUt6S1kzMV90QjJjMkc0elpDZ2RvSlRlZ2d6d0MzMXhHakxYVUt2WTNaVHd1NGFqNG9NSS12RDc?oc=5",
-    "source": "Oddschecker",
-    "title": "Hull vs Liverpool: Lineups, Prediction, Betting Tips & Odds"
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWklKenFiQUc0LXI3M0pQWjNLOXZMbjlXRTJ3ZEx0V1JfMk5WRzVoQklpMHdYSWc2blpWVlg3MWlpRmJhU0NNeW1OdFJFUWFESk5qTFB3UHo1bG1uUHhockc4bmFzMnplMFR4d2p1Z19vc1VCV05uN1JBcUlXc1lCREVETkhaVVFGWkZjTG9wZFpoeVhHMWZzQ3kxUnVxSVlhQ083eTdieVJCTTlOb1E?oc=5",
+    "source": "London Evening Standard",
+    "title": "Why Barcola and Gakpo are not playing for Liverpool today"
+   },
+   {
+    "at": "2026-12-26T16:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcW9rUU8xRGMtaHJEWmVnbkJSNjBYR1FUckZvN0s0UkNCU1M0MkhaQXUwclAxXzhZaW1FbWJZUktGN0FmLVVPelJudzRDdzFtYzFjRzNyTUVJTUtCWVdXaWhXR1IxSF8yZE9aQlcxVGhPWGpwRmlhQ1dTZHR1M3lQdlBYSGNKem0xSHBOS0x2d3pHanJ1RnRabG9pcW44SW5TNjFzOHpqUTl6TEdGYUNTQ2xmelRyRFdTaGdTeGxzOEszTXFfRUs0WExXc3VzTUxva1ZKa3Nvc0FhdXgyTmxiTThn?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Man United vs. Nottingham Forest injury, suspension list, predicted XIs"
    }
   ],
-  "fetched_at": "2026-12-26T15:59Z",
+  "fetched_at": "2026-12-26T17:06Z",
   "home": [
    {
-    "at": "2026-12-26T15:17Z",
+    "at": "2026-12-26T16:46Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkdPeTNXSmluNnpMbW9sRnFWOFlGSFk5LUlSa2VwWFl4dUxpdGQ3QWZLNmQxYTRoR1NRSmZzc0FzRjdJRG54aFhIZklxcGhJUEVHRUxyNDVRQ3Q3OVVmODZZa01NUGxZUHhEUlRqMGN2Y2pvM3FyNWltR1RGdDJmWGwxNE1yRzJOOUtYeXc4RWxRRGc0M2swMFBaN19GSXhhNVRkUlJEejcyVExNNVQ4ckduVkVUdGs?oc=5",
-    "source": "Steady",
-    "title": "[(LIVE.EPL)] Hull City vs Liverpool LIVE STREAMS On TV"
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXkwcnVoNWJhNjFJVHo0MEtxSU44alhQSGxPbER3VWNKOS1wdW81YjZaZ2hoRlR2MUtESEZIbkJtZ0RvMFk0eC1iclJNZTdfLUZrUElfWGFtbWVTWU5sNUlSMXpyN3NkZlR2aFdZTVhDdFhOWU1KSnpBV2RrYzJjMTlybzFLZ3N1aGo2bFdleXY3cTYyczVqSk9sSEhVY2lpYU9WQXZLZ2E?oc=5",
+    "source": "Liverpool Echo",
+    "title": "Why Florian Wirtz is benched for Liverpool vs Hull as Andoni Iraola decision explained"
    },
    {
-    "at": "2026-12-26T14:50Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEFpSWtOWGd4elhza1ItTk4zeWg2b1VFWlhPRjdoU0tpU1ZvcGRlZE1PQ0p3T2RMQWdzbXdhR2lwMDhtZlhrMTNBbHo4MWJXT2hESWxLcVNHRFlPRGgyUUNSaG5mWGxuTWxPUTVtS3hsaU52OHJGTHVBMU4xVWJvWlRwMVJEcmk4YUZEX1ZtQmw3Q3Q5a2NyTXplM0wweTJBNThCTjIyeGZKanJYWXpSZEw1VUJoeEk?oc=5",
-    "source": "EPL Index",
-    "title": "Man City Starting XI vs Newcastle United: Confirmed Team News and Predicted Lineup"
-   },
-   {
-    "at": "2026-12-26T14:00Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3lYa2tYaWFxUmx0WHBuQk1oa3p4a3BDQjZGSDlkbEtuMDU3OFJ3Qnh2Y0NINnZMS3VkelRBVGNMSGktVEFJSW1NVDBCLTRjenJETzA0RGNmMkhUUURRV2RsemlWSDhWck5RM0tLTU14SmRCVE1KNUdDMzdCaUt3MUZOZ3RpVzRWaHh3Z196MExtQ3dkRUVfN1pJSFg2eVdSdl9GdHFpakJORVJYU1ZxN2FlaG5NSENL?oc=5",
-    "source": "NBC Sports",
-    "title": "How to watch Hull City vs Liverpool live: Stream, TV channel, team news, prediction"
-   },
-   {
-    "at": "2026-12-26T13:50Z",
+    "at": "2026-12-26T16:44Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVzBwU2Y0bFB3VjFNOWlmZmF1ZFQ2REZJY3h4b0dJMDRjT0JuYmxJeW5zTHF1bFo4LVVXMWVFRnVMTGZ3SGU0UDRBN0NWRjFnNFRaSm50eHRLdEdaaWVkVTlSeUo4eGp1Q2tTanh1cXVicUZITFg2UTRqRjZHQ2RhWHN4SWw3OTZfclkwVl80cWpHUUtrYnFuWk1aaw?oc=5",
-    "source": "Anfield Index",
-    "title": "Team News: Five Liverpool stars set to miss Hull City clash"
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYllsNHJaUzZNb1RlLXh3VFZxbFI1LU5JXzMwNmV0c1ViVWFTWVNjaE1JMEdwMWpXRkI1RktDcXkwdE9OWEtScjZkYTgyc1FJM3VIczYwZVNaS0NWOUZLTEZyVnFublZEd2N6dm5Nb2h5Nmo1dE5jbnVURk5PN2JVbmM0anNjQUZDTl9GMDVDeUxLQQ?oc=5",
+    "source": "The False 9",
+    "title": "Van Dijk Injury Update: Out at Hull, Gakpo and Barcola Absent (26 December)"
    },
    {
-    "at": "2026-12-26T13:31Z",
+    "at": "2026-12-26T16:42Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdV9kOVZNMl9jVWZEdVg1UTdMbFNabGhPZFVUbWxSZk1ReGViOGQ0MUptZHMwU3FFeUkxazZHdzhLLUN6Umk1VG03MDVmSE1RaFlvcmlFbkt1UlZia2FhQlJnd3dVUm1seW1pd3BzaWo1U1FHUWh2WndCQWhOTHlNX0haSF9QR1RIaTJpWEZ3UzhEZHhkRkQwUG5kVFVnT2NxVDVnUUJxSW1aYzNO?oc=5",
+    "source": "Metro.co.uk",
+    "title": "Bradley Barcola and Cody Gakpo injury update as duo miss Hull vs Liverpool"
+   },
+   {
+    "at": "2026-12-26T16:40Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTXo5a2JhSXpmaDVzc0pGMmFRT3ExY1BZcFJFMjFVamVTVE1iTjlwV1d6RmZpM2tYTDBDb2QxcGlSbjZuTlctb3hBeHh5OTJlTmptckxfejlkTnpsM3RydDhiMUc1QjVscDFRZENNVXh0ZmsxWjcyY3VQV0NQR3VMQU85Q0hDenNXaURLWld5NGJiU1pHVnBJQlREYTdwOXVs?oc=5",
-    "source": "Khel Now",
-    "title": "Will Virgil van Dijk play tonight in Hull City vs Liverpool Premier League 2026-27 clash?"
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVkZRWjhfcDRsYng0YUp3ODZ6ZFlKWlN0RXp5MWZtVjd3N2dJMWQ4NUxhQnhOeWtuYlVDQ3U5TnFyRTVteHAzQ2NYcWtRYlk3UUdja3pMLTVNdGhNZ3gwY095NmNZdEY4ejBHbDhCbHpreFh3cVpEeVctUi1JTHVCOURKU1RybXBKcFZueGFBb3lkNTJKU1ZiMTBtdU81ZjNJQWZ1RG1VcGY4aUItc3BCdkg1MjBKOTFjOGlyd3YxWjdOMFpkU3R4ZENUa3dfMTRreHc?oc=5",
+    "source": "101 Great Goals",
+    "title": "Hull vs Liverpool live: Confirmed teams and line ups"
+   },
+   {
+    "at": "2026-12-26T16:39Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlpnQ0tMeU43T1FLWEg2eXhscDd0UFhzS0t4T3JLQ3YwZ3BSRURRck83TXZUc1VlYmJ6VTFNb1drWHBySWY2MGVZRUktRmRYVHpQNGdyRlhXUE1SQ1R1MkFxdVo3OGFrcXZ4ak5ieW5DVkdSU2JSNnRQc0NoWmtkTVhwcVVpTjJmQ2hIVE9pUmVvVkJTUFFvQnpXTEFadXZqbk4zUnotaFVxOG8yRnV0dXZsTENqNHFWQm5rcC1NbDY5QjNYZWdiTFJLdGc0dw?oc=5",
+    "source": "Sports Mole",
+    "title": "Why Bradley Barcola, Cody Gakpo are out for Liverpool against Hull"
    }
   ],
   "kickoff": "2026-12-26T17:30Z"
@@ -7588,19 +7604,40 @@
  },
  "E0|2026-12-26|Newcastle|Man City": {
   "ai": {
-   "at": "2026-12-26T15:59Z",
+   "at": "2026-12-26T17:06Z",
    "away": {
     "eksikler": [],
-    "ozet": "Manchester City takımında maç öncesi önemli bir eksik bulunmamaktadır."
+    "ozet": "Maç gününe ait güncel ve doğrulanmış sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
    },
-   "hash": "25258d9d70ea",
+   "hash": "b977fa5b85bf",
    "home": {
     "eksikler": [],
-    "ozet": "Newcastle United takımında maç öncesi önemli bir eksik bulunmamaktadır."
+    "ozet": "Maç gününe ait güncel ve doğrulanmış sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2026-12-26T16:59Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGVKdUlxRWd6TkVqNG1XNXBTOTFnb3BZamhXTlhtTUowQ0NjX1JxY0U2MTRuRWRYUUU4TDNyYUg0VUJCN3BRaVk0TzNfbjV3V1o2SjNycnc3amNCUkFSWEJ1b2xCVUlEUHNCUEhIaVUtMTl4WDBlRWtSSG45YlZ4cU5KUVlxcjYtV2ZZbTVpWFpsMzd0YlZVM3JJSUdHN28yQzRtS0tKSG1JSTRSQkdseHpKOXBVQQ?oc=5",
+    "source": "NBC Sports",
+    "title": "How to watch Newcastle vs Manchester City live: Stream, TV, team news, prediction"
+   },
+   {
+    "at": "2026-12-26T16:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0czTE43RXV2eXE5OFVkQWJ6aVVxTS1TVEY5Z0lPNUlVczJpMW5lN1ZkOUQzcVhZQVdRTG85WE9qby1ETWx1RHNqeDZVMzhhelFLd3FZeE1sc2dZR0lBa1BWaTY5Sk1rT04xdllJM29lczZtcU5nY2l3YTRrRVNUTC1vUUttdHcxSWpZM2t1bldtWGdhM29nOEVTVXRzYjN2MjVBbQ?oc=5",
+    "source": "Steady",
+    "title": "&+[[[Sport###]]] Today: Newcastle vs Man City 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆｒｅｅ ＯＮ Ｔｖ Ｃｈａｎｎｅｌ (26 December 2026)"
+   },
+   {
+    "at": "2026-12-26T15:51Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNXVXRHV4cEVUNDRVYVdORFpCeTVqLUVhOThEZi1wMXhEZGhxbTgxNHNyZ2M1dnpOQ3czQ0h5a19VMFRVYWl5OFh5NUpPRGRpX0Jxb1lrVkNVZ3o4XzRIRHl1dVVIeGxEclVudFY4d1pRN0d1ZnRPYTN4UnNtZldrVGZrMWE0TU9SNmN0alBpV2NMU08xNTZUNHNFZzNhU2RKRVRzOFhiN2dTQl9vdnNyOXVHMW1Dc2ZEVlFobU5ISjM0dXVLd0xYRmVqSdIB0AFBVV95cUxNTVpSVXZMcXE3YllXWG5JUzlCZlFFUmRyNlFqRG01SWo0ck5vQjVPV0RVNENrLXg0N0cyYTdGRUY2bHlGSjcxdUVqZ1N2SlJydndPQVRVOEhQMHFiTzhKN1FHb19vdXgyMng0LVkzUG1waE9MdTI1RUhXejVMenpaNGxDczdlbVBKb3JNZlhOYzNjUUpDQnN4eTA3WlFFd0NCb1hqTGhfeUFRenhrRWxMLXYwVldmZG5XVmplMHpLOTVVX1V3UEZXRm9aY0s5YzRi?oc=5",
+    "source": "CaughtOffside",
+    "title": "Manchester United suffer double injury blow as Mauricio Pochettino rules two stars out of Nottingham Forest clash"
+   },
    {
     "at": "2026-12-26T15:30Z",
     "eksik": true,
@@ -7613,32 +7650,25 @@
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1pDaGtwb3piNEVfMVdicy1CS1QtM3gtQWRSNG42Qm9UcVlESE5panNNdmhJLWlnb0FHdjVnaG1Qa1JFbVlraWNGLWRmSk9SdGxsSHFmVUJMV29BWWF4andnQnJDS05HMkFFbW5YbnN0SFI3MFU4TUdzUzQ1Q2JFYmw1OU1JMFFVX2o4?oc=5",
     "source": "Odds Scanner",
-    "title": "Newcastle vs Manchester City Prediction: Where to Watch, Kick-off Time and Lineups Today 26/12"
-   },
-   {
-    "at": "2026-12-26T15:01Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDJuYnRsOWhqMjVGSjdLSkd1Ymk5a2Y2bXRXdV9UR3RDVFFWNjRLc2pZekdZWTJxNks5bEtSZkw5RFVQaTdaRlVteW5hT1Z0YWRDNHlTLWNFa3Y1Um1sN2lKakM3MFBzQjhYSWdjQ0tudjJwcEI1M2Q0N3hvc2dCX2ZpTGUtaVBNZWVmVDJRalh2aEdWZUM5Ty0yU18ybVFENEdMdE9nZXpUdmhtckpWODRsNnUwdlpScnk1NmM0aUVUWjg2VC03M1VpRDJ6dS1aTlFlTTV2UUNER2EycUtPUG1PRQ?oc=5",
-    "source": "Goal.com",
-    "title": "Newcastle United vs Manchester City Predictions, Bet Builder Tips & Team News: All-action draw"
-   },
-   {
-    "at": "2026-12-26T14:50Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEFpSWtOWGd4elhza1ItTk4zeWg2b1VFWlhPRjdoU0tpU1ZvcGRlZE1PQ0p3T2RMQWdzbXdhR2lwMDhtZlhrMTNBbHo4MWJXT2hESWxLcVNHRFlPRGgyUUNSaG5mWGxuTWxPUTVtS3hsaU52OHJGTHVBMU4xVWJvWlRwMVJEcmk4YUZEX1ZtQmw3Q3Q5a2NyTXplM0wweTJBNThCTjIyeGZKanJYWXpSZEw1VUJoeEk?oc=5",
-    "source": "EPL Index",
-    "title": "Man City Starting XI vs Newcastle United: Confirmed Team News and Predicted Lineup"
-   },
-   {
-    "at": "2026-12-26T14:36Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mSWpobkZBVXhwT21iWXk0TW5ZNHJaV3g1VVlLRFl6RGRXN05uOFMzdWNUZXllcEdfQkRBWVhxMG9mOThmbE5NdlVubHRPd2c?oc=5",
-    "source": "懂球帝",
-    "title": "Newcastle host Man City on Boxing Day with one defeat in seven and a top-five spot in reach"
+    "title": "Newcastle vs Manchester City – Prediction, Where to Watch, Kick-off Time and Lineups 26-12"
    }
   ],
-  "fetched_at": "2026-12-26T15:59Z",
+  "fetched_at": "2026-12-26T17:06Z",
   "home": [
+   {
+    "at": "2026-12-26T16:59Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGVKdUlxRWd6TkVqNG1XNXBTOTFnb3BZamhXTlhtTUowQ0NjX1JxY0U2MTRuRWRYUUU4TDNyYUg0VUJCN3BRaVk0TzNfbjV3V1o2SjNycnc3amNCUkFSWEJ1b2xCVUlEUHNCUEhIaVUtMTl4WDBlRWtSSG45YlZ4cU5KUVlxcjYtV2ZZbTVpWFpsMzd0YlZVM3JJSUdHN28yQzRtS0tKSG1JSTRSQkdseHpKOXBVQQ?oc=5",
+    "source": "NBC Sports",
+    "title": "How to watch Newcastle vs Manchester City live: Stream, TV, team news, prediction"
+   },
+   {
+    "at": "2026-12-26T16:01Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0czTE43RXV2eXE5OFVkQWJ6aVVxTS1TVEY5Z0lPNUlVczJpMW5lN1ZkOUQzcVhZQVdRTG85WE9qby1ETWx1RHNqeDZVMzhhelFLd3FZeE1sc2dZR0lBa1BWaTY5Sk1rT04xdllJM29lczZtcU5nY2l3YTRrRVNUTC1vUUttdHcxSWpZM2t1bldtWGdhM29nOEVTVXRzYjN2MjVBbQ?oc=5",
+    "source": "Steady",
+    "title": "&+[[[Sport###]]] Today: Newcastle vs Man City 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆｒｅｅ ＯＮ Ｔｖ Ｃｈａｎｎｅｌ (26 December 2026)"
+   },
    {
     "at": "2026-12-26T15:50Z",
     "eksik": false,
@@ -7659,20 +7689,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWh1WGZsZGxPSl96eUpCNTQ3MTd6c0hYbzVITmtmQy1aYTB6TzBUVHZvUXNCTFFQLWVlRjBUZlhIWGo2UFJZOG5Ua1hWbG02UmV4QVJJY1hzZHMydFpTYVlBS0k0cGNha2w5VklJMUJCRXhhd3Ywbmx1VkJwelQxU295SWdjdFZmRjNsNkVvZkpRaVNaRnFBQThoXzZWcjdpMUlSTkp4ajMzSGs?oc=5",
     "source": "Oddschecker",
     "title": "Newcastle vs Man City 8/1 Bet Builder Tips on Boxing Day"
-   },
-   {
-    "at": "2026-12-26T14:50Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEFpSWtOWGd4elhza1ItTk4zeWg2b1VFWlhPRjdoU0tpU1ZvcGRlZE1PQ0p3T2RMQWdzbXdhR2lwMDhtZlhrMTNBbHo4MWJXT2hESWxLcVNHRFlPRGgyUUNSaG5mWGxuTWxPUTVtS3hsaU52OHJGTHVBMU4xVWJvWlRwMVJEcmk4YUZEX1ZtQmw3Q3Q5a2NyTXplM0wweTJBNThCTjIyeGZKanJYWXpSZEw1VUJoeEk?oc=5",
-    "source": "EPL Index",
-    "title": "Man City Starting XI vs Newcastle United: Confirmed Team News and Predicted Lineup"
-   },
-   {
-    "at": "2026-12-26T14:20Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHd3S1V1QjhneHVDSXhnaEFJaF90dDYxQWNCeWg2TXY0U2NMVDdJSk5nRVlQdG9jamxma1JXTjBXN0NJWkk0cWdZWXppTjEtTWJDU1BCSHQwQ1U0SHU2MVV1bUpvdVhqajFpYVVsUDBUdUhxZS1nU3lMQ25MNFRHR0pPcVdmWkg0NkNxbWxObFM?oc=5",
-    "source": "Yahoo Sports",
-    "title": "Newcastle United Starting XI vs Man City: Confirmed Team News and Predicted Lineup"
    }
   ],
   "kickoff": "2026-12-26T20:00Z"
@@ -7770,21 +7786,42 @@
  },
  "E0|2026-12-27|Coventry|Chelsea": {
   "ai": {
-   "at": "2026-12-26T15:59Z",
+   "at": "2026-12-26T17:06Z",
    "away": {
     "eksikler": [],
-    "ozet": "Chelsea cephesinde maç öncesi güncel ve net sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Chelsea takımında bu maç öncesinde bildirilen güncel bir sakat veya cezalı oyuncu yer almıyor."
    },
-   "hash": "0d3ed92ba043",
+   "hash": "ba6758d54565",
    "home": {
     "eksikler": [],
-    "ozet": "Coventry City cephesinde maç öncesi güncel ve net sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Coventry City takımında maça 1 gün kala rapor edilen önemli bir eksik bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2026-12-26T15:52Z",
+    "at": "2026-12-26T16:37Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQjhxMmV2Sl95c1JQYUNVSXpTaHdQQnFNcU9BWmZ2bkZSQjl2dVA0M21ndFQwWjJaLTRSWnl3NDltdm5uM3l2ZEpHSzBpN241bEJ6elcyWFRXczFCWVRfc1ZOdTRpbzJHd0ZKblBFLUEwME0yOGNfcXNlNkNSVi14Rm5Da3ptX2JqdkRNZjlaUXVUenUtOG5zUGhBWkFTZw?oc=5",
+    "source": "AfricaSoccer.com",
+    "title": "Chelsea rule out January striker signing despite Emmanuel Emegha injury"
+   },
+   {
+    "at": "2026-12-26T16:20Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGhUSHY2RVBQS0NJdTJFMGFRZG1Qa2dWZG0xbEExbHhhQUJJc0RfaDBJREhOVWIwLXlYdkczem5ITGZpRGVEWDVNZk9Wb2hzRndoMDFZZDhlTF92bDlqSEFuNjlHZ29TVUtUUmswempJei1ORVFIQUFHZEFPOWxUdWMyMGFMUlRqTmI3X1VJY0c4MHlxTjN0S05iS0J6Zk9QeDZVTXN2RWk?oc=5",
+    "source": "The Pride of London",
+    "title": "Coventry vs Chelsea: Premier League preview, predictions, team news and TV info"
+   },
+   {
+    "at": "2026-12-26T16:20Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVTl2dldVNGIwRk93RzZ6RFRrZUw2WDljZm42UzRaLUhTLXlvMmpmVTNCRG45WjNYMmw3Y0dzZmtCNXVKWDVsZThlVU56QzdjWmpwZzVCeUN3NVdIRTUtVmVCTmxzNk5BSVpqVFJMTUFQT1BxX3dJd205alB3V0M3ZXNnQ1Y5djBzcHgtekk1N1paQk01M0hKTU5aZXZMMEdWSGptRm9DRy1DQUw1Sk5IcDZUQnAtNHY0Y1R2TkE3MjZ5dw?oc=5",
+    "source": "Sports Mole",
+    "title": "Hull vs. Liverpool lineups confirmed: No Barcola or Gakpo, Florian Wirtz benched"
+   },
+   {
+    "at": "2026-12-26T16:17Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmlEdUJrT1hCQW5rdGNIaERBNlI5VXVCX3Y0T3B2V0w3QmlhZzdqQXk4ZW1oLTB2MXVzTi16SXhnQjEzMW5vNDlIQ0x2ZHBMWjJxeVZQMEd1cTg5TUdHSjJCdHphSU8zZjlHc3Vvd3RoWUlSVWxmT3BqaDRJS24xNmx2a0RNMEVWOVZxRWNJMkJCckV0UGxhNHRKODhidkVBODFqYm1BTm9xWlQ2RUh5VzRDX0hSVV8xUTM2RWVabFNWNktsclE4WURUejZqZE9UOEZ6cE1kNjNjdXBTRmRYRlNUdklwcWc?oc=5",
     "source": "London Evening Standard",
@@ -7796,37 +7833,30 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3JYQlo2aXJOYldqWnJEbTJDODZ4YTlwU0dZcEg5QnFYVEMxUGVhM25DSU1iMWR0dXV4ZjJ5UXE1WDVUY1p0N0J3eXk3RkpWRWNKUVNuVzY5SV9tN0t3amRtOHVleHJqdjZLeUNCV1ZkMzZ1azk3YXVtME1PVEdob2MyVGpMMmJnaTBFa05rU09tYjhobWFKRW1XTTNET0U1bmlsNXdiSVNobVluV1kybG90TlZ1VElsWWVPN3BZX1hlYjJyZHVmaGNJc1ZhejRmemNWRjBXZ2JqMWtielU3SA?oc=5",
     "source": "Sports Mole",
     "title": "Chelsea transfer news: Xabi Alonso keen on 'stellar' former Liverpool star as £56m defender wanted in January"
-   },
-   {
-    "at": "2026-12-26T14:00Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWJfbTdraUt4MjhZd1kyWjhtRXUzMWdYYU85eDVqVHRrLVdxdUh5VmRxWjdnOGNZOXUzbmFtWHQyUnB5OHRoR1E5c3k1MWdIdWh5UlJNNjJEeE5vdjh0R0Q5bWFMdThFRlFYZlMxa3hGSHZ0ZGRDeDRTS1A3NkVRYnVUVnBmazkxbjFIQU5oZ0hULUpLWDNxU2dTYW5MN2FpTnluam93T1dXalBFWVI5VnZoVTdYM29UazlkNjFaMHQtaW5JNE5ubDVrN3pHd3pMVzdPdkNQLXNxUQ?oc=5",
-    "source": "Sports Mole",
-    "title": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs"
-   },
-   {
-    "at": "2026-12-26T13:54Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbDdwaTgyNWI1bjJEX2hROWNKdEVhQmxsOHotdVJpR0pCUGZacDdkSjB2YTBjN3dCTndadjYyTmxXSzBlU1VpVXhVa1EwdHc3UWdzMmhhd3JWR1VQVlFEYm5oblp6MnBDak9ENlZLZVRITXN3WEN5bU9BOGw0WlV3QXpLSy1fWkFYZ3RqdlpTTFQtc1hVU3Vkb3I3dDM1UTdqcVVIS2xfcnlHSUh4bEZ0cjlCdVYxYkkzb0p6QlZQUzdYWWJMR0VHRTZTY1FobEdzaVRUMVBYMFdqWTlwLWx3aw?oc=5",
-    "source": "Racing Post",
-    "title": "Coventry vs Chelsea predictions: 11-2 Bet Builder tip, team news and odds"
-   },
-   {
-    "at": "2026-12-26T13:47Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGxsd2JCX09PbDNsX2lMUHdSbHVhdzloV283akhaaGk1OUtMMU0xR3RFRm9aV2syQnJHUDdwdG1kZVQwWHFWbnZVTlBnSVRHeUFvQ0hIRjd4aTdEUy0td0h1bWpacUpKaGJRM2JhbkItUXoxNWFyNWNjT2oxMGZQTUhHenNyS2dEOTZ5OC15NHk0WkpqcFBhRWxPNjFDcjJfUGxPeDh6czZoeFF3bXc?oc=5",
-    "source": "The Pride of London",
-    "title": "Emmanuel Emegha's latest injury update has just changed Chelsea's transfer plans"
    }
   ],
-  "fetched_at": "2026-12-26T15:59Z",
+  "fetched_at": "2026-12-26T17:06Z",
   "home": [
+   {
+    "at": "2026-12-26T16:20Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGhUSHY2RVBQS0NJdTJFMGFRZG1Qa2dWZG0xbEExbHhhQUJJc0RfaDBJREhOVWIwLXlYdkczem5ITGZpRGVEWDVNZk9Wb2hzRndoMDFZZDhlTF92bDlqSEFuNjlHZ29TVUtUUmswempJei1ORVFIQUFHZEFPOWxUdWMyMGFMUlRqTmI3X1VJY0c4MHlxTjN0S05iS0J6Zk9QeDZVTXN2RWk?oc=5",
+    "source": "The Pride of London",
+    "title": "Coventry vs Chelsea: Premier League preview, predictions, team news and TV info"
+   },
    {
     "at": "2026-12-26T14:30Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmlDWEhZNUtWSG1kU0paZlhxb1VyOEk5OENlUG1LeVBUclJYa2pOZ2l2SDVDNklPaU5aV1ZUVzExMU1CMnJ0U2U5RHd5Zk1GNEp2djM1MEI0aXpmUGdXeUdrZGVBR2xPdXV1SHFPc1RRWUVkLV9BZmNXTWp0Q2JIU0Jxc3NaUDQ?oc=5",
     "source": "Six Sports",
     "title": "Coventry City vs Chelsea: Preview, prediction, where to watch"
+   },
+   {
+    "at": "2026-12-26T14:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGx6WVBmOHkzRjVNUE1EcU93NlAzUHhZdmRyeHZDSWFkMGJDWjFjZ3ZMUENWMURTclEwN1lSUVVURG5LMDhiSnVaa25pTXpZS2pYWXlMYk1odXZ0MUxNUnc4TnQxX3AxTE5wLWFLdGUyS2RJSmdNUl9uOC1QOUdlczV0MFpjWmhNQ0lESWtsVnJvbEtTM2x2dFlqNFpmSEh1Snc?oc=5",
+    "source": "Robinhood",
+    "title": "January 2, 2027: Liverpool vs Coventry City Soccer Prediction Market"
    },
    {
     "at": "2026-12-26T14:08Z",
@@ -7841,32 +7871,18 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWJfbTdraUt4MjhZd1kyWjhtRXUzMWdYYU85eDVqVHRrLVdxdUh5VmRxWjdnOGNZOXUzbmFtWHQyUnB5OHRoR1E5c3k1MWdIdWh5UlJNNjJEeE5vdjh0R0Q5bWFMdThFRlFYZlMxa3hGSHZ0ZGRDeDRTS1A3NkVRYnVUVnBmazkxbjFIQU5oZ0hULUpLWDNxU2dTYW5MN2FpTnluam93T1dXalBFWVI5VnZoVTdYM29UazlkNjFaMHQtaW5JNE5ubDVrN3pHd3pMVzdPdkNQLXNxUQ?oc=5",
     "source": "Sports Mole",
     "title": "Team News: Coventry City vs. Chelsea injury, suspension list, predicted XIs"
-   },
-   {
-    "at": "2026-12-26T13:54Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbDdwaTgyNWI1bjJEX2hROWNKdEVhQmxsOHotdVJpR0pCUGZacDdkSjB2YTBjN3dCTndadjYyTmxXSzBlU1VpVXhVa1EwdHc3UWdzMmhhd3JWR1VQVlFEYm5oblp6MnBDak9ENlZLZVRITXN3WEN5bU9BOGw0WlV3QXpLSy1fWkFYZ3RqdlpTTFQtc1hVU3Vkb3I3dDM1UTdqcVVIS2xfcnlHSUh4bEZ0cjlCdVYxYkkzb0p6QlZQUzdYWWJMR0VHRTZTY1FobEdzaVRUMVBYMFdqWTlwLWx3aw?oc=5",
-    "source": "Racing Post",
-    "title": "Coventry vs Chelsea predictions: 11-2 Bet Builder tip, team news and odds"
-   },
-   {
-    "at": "2026-12-26T12:35Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95NDA2VDM3cWdwNUQ0bUlDalVvaWk2ZWdwRnVsOHl2U3AxUnNxWDlIdkdPcXpDdVBlV1BZSFM1M2xVZVdySml5UjlYZDY0aUU?oc=5",
-    "source": "懂球帝",
-    "title": "Chelsea face Frank Lampard's Coventry, unbeaten in last seven meetings"
    }
   ],
   "kickoff": "2026-12-27T14:00Z"
  },
  "E0|2026-12-27|Crystal Palace|Arsenal": {
   "ai": {
-   "at": "2026-12-26T15:59Z",
+   "at": "2026-12-26T17:06Z",
    "away": {
     "eksikler": [],
-    "ozet": "Arsenal takımında bu maç öncesi öne çıkan önemli bir eksik bulunmuyor."
+    "ozet": "Arsenal takımında bu maç öncesinde öne çıkan önemli bir eksik bulunmuyor."
    },
-   "hash": "989977408d2f",
+   "hash": "ba0ff17cdf50",
    "home": {
     "eksikler": [
      {
@@ -7875,11 +7891,32 @@
       "oyuncu": "Jean-Philippe Mateta"
      }
     ],
-    "ozet": "Crystal Palace'ta Jean-Philippe Mateta, hamstring (arka adale) sakatlığı nedeniyle Arsenal maçında forma giyemeyecek."
+    "ozet": "Crystal Palace cephesinde, takımın önemli golcüsü Jean-Philippe Mateta'nın uyluk (hamstring) sakatlığı nedeniyle Arsenal maçında forma giyemeyeceği belirtiliyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2026-12-26T16:42Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GVEUxUVRtTFNGNFNfQXVzcEJQMmpZcGJtUTVqWWZ6Z3NaMTh2V0kyYWhEaWxTMXNmUjVQaGFaelV3Y1NRcHBDZ2RUY1c0RjB4NS04dW5mTjdvSENZSTM3NUs0WG93VzZkWFdwcmhaeTVPQQ?oc=5",
+    "source": "Arsenal Core",
+    "title": "Jurrien Timber stats, Netherlands goals and injuries"
+   },
+   {
+    "at": "2026-12-26T16:42Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FanhJYkRXZ09YUUpEc0VnVzV2dTNFNEN5UjVqOU1Na3Jyazh1a1ZRX2RXTE9HdzlNTWEtXzB0a2VfS28yRWV6eEZoV1NIVDFPaDJkS2FBTTNDZHRJNlZjdkw0M1dEWUVnaHAxSnZJUXNiYmE3MkFxdEpabnR1UQ?oc=5",
+    "source": "Arsenal Core",
+    "title": "Mikel Arteta’s salary, net worth and wife Lorena Bernal"
+   },
+   {
+    "at": "2026-12-26T16:42Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tUVM2NEExTUNjVE45cWN3ZzBFdFl6RExYWTZtblJFYnJvVDZuc1lqRDBVVzB6VGZxaUlCUnVHd2JxUk1sdUg4eXNjWlZwMURPZkdfMlhVRnd6ZWFoUi1QRl9HR2JjOWJlSlYtMHQxRHd4aTZ5?oc=5",
+    "source": "Arsenal Core",
+    "title": "Former Arsenal players: where are they now in 2026?"
+   },
    {
     "at": "2026-12-26T15:37Z",
     "eksik": false,
@@ -7893,30 +7930,9 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVEwWndGV2tjenZHUmNqb0kyVDd6WU5mc1NPXzF1N0dGY1dNSTZKVWwtZV9GMnZtVjFNalVrWWhxWDF1cHhvSk55OURYM1VrZnp0Nzc1SDREUVFva1VNZlpIUWdDS041T2ZzTHk4Y2JzMmcycFJUbWdxeEFTbU5VSXE5WmM4UTVBUnVYNGZqSlAyUGJrUkdSaXNJOGpUT1I4Ti0tT0ZrV01TbTFH?oc=5",
     "source": "AfricaSoccer.com",
     "title": "Jean-Philippe Mateta to miss Crystal Palace’s Arsenal meeting with hamstring injury"
-   },
-   {
-    "at": "2026-12-26T14:32Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGJJY3VnaWM5VmNndGNvNDkzMmd2ZVNNRFIxeWVsYkhVbTk0TzVoeUlfRkRFYWJlcHRGZ2JGSW9zME1lcjJWejRaMmYxc1FHekZrNExZN0lPalc0TmZMN3ZPaWtwQWFoSG5iaklBaThCYVhGQkN2QjFhazF3VWhTQjZpQ2QybXUzdkM5emR1bXRnX0RWZnB6S3ZGYnI2VThwYkl3?oc=5",
-    "source": "TNT Sports",
-    "title": "Crystal Palace vs Arsenal: Prediction, Tips and Odds | Premier League"
-   },
-   {
-    "at": "2026-12-26T13:32Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXdySlhTOVFwc19WeE1oZFp0Y2lJMzhUdnQtZEVvTjJNSDJONXFrUUVaMVZIV09BVHVURkNBTzQ5ZXp4RVh5NDJQakFxcWlUZnJidzVOOUllUEp6RmFFcF9xWWtjZzNOYnREVkZwTXA4YV93T0tuZ3oxUTZTQkxqMnBLUDdDUml5bE1rbzgwRXVncWlpRTY4eUFBYTNFenI4cVBBZ9IBqgFBVV95cUxPVTZ0TmxhRDQ2MWREYXhfQ2hGb2huTjZ1eXlkaUJDTUg4T1lhOUZQLU5GQ2dvZzhRMHVtWWlXZi1mLWl0REtuS2otdFJadk13YW9UZ09JRVlPWkJ2MWUwMVlwQ09LRjM3NDU4QVR4SDNTYlk1LVpJM1l2RjczSl8yNVNZc2otMnR2dzlfcjBvWXF4Qnd0R3dwVFdfZndJamtaakNidW8za2V3dw?oc=5",
-    "source": "CaughtOffside",
-    "title": "“Fans won’t be happy…” – Former Arsenal captain makes worrying transfer claim for 2027"
-   },
-   {
-    "at": "2026-12-26T13:18Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVZIYW1fTHkyN3V6VU9qWWc4VEVQbE5HMXFuNVlaQWo3c3l3R0NUNmdmRGFCdVZWdlR6ZXEyTlY0emtnRXVYcFJrYjdLcVBVMlF2Tk5jc011Qk9maFFhZ01ZUlJNUFZJbmo0X0FrYmZuMDVhbmFnYzBYXzJ2eV9zUGg4eW40X0IyRWU5cDNLZFFObDduRmppejhseUxvTFlZVUpSdVQyUUVzdEJuTVNqZmJOSjE5RkU?oc=5",
-    "source": "SABC Sport",
-    "title": "Crystal Palace forward Jean-Philippe Mateta ruled out of clash against Arsenal"
    }
   ],
-  "fetched_at": "2026-12-26T15:59Z",
+  "fetched_at": "2026-12-26T17:06Z",
   "home": [
    {
     "at": "2026-12-26T15:37Z",
@@ -7958,91 +7974,91 @@
  },
  "E0|2026-12-27|Man United|Nott'm Forest": {
   "ai": {
-   "at": "2026-12-26T15:59Z",
+   "at": "2026-12-26T17:06Z",
    "away": {
     "eksikler": [],
-    "ozet": ""
+    "ozet": "Nottingham Forest'ın Manchester United maçı öncesi güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
    },
-   "hash": "edea437cf001",
+   "hash": "a1cea3710940",
    "home": {
     "eksikler": [],
-    "ozet": ""
+    "ozet": "Manchester United'ın Nottingham Forest maçı öncesi güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2026-12-26T15:30Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3ZkVHU2QXlvZHdUOUdiWWVKRkVBZ2J1MGxkWjhJVDZkSHVTbUY3amZyZll1b0N1TDcwUDliWnJ3SnFTUmF2X0JpUDkyWVluYmdEaW9PVV92V19xZEYyN0VuVUV5cE1Pd3R5ajNaamlVQTdIRUdhS3hudEYyNjZjMUlWSHNpeU0wYkFxTTYzYkhTVVRjYkJzQ1JKOE5IZw?oc=5",
-    "source": "Six Sports",
-    "title": "Manchester United vs Nottingham Forest: Predicted lineups, team news, injuries"
-   },
-   {
-    "at": "2026-12-26T15:27Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDJPZTFfb0pIVmhqdDNNVFFfZU5GSWMxLWFyZVlWa3FHQk1FdE8xNm1sdm5XNDRBYVZvU0NWd0lIZERDTHc1TE1HUTdlLWxRNnZibDFIZUthbW50SFRmbU1aVktlXzhhZnFzcTNETlgzZnNaemJDTlptSTZzN0RVS1FyejFMTHBuQWlvRXpqZkhuT2s5UDdvbXFlc0F4VGPSAaQBQVVfeXFMTUFuZTZtTkNyX2lWNW1tenlJc3V1UGRmcUJYampVRmE4MkZzbU9LSGNMZFVvZm5ualRHWFozVGdrTG9sWGQ3OXVwNkJBS29HQXJTbFNhX0RSZFhBb1RlV25HZThMdjNhMUpqMG9fQUgtYk5DMGlOSU53WjY0RnRrUzdXWXJuSks0Zy16WGR3U0FyMElKN3JlVlRQWUdJNEpfc1RhdWg?oc=5",
-    "source": "The Mirror",
-    "title": "Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out"
-   },
-   {
-    "at": "2026-12-26T15:18Z",
+    "at": "2026-12-26T16:31Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY3lkOHJwczZ0Ym5jR2lsSkdGVW1VTWxJR0RSem9KbUxDUDhqY01tNlVBV2tFRllMWEVud0lKSGhxQ2hNN2lSY21lVkI3OW9aS3A0TnpqS0pyZVpNcFltRGdHR1pBZkFKNVVoZ2lPQ2VmOUFiQi1VMlNHajRnSUNyOGlOQUUtWjJ3Y0pta0JrVjJkaW9BVjg3Q3pWU21aQUVibURSejdtWkl0MTVZSkdOWDFQWTB1SW9ubDlUSzQzam96bGowSzBpOEpHVXpqdXd0MU84Z0lyRXFrWXBGaHNhdmw5cWRFdVFxd2FydFJEV2NZRlhfVklmQVgwejd2dm8zdG5kQXFjb2JSSExMSnl3?oc=5",
-    "source": "roundtable.io",
-    "title": "Every Word Mauricio Pochettino Said Ahead Of Man Utd vs Nottingham Forest As January Transfer Plans Revealed"
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVkJwZi1lN1BnOFFndEtaMnJKMTBScUc2R2RWcEVxYkdVcWFWWERRWGhLbG5aU3dBTUNzUzJRNmhDX3NEVlN5UmFwVEhudktBR1Z0cmZZYVB2V2lEN2VqSjM2OEtoQlhCckxrdzdvZUtSVlpNTWpfNnRBZ2NrMEF4Y2hqQnUyc2JJNU96Ukx0TEJwdmxZT3RmU3dEU0J4cEpTSjRpeFFLTnpMb3NLeEtwbzhySC1RTnI5c01xZXhVeFYyeVhNcm5OM2JhN212OUZQOFlUR0Z6ZzdTdFg2Y0RQMktmQ2Q0Z09Qc2djTWkxSEQtSzlUZEMzeG5R?oc=5",
+    "source": "Racing Post",
+    "title": "Manchester United vs Nottingham Forest predictions: 9-2 Bet Builder tip, team news and odds"
    },
    {
-    "at": "2026-12-26T15:01Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVRKVUVVamtKTTJjT0pTb1hRMWhnYkViY1dCdG9pX05wRTJTemYtQ3R4UDd0c2g5X1V1RUhHU0RJY1lEMldtY1QtNzlnN2M0R2J0UU9DSUFkdlNrZEsta2QtY0ZJOV8tUUFidkZzTXRGejRKRzZadmx3RzhOX3o4THdqTTRFYnU0S25pM1ptb18xYnB1SHNteDRaZzQ0dDRNWWJlWUg2dmZYOWd0VUdHb0R2T0lxYU9ONGJxS3lkQ1V0bEdIck9WZTZzX2c?oc=5",
-    "source": "news.bet365.com",
-    "title": "Manchester United predicted lineup and team news against Nottingham Forest"
-   },
-   {
-    "at": "2026-12-26T14:31Z",
+    "at": "2026-12-26T16:30Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc3prRVlkV05PTmU2TnJneDN1R2p5MmhPZVdkampGRkt6QTVIbDdzMHJEWkpURzIzZWx6RlNzSnpZYlp6T3RMb25oNGtvc0RidklWV3ZzMFZOQmN3QjB2WmpsTFRocFBQR2lidktoUm5mQnAzMXZxRkRuYzhLRlNURmo4LW4xaWZvbEtLbTRvMEVENzZVYl9ISHVEZEpTNDBRbl9zcWpUZE5DT3ctbl9yU1hQbWlRMzdVSVBCNjE0ZktuMlhHN1g4cHhzem1uUURwMlRGQw?oc=5",
-    "source": "news.bet365.com",
-    "title": "Manchester United dealt double defensive injury blow for Nottingham Forest clash"
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcW9rUU8xRGMtaHJEWmVnbkJSNjBYR1FUckZvN0s0UkNCU1M0MkhaQXUwclAxXzhZaW1FbWJZUktGN0FmLVVPelJudzRDdzFtYzFjRzNyTUVJTUtCWVdXaWhXR1IxSF8yZE9aQlcxVGhPWGpwRmlhQ1dTZHR1M3lQdlBYSGNKem0xSHBOS0x2d3pHanJ1RnRabG9pcW44SW5TNjFzOHpqUTl6TEdGYUNTQ2xmelRyRFdTaGdTeGxzOEszTXFfRUs0WExXc3VzTUxva1ZKa3Nvc0FhdXgyTmxiTThn?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Man United vs. Nottingham Forest injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-26T16:23Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2FNd3J2b05lWU4yelpOaVJTaUVHTWJUNFVWZlRJODVSR3JZTzFrNl9mdndyV0xHX3YtUTJjMTdYVWVZbHlkanEzY1dZWWZXSkZ6VnZVamtJMU9aQV8xQ0J6aTBxQlpTeThSbG1KZTl6MUhPdDItZ0FyVGJuaWx0RHhUNldiV1lzT1dHOWhvZ1pSTmI1eUQtdFFMS3UwR1RIOW5xblRmSVk4c2VvMGRFbDVuV1F5T0ItU3JSbHJuOFNrV2VMYVppSWZ5bw?oc=5",
+    "source": "Football365",
+    "title": "Man Utd vs Nottingham Forest prediction: Fernandes and Gibbs-White to star at Old Trafford"
+   },
+   {
+    "at": "2026-12-26T16:05Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQkVab3dYZ3g0Q0V6ajdxVlJUVHJRSFpXS0Y3N3JQUUV6MF9feEtvbEVqWjdWcUU5X2FBeVVWbTVyRklhdEdJVnoxTjRrNlZwZm13LVJkRldmNjl3eldwVUlxMHNwZ3BGTjcwMGxMNEItNWhhbGRCY0hkenRXV08xTlBva3lzcFJWVlFYejlpNGlmZlZISWprUnIxZkFmTTRlLXRYU3RQTEo0TjVJd1A3V00xOEJqbVA0ZnlGZEcyTHRYc2tNN3ZDU09qRmtuTEpHcjJHNjNTLU1uQnJxTVBFa2RRQTkzREZEd1d1R29sWQ?oc=5",
+    "source": "London Evening Standard",
+    "title": "Man Utd XI vs Nottingham Forest: Predicted lineup and confirmed team news"
+   },
+   {
+    "at": "2026-12-26T16:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFR3YmJXTVZlWW52Nk41REdRekp3S0VsZkN5b1BFTkVfdnoyc3Q4VmhnaFFfclRMcjR2ako1blJhQjdycXdxd2NVV1VTS0dVTWxNVDZkcVlzSnN1c2FQNFhPRUNZNjctREZPUVFIRklKMGhHcEpLWmdEQVh5aTl2UGIxS0U0N1JVZ0ZJb3NWWTJhSlhVV1hKLVNvbG0yeTFlbVE?oc=5",
+    "source": "Sports Illustrated",
+    "title": "Mauricio Pochettino Confirms Cruel Man Utd Injury Update Ahead of Nottingham Forest Clash"
    }
   ],
-  "fetched_at": "2026-12-26T15:59Z",
+  "fetched_at": "2026-12-26T17:06Z",
   "home": [
    {
-    "at": "2026-12-26T15:30Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3ZkVHU2QXlvZHdUOUdiWWVKRkVBZ2J1MGxkWjhJVDZkSHVTbUY3amZyZll1b0N1TDcwUDliWnJ3SnFTUmF2X0JpUDkyWVluYmdEaW9PVV92V19xZEYyN0VuVUV5cE1Pd3R5ajNaamlVQTdIRUdhS3hudEYyNjZjMUlWSHNpeU0wYkFxTTYzYkhTVVRjYkJzQ1JKOE5IZw?oc=5",
-    "source": "Six Sports",
-    "title": "Manchester United vs Nottingham Forest: Predicted lineups, team news, injuries"
-   },
-   {
-    "at": "2026-12-26T15:27Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDJPZTFfb0pIVmhqdDNNVFFfZU5GSWMxLWFyZVlWa3FHQk1FdE8xNm1sdm5XNDRBYVZvU0NWd0lIZERDTHc1TE1HUTdlLWxRNnZibDFIZUthbW50SFRmbU1aVktlXzhhZnFzcTNETlgzZnNaemJDTlptSTZzN0RVS1FyejFMTHBuQWlvRXpqZkhuT2s5UDdvbXFlc0F4VGPSAaQBQVVfeXFMTUFuZTZtTkNyX2lWNW1tenlJc3V1UGRmcUJYampVRmE4MkZzbU9LSGNMZFVvZm5ualRHWFozVGdrTG9sWGQ3OXVwNkJBS29HQXJTbFNhX0RSZFhBb1RlV25HZThMdjNhMUpqMG9fQUgtYk5DMGlOSU53WjY0RnRrUzdXWXJuSks0Zy16WGR3U0FyMElKN3JlVlRQWUdJNEpfc1RhdWg?oc=5",
-    "source": "The Mirror",
-    "title": "Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out"
-   },
-   {
-    "at": "2026-12-26T15:01Z",
+    "at": "2026-12-26T16:31Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVRKVUVVamtKTTJjT0pTb1hRMWhnYkViY1dCdG9pX05wRTJTemYtQ3R4UDd0c2g5X1V1RUhHU0RJY1lEMldtY1QtNzlnN2M0R2J0UU9DSUFkdlNrZEsta2QtY0ZJOV8tUUFidkZzTXRGejRKRzZadmx3RzhOX3o4THdqTTRFYnU0S25pM1ptb18xYnB1SHNteDRaZzQ0dDRNWWJlWUg2dmZYOWd0VUdHb0R2T0lxYU9ONGJxS3lkQ1V0bEdIck9WZTZzX2c?oc=5",
-    "source": "news.bet365.com",
-    "title": "Manchester United predicted lineup and team news against Nottingham Forest"
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVkJwZi1lN1BnOFFndEtaMnJKMTBScUc2R2RWcEVxYkdVcWFWWERRWGhLbG5aU3dBTUNzUzJRNmhDX3NEVlN5UmFwVEhudktBR1Z0cmZZYVB2V2lEN2VqSjM2OEtoQlhCckxrdzdvZUtSVlpNTWpfNnRBZ2NrMEF4Y2hqQnUyc2JJNU96Ukx0TEJwdmxZT3RmU3dEU0J4cEpTSjRpeFFLTnpMb3NLeEtwbzhySC1RTnI5c01xZXhVeFYyeVhNcm5OM2JhN212OUZQOFlUR0Z6ZzdTdFg2Y0RQMktmQ2Q0Z09Qc2djTWkxSEQtSzlUZEMzeG5R?oc=5",
+    "source": "Racing Post",
+    "title": "Manchester United vs Nottingham Forest predictions: 9-2 Bet Builder tip, team news and odds"
    },
    {
-    "at": "2026-12-26T14:50Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEFpSWtOWGd4elhza1ItTk4zeWg2b1VFWlhPRjdoU0tpU1ZvcGRlZE1PQ0p3T2RMQWdzbXdhR2lwMDhtZlhrMTNBbHo4MWJXT2hESWxLcVNHRFlPRGgyUUNSaG5mWGxuTWxPUTVtS3hsaU52OHJGTHVBMU4xVWJvWlRwMVJEcmk4YUZEX1ZtQmw3Q3Q5a2NyTXplM0wweTJBNThCTjIyeGZKanJYWXpSZEw1VUJoeEk?oc=5",
-    "source": "EPL Index",
-    "title": "Man City Starting XI vs Newcastle United: Confirmed Team News and Predicted Lineup"
-   },
-   {
-    "at": "2026-12-26T14:47Z",
+    "at": "2026-12-26T16:30Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0QwMlBRbEtGTVY2UXJtNndGWXk0cVZGMkdPbE1UMzVGSWVIOURIYlZsbkM2U2ZHY25KaS13QUh6TF80Yy00amlHWC1FX042ZlNsNWhsQzVfWDNUR0ZPTmdZWmlDTWt3Y3BpcXZEU0RnOHJkTUI0TEZIVlJGeTA1MFVEdFRRTlc0VGNwTE5aTndlcUM4eHVteDlCaS1GQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcW9rUU8xRGMtaHJEWmVnbkJSNjBYR1FUckZvN0s0UkNCU1M0MkhaQXUwclAxXzhZaW1FbWJZUktGN0FmLVVPelJudzRDdzFtYzFjRzNyTUVJTUtCWVdXaWhXR1IxSF8yZE9aQlcxVGhPWGpwRmlhQ1dTZHR1M3lQdlBYSGNKem0xSHBOS0x2d3pHanJ1RnRabG9pcW44SW5TNjFzOHpqUTl6TEdGYUNTQ2xmelRyRFdTaGdTeGxzOEszTXFfRUs0WExXc3VzTUxva1ZKa3Nvc0FhdXgyTmxiTThn?oc=5",
+    "source": "Sports Mole",
+    "title": "Team News: Man United vs. Nottingham Forest injury, suspension list, predicted XIs"
+   },
+   {
+    "at": "2026-12-26T16:25Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGRhbmZkemUwTFRiU0F6Y1ZHb2pBelNXLWFEeVVZV0d1YlhGNXVZR0FGSjQyWWc2ZmRMRHBwZ090V0MzTFk3bDJqRnlTYnZWRk43RUVYOVN3Nldpa2Z4bFZIM3ZWQzhqZUh5ZUdoT0Z6VVBjNm42dmc3bHBhVFd4aUVIRzF3TlVLbEs2YzZCSFlFcU5URlhvX3dIQ2tkaWVaMktCcU1SdEhOWF8tb0F3VENuNVVvdDBpWDh3Qkc0c2VzZlU?oc=5",
+    "source": "SPORTbible",
+    "title": "Man United dealt significant Benjamin Sesko blow as injury explained"
+   },
+   {
+    "at": "2026-12-26T16:05Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQkVab3dYZ3g0Q0V6ajdxVlJUVHJRSFpXS0Y3N3JQUUV6MF9feEtvbEVqWjdWcUU5X2FBeVVWbTVyRklhdEdJVnoxTjRrNlZwZm13LVJkRldmNjl3eldwVUlxMHNwZ3BGTjcwMGxMNEItNWhhbGRCY0hkenRXV08xTlBva3lzcFJWVlFYejlpNGlmZlZISWprUnIxZkFmTTRlLXRYU3RQTEo0TjVJd1A3V00xOEJqbVA0ZnlGZEcyTHRYc2tNN3ZDU09qRmtuTEpHcjJHNjNTLU1uQnJxTVBFa2RRQTkzREZEd1d1R29sWQ?oc=5",
     "source": "London Evening Standard",
-    "title": "Man Utd dealt fresh injury blow as Sesko ‘return timeline revealed’"
+    "title": "Man Utd XI vs Nottingham Forest: Predicted lineup and confirmed team news"
+   },
+   {
+    "at": "2026-12-26T16:00Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEs1SDYwR2tvcjRNSzBBMkZQRlNxRjJOcVppOWRFOHZRRW1ZU01fM3k0ZjYydnFvTkp1N09ycGZ1RFliMVdUZnlidEd6bjhmaWNNUXktTU5QQ080Y1RXWFJVMDhxYkNPTV92ZFhBZE1mQWxLV1dEczNWeTBNOExSbTFEV3ZKcFpsZXRXWVBNdEFGNUI4ZDVKczB0NjljZw?oc=5",
+    "source": "Read Man Utd",
+    "title": "Man Utd vs Nottingham Forest: Team news, injuries, prediction and match details"
    }
   ],
   "kickoff": "2026-12-27T16:30Z"
