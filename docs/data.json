@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:40Z",
+ "updated_at": "2026-12-27T16:46Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11,22 +11,22 @@
  },
  "stats": {
   "genel": {
-   "n": 308,
-   "correct": 154,
-   "accuracy": 0.5,
-   "rps": 0.2098,
-   "brier": 0.6048,
-   "log_loss": 1.0096,
-   "odds_accuracy": 0.526
+   "n": 309,
+   "correct": 155,
+   "accuracy": 0.5016,
+   "rps": 0.2094,
+   "brier": 0.6035,
+   "log_loss": 1.0078,
+   "odds_accuracy": 0.5275
   },
   "canli": {
-   "n": 157,
-   "correct": 84,
-   "accuracy": 0.535,
-   "rps": 0.1991,
-   "brier": 0.5914,
-   "log_loss": 0.9884,
-   "odds_accuracy": 0.535
+   "n": 158,
+   "correct": 85,
+   "accuracy": 0.538,
+   "rps": 0.1984,
+   "brier": 0.589,
+   "log_loss": 0.9852,
+   "odds_accuracy": 0.538
   },
   "lig": {
    "T1": {
@@ -39,42 +39,42 @@
     "odds_accuracy": 0.5775
    },
    "E0": {
-    "n": 166,
-    "correct": 79,
-    "accuracy": 0.4759,
-    "rps": 0.2121,
-    "brier": 0.6315,
-    "log_loss": 1.048,
-    "odds_accuracy": 0.4819
+    "n": 167,
+    "correct": 80,
+    "accuracy": 0.479,
+    "rps": 0.2113,
+    "brier": 0.629,
+    "log_loss": 1.0446,
+    "odds_accuracy": 0.485
    }
   },
   "son_30_gun": {
-   "n": 90,
-   "correct": 44,
-   "accuracy": 0.4889,
-   "rps": 0.196,
-   "brier": 0.6156,
-   "log_loss": 1.0217,
-   "odds_accuracy": 0.4889
+   "n": 91,
+   "correct": 45,
+   "accuracy": 0.4945,
+   "rps": 0.1948,
+   "brier": 0.6112,
+   "log_loss": 1.0157,
+   "odds_accuracy": 0.4945
   },
   "guven": {
    "50%+": {
-    "n": 149,
-    "correct": 87,
-    "accuracy": 0.5839,
-    "rps": 0.1856,
-    "brier": 0.5491,
-    "log_loss": 0.9298,
-    "odds_accuracy": 0.5839
+    "n": 150,
+    "correct": 88,
+    "accuracy": 0.5867,
+    "rps": 0.1849,
+    "brier": 0.5468,
+    "log_loss": 0.9268,
+    "odds_accuracy": 0.5867
    },
    "60%+": {
-    "n": 75,
-    "correct": 51,
-    "accuracy": 0.68,
-    "rps": 0.1565,
-    "brier": 0.4627,
-    "log_loss": 0.8043,
-    "odds_accuracy": 0.68
+    "n": 76,
+    "correct": 52,
+    "accuracy": 0.6842,
+    "rps": 0.1556,
+    "brier": 0.4595,
+    "log_loss": 0.8,
+    "odds_accuracy": 0.6842
    },
    "70%+": {
     "n": 31,
@@ -14877,7 +14877,7 @@
    "date": "2026-12-27",
    "home": "Coventry",
    "away": "Chelsea",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-27T14:00Z",
    "p_h": 0.1652,
    "p_d": 0.2141,
@@ -14904,15 +14904,15 @@
    "f_a_sot": 5.38,
    "f_h_rest": 8.0,
    "f_a_rest": 6.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "yaklasan",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 3.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.185,
    "mk_d": 0.227,
    "mk_a": 0.5881,
@@ -14925,7 +14925,7 @@
    "date": "2026-12-27",
    "home": "Man United",
    "away": "Nott'm Forest",
-   "season": "2627",
+   "season": 2627,
    "kickoff": "2026-12-27T16:30Z",
    "p_h": 0.4695,
    "p_d": 0.2691,
@@ -14955,7 +14955,7 @@
    "fthg": null,
    "ftag": null,
    "ftr": null,
-   "status": "yaklasan",
+   "status": "sonuc_bekleniyor",
    "correct": null,
    "odds_pick": "H",
    "odds_correct": null,
@@ -14975,19 +14975,19 @@
    "away": "Arsenal",
    "season": "2627",
    "kickoff": "2026-12-27T19:00Z",
-   "p_h": 0.1053,
-   "p_d": 0.1595,
-   "p_a": 0.7352,
+   "p_h": 0.1031,
+   "p_d": 0.1567,
+   "p_a": 0.7402,
    "pick": "A",
-   "odds_h": 8.05,
-   "odds_d": 4.95,
-   "odds_a": 1.39,
+   "odds_h": 8.2,
+   "odds_d": 5.04,
+   "odds_a": 1.38,
    "model": "form-piyasa-v2",
-   "predicted_at": "2026-12-27T11:40Z",
-   "p_o25": 0.615,
-   "p_kg": 0.5254,
-   "odds_o25": 1.6,
-   "odds_u25": 2.34,
+   "predicted_at": "2026-12-27T16:46Z",
+   "p_o25": 0.6256,
+   "p_kg": 0.5311,
+   "odds_o25": 1.57,
+   "odds_u25": 2.39,
    "odds_src": "canli",
    "data_through": "2026-12-21",
    "features": "f3-12lig",
@@ -15009,9 +15009,9 @@
    "odds_correct": null,
    "o25_correct": null,
    "kg_correct": null,
-   "mk_h": 0.1116,
-   "mk_d": 0.1883,
-   "mk_a": 0.7001,
+   "mk_h": 0.1095,
+   "mk_d": 0.185,
+   "mk_a": 0.7055,
    "close_h": null,
    "close_d": null,
    "close_a": null
@@ -25626,294 +25626,288 @@
    "kickoff": "2026-12-26T15:00Z"
   },
   "E0|2026-12-27|Coventry|Chelsea": {
-   "fetched_at": "2026-12-27T11:40Z",
-   "kickoff": "2026-12-27T14:00Z",
-   "home": [
-    {
-     "title": "How to watch Coventry City vs Chelsea live: Stream, TV, team news, prediction",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdkTzNSVDlON3ZYVm9pelo5QnRmbEktVnZnc3pXY0pzbGJQRm9icHJsSzRCUXIxSjVHdVphZVdMb1MyeHNVbXFpSmpjMzBzZDdjRC1sRTRGVjZxa3R3cTdVaE9qM1lxM3A3ZWZrNV9TTVM0eFBnRUdhM2ZJQ0loM0wxWklLZzE0VTNacFFZbw?oc=5",
-     "at": "2026-12-27T11:00Z",
-     "eksik": false
-    },
-    {
-     "title": "Chelsea fans’ preferred lineup against Coventry City: Maxence Lacroix and João Pedro back!",
-     "source": "We Ain't Got No History",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXRrOUN6VFVyT2hIWi1QTEljSGxjc3VvVXJySVBaSG9WYVZZbmRfTTViRjY4dHEzSzF5TlpSLXZfRVZqbjliS0Zvc0gzeDREVF9IZXo1Skl3OHEtOTNkUlozczNMM3R4dFl0Q1QtSlNNQjFWNUl1MlpzMUxnX2YwRVh5ZFk3bF9QMkxWWEtPbXMxUmRkWlBZWEJIbHpDbFlwdUYyM2RQV3JOdnh4emFQOXdEX1hoeDFxbTQtWEZWNVRYQklvbzBlRFNUWUlNR1lUdWNWRnprV21KX0o1ekVqdnViZw?oc=5",
-     "at": "2026-12-27T09:07Z",
-     "eksik": false
-    },
-    {
-     "title": "Maxence Lacroix’s stats at Chelsea this season before injury",
-     "source": "The Chelsea Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDN2alk1NjV2c01xODlhSEp6SDlCcGFmT2pSeFliN0k0ZzA0M2VKX0hxTFBMSFNlTnZTdXBBakJJd014VTJ5TTV3dG9lMzA1WFkyay1Kem5OdTZOcnpsOHdsNDlFTnZwYmUwY2hIOWpBYURnM0o2OE9KMnFIOXRaUmtLdWxWU19fd2hjTjUza19TOFAxc0NrakpHdk95cUVhbC1xblhPdExTa0c5eGc3dVY3cGNOQQ?oc=5",
-     "at": "2026-12-27T08:00Z",
-     "eksik": true
-    },
-    {
-     "title": "Chelsea predicted XI vs Coventry City: Alonso looks to pile misery on ex-Blues star Lampard",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEJrd3dORE42NXBUOFBMdkh0SDR0bnVBalUtallNOHh2NHlpUGVxUHBRZVhvZzduc0dMSFljVEdpMmJuLUlrR0hvOUlvRUZvczA5UVNfMUc0Qk92N2djMGplYjdnMzhpVndJUEtTcjVPS0lDUDMtUF95M2FtVUV1WHlyZlNhWEYzZEh6M1J1QkUyZw?oc=5",
-     "at": "2026-12-27T07:37Z",
-     "eksik": false
-    },
-    {
-     "title": "Coventry City vs. Chelsea, Premier League: Preview, team news, how to watch",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWpnZ2NMd21kLVNwWG5obFctQ043ODNiemt6d21fYUJ1OVZVM2w1djhQbDV0amVMNXprN21PNEgybGsydnVURndiejluNTNYQVpPSHRaSWNBOVUtMTVBdTJpdFo0WkRRaWVQX0xXd2VYanV5TVpldDFMWnZNMXo5blJ6YlZpandvMDcwcmFBaGlidw?oc=5",
-     "at": "2026-12-27T06:29Z",
-     "eksik": false
-    }
-   ],
-   "away": [
-    {
-     "title": "How to watch Coventry City vs Chelsea live: Stream, TV, team news, prediction",
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdkTzNSVDlON3ZYVm9pelo5QnRmbEktVnZnc3pXY0pzbGJQRm9icHJsSzRCUXIxSjVHdVphZVdMb1MyeHNVbXFpSmpjMzBzZDdjRC1sRTRGVjZxa3R3cTdVaE9qM1lxM3A3ZWZrNV9TTVM0eFBnRUdhM2ZJQ0loM0wxWklLZzE0VTNacFFZbw?oc=5",
-     "at": "2026-12-27T11:00Z",
-     "eksik": false
-    },
-    {
-     "title": "Alonso reveals latest on Fofana future in new Chelsea transfer update",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0x2MERiUml6c2JmdFF4bHlRTVN2OHN5SlFSOHB1WFVDZk5CaEREUWpLYlh3cnRwNVhzLXl0M1l5blZILXFXOWZraFZTSXVMOHZuVGJyQVFheEVaZk1abXM1RWEyY25wWUtkbG5IamUtYWd1bWhGYVIxWWl2OXRraUp0NlFjTTQwRTU0STFnY2J6WF9WcldRb3IxSWpNVWE3Unc?oc=5",
-     "at": "2026-12-27T10:21Z",
-     "eksik": false
-    },
-    {
-     "title": "Chelsea Forward, Emegha Out For Weeks With Injury – Alonso",
-     "source": "New Telegraph",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkRaTHAyMjgxWElaT3U5b05BbGNMbzJfbDJ4OWY5Z29zSjktSG5JNGpnMjY3OEdSNzVneDA4ZjZBaHFNQi1XU2JMTG00eXlnSko5WmVYM21EcXhxVUJzY0VjYzVHYUN0V21FNjFrWGFBajBxNUtuOG5md2c5d0VTWV9NM1ZvYzZ6ZjRV?oc=5",
-     "at": "2026-12-27T10:10Z",
-     "eksik": true
-    },
-    {
-     "title": "Alonso reveals new timeline for Emegha return in Chelsea injury update",
-     "source": "London Evening Standard",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkpYbXd2YjNMWUFveGdyaC1xQlRVdHlNSmRlNDBqVDdleHFpV3NMMGxxRERzMTZnTTlCQzN0VG81cDUtT2pEUVlpRFFJQnBReC1rNXV5RUt6eUpQYkVVbVE0NFlUbHlkUEV2MUZCbmdJTDF4LTZ1MXNQRVFiUm95THJlOU9nbzNXSDVhTXRIZXZlMkdfaGhlN2tXTEdQeEltOGtIWEh3?oc=5",
-     "at": "2026-12-27T10:05Z",
-     "eksik": true
-    },
-    {
-     "title": "Chelsea Talking Points: Coventry Injuries, Neto and Fofana",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmZxUjF2ZE45UmM0Smk0Z3VnX0FZcE9icWZiMjdQQUNSdkVvVGt2WnhjblAwNmlOUzBhZlR3TUtiQzRzTkNDTUNDUEVjUTJMc1QzWHVNQnRFQzlqdWpodnk5LWhHRFNQNVEwOUdnb3RNOU5IckZLNE5UQXZPQ3JVY0RwR090amM?oc=5",
-     "at": "2026-12-27T09:07Z",
-     "eksik": true
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Coventry City takımında maça çıkamayacak veya durumu belirsiz önemli bir oyuncu bilgisine ulaşılamadı."
-    },
+    "at": "2026-12-27T11:40Z",
     "away": {
      "eksikler": [
       {
-       "oyuncu": "Maxence Lacroix",
        "neden": "sakat",
-       "onem": "ilk11"
+       "onem": "ilk11",
+       "oyuncu": "Maxence Lacroix"
       },
       {
-       "oyuncu": "Emegha",
        "neden": "sakat",
-       "onem": "rotasyon"
+       "onem": "rotasyon",
+       "oyuncu": "Emegha"
       }
      ],
      "ozet": "Chelsea'de Maxence Lacroix ve Emegha sakatlıkları nedeniyle bu maçta forma giyemeyecek."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-27T11:40Z",
-    "hash": "9dadbf7d6106"
-   }
+    "hash": "9dadbf7d6106",
+    "home": {
+     "eksikler": [],
+     "ozet": "Coventry City takımında maça çıkamayacak veya durumu belirsiz önemli bir oyuncu bilgisine ulaşılamadı."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-27T11:00Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdkTzNSVDlON3ZYVm9pelo5QnRmbEktVnZnc3pXY0pzbGJQRm9icHJsSzRCUXIxSjVHdVphZVdMb1MyeHNVbXFpSmpjMzBzZDdjRC1sRTRGVjZxa3R3cTdVaE9qM1lxM3A3ZWZrNV9TTVM0eFBnRUdhM2ZJQ0loM0wxWklLZzE0VTNacFFZbw?oc=5",
+     "source": "Yahoo Sports",
+     "title": "How to watch Coventry City vs Chelsea live: Stream, TV, team news, prediction"
+    },
+    {
+     "at": "2026-12-27T10:21Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0x2MERiUml6c2JmdFF4bHlRTVN2OHN5SlFSOHB1WFVDZk5CaEREUWpLYlh3cnRwNVhzLXl0M1l5blZILXFXOWZraFZTSXVMOHZuVGJyQVFheEVaZk1abXM1RWEyY25wWUtkbG5IamUtYWd1bWhGYVIxWWl2OXRraUp0NlFjTTQwRTU0STFnY2J6WF9WcldRb3IxSWpNVWE3Unc?oc=5",
+     "source": "London Evening Standard",
+     "title": "Alonso reveals latest on Fofana future in new Chelsea transfer update"
+    },
+    {
+     "at": "2026-12-27T10:10Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkRaTHAyMjgxWElaT3U5b05BbGNMbzJfbDJ4OWY5Z29zSjktSG5JNGpnMjY3OEdSNzVneDA4ZjZBaHFNQi1XU2JMTG00eXlnSko5WmVYM21EcXhxVUJzY0VjYzVHYUN0V21FNjFrWGFBajBxNUtuOG5md2c5d0VTWV9NM1ZvYzZ6ZjRV?oc=5",
+     "source": "New Telegraph",
+     "title": "Chelsea Forward, Emegha Out For Weeks With Injury – Alonso"
+    },
+    {
+     "at": "2026-12-27T10:05Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkpYbXd2YjNMWUFveGdyaC1xQlRVdHlNSmRlNDBqVDdleHFpV3NMMGxxRERzMTZnTTlCQzN0VG81cDUtT2pEUVlpRFFJQnBReC1rNXV5RUt6eUpQYkVVbVE0NFlUbHlkUEV2MUZCbmdJTDF4LTZ1MXNQRVFiUm95THJlOU9nbzNXSDVhTXRIZXZlMkdfaGhlN2tXTEdQeEltOGtIWEh3?oc=5",
+     "source": "London Evening Standard",
+     "title": "Alonso reveals new timeline for Emegha return in Chelsea injury update"
+    },
+    {
+     "at": "2026-12-27T09:07Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmZxUjF2ZE45UmM0Smk0Z3VnX0FZcE9icWZiMjdQQUNSdkVvVGt2WnhjblAwNmlOUzBhZlR3TUtiQzRzTkNDTUNDUEVjUTJMc1QzWHVNQnRFQzlqdWpodnk5LWhHRFNQNVEwOUdnb3RNOU5IckZLNE5UQXZPQ3JVY0RwR090amM?oc=5",
+     "source": "Dave.Sport",
+     "title": "Chelsea Talking Points: Coventry Injuries, Neto and Fofana"
+    }
+   ],
+   "fetched_at": "2026-12-27T11:40Z",
+   "home": [
+    {
+     "at": "2026-12-27T11:00Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdkTzNSVDlON3ZYVm9pelo5QnRmbEktVnZnc3pXY0pzbGJQRm9icHJsSzRCUXIxSjVHdVphZVdMb1MyeHNVbXFpSmpjMzBzZDdjRC1sRTRGVjZxa3R3cTdVaE9qM1lxM3A3ZWZrNV9TTVM0eFBnRUdhM2ZJQ0loM0wxWklLZzE0VTNacFFZbw?oc=5",
+     "source": "Yahoo Sports",
+     "title": "How to watch Coventry City vs Chelsea live: Stream, TV, team news, prediction"
+    },
+    {
+     "at": "2026-12-27T09:07Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXRrOUN6VFVyT2hIWi1QTEljSGxjc3VvVXJySVBaSG9WYVZZbmRfTTViRjY4dHEzSzF5TlpSLXZfRVZqbjliS0Zvc0gzeDREVF9IZXo1Skl3OHEtOTNkUlozczNMM3R4dFl0Q1QtSlNNQjFWNUl1MlpzMUxnX2YwRVh5ZFk3bF9QMkxWWEtPbXMxUmRkWlBZWEJIbHpDbFlwdUYyM2RQV3JOdnh4emFQOXdEX1hoeDFxbTQtWEZWNVRYQklvbzBlRFNUWUlNR1lUdWNWRnprV21KX0o1ekVqdnViZw?oc=5",
+     "source": "We Ain't Got No History",
+     "title": "Chelsea fans’ preferred lineup against Coventry City: Maxence Lacroix and João Pedro back!"
+    },
+    {
+     "at": "2026-12-27T08:00Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDN2alk1NjV2c01xODlhSEp6SDlCcGFmT2pSeFliN0k0ZzA0M2VKX0hxTFBMSFNlTnZTdXBBakJJd014VTJ5TTV3dG9lMzA1WFkyay1Kem5OdTZOcnpsOHdsNDlFTnZwYmUwY2hIOWpBYURnM0o2OE9KMnFIOXRaUmtLdWxWU19fd2hjTjUza19TOFAxc0NrakpHdk95cUVhbC1xblhPdExTa0c5eGc3dVY3cGNOQQ?oc=5",
+     "source": "The Chelsea Chronicle",
+     "title": "Maxence Lacroix’s stats at Chelsea this season before injury"
+    },
+    {
+     "at": "2026-12-27T07:37Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEJrd3dORE42NXBUOFBMdkh0SDR0bnVBalUtallNOHh2NHlpUGVxUHBRZVhvZzduc0dMSFljVEdpMmJuLUlrR0hvOUlvRUZvczA5UVNfMUc0Qk92N2djMGplYjdnMzhpVndJUEtTcjVPS0lDUDMtUF95M2FtVUV1WHlyZlNhWEYzZEh6M1J1QkUyZw?oc=5",
+     "source": "Yahoo Sports",
+     "title": "Chelsea predicted XI vs Coventry City: Alonso looks to pile misery on ex-Blues star Lampard"
+    },
+    {
+     "at": "2026-12-27T06:29Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWpnZ2NMd21kLVNwWG5obFctQ043ODNiemt6d21fYUJ1OVZVM2w1djhQbDV0amVMNXprN21PNEgybGsydnVURndiejluNTNYQVpPSHRaSWNBOVUtMTVBdTJpdFo0WkRRaWVQX0xXd2VYanV5TVpldDFMWnZNMXo5blJ6YlZpandvMDcwcmFBaGlidw?oc=5",
+     "source": "Yahoo Sports",
+     "title": "Coventry City vs. Chelsea, Premier League: Preview, team news, how to watch"
+    }
+   ],
+   "kickoff": "2026-12-27T14:00Z"
   },
   "E0|2026-12-27|Crystal Palace|Arsenal": {
-   "fetched_at": "2026-12-27T11:40Z",
+   "fetched_at": "2026-12-27T16:46Z",
    "kickoff": "2026-12-27T19:00Z",
    "home": [
     {
-     "title": "Crystal Palace vs Arsenal: Match Preview, Injury News and Fixture History",
-     "source": "roundtable.io",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObTY2SWR4dWR2Y2xycnU5a1lKYURiZzZhZkhkRUlIclg4dTNzdUZMQURiVHJOQV9tdG1VemowWEpMUWx6X0hvTVZrampzMDAzUGx5YnpXU0lRNzVJaWlkRVR0ZHJvVWV1OGZzNFVUSjFYeXFpN3RFdFBfUWRkbjF3Q3RaR2R3TjlybzlxeDhick5pM0pWOUZGR2dLVzF0bnFTbjBpSW1QcGdsWDdCSmhZUVB3ZklOUWZ5bXVNYkpGZ3dFSWVIU2JmU2tMWF94aHR1TGJJZHZOQ3Qtdw?oc=5",
-     "at": "2026-12-27T11:29Z",
-     "eksik": true
-    },
-    {
-     "title": "Crystal Palace News: Frank Ready for ‘Massive Challenge’ of Arsenal as Mateta Ruled Out",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCcGNBOVNwWFk4OXZibHR0LUJmRVZHTWNXdnltaWc3R3BHSmd6UFRwN1FSTEc1MW1KaUVxY0FBZlBYSTlnT29OekFsWmpmQVJPSVZuV3g5V21PMDJiV2VEWFpOQ2xSYzhoRkN6RFNENkZnaVlIamFOQ2Qxb3hmQXM?oc=5",
-     "at": "2026-12-27T11:21Z",
-     "eksik": true
-    },
-    {
-     "title": "EPL: Things To Know As Crystal Palace Welcome League Leaders Arsenal",
-     "source": "TVC News",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEdrdTZ4eEdMVU9DdjVCY0pfNjRaZnNQVjl5aTVXdE5TM1B4S1hYckloZzdOXy0ydWZNUXV4VDZUdUlkSVVBamY5RlYwbldyMWRUV2JJMFdRZVlIaHpsQW1tbVdXTzVKV3BtY0tYOXN1bzdTX0JRVkVZd0hCNXdxRzk5dUg2R3B5R19nTGpnZnNZLTl0VFE?oc=5",
-     "at": "2026-12-27T11:21Z",
+     "title": "Crystal Palace vs Arsenal: Lineups, Prediction, Betting Tips & Odds",
+     "source": "Oddschecker",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON051ODU0NW1jamhRQmlZcGthMlFWQ3FkbWdESmc1RW9hMXB6TVZlaHhiWkc1c3ctN2JlRmg5ZzVXOTdtS2kwUnF5TlJhVkpPR01DR3JxQlZGVkhQSlFMbE82czc0cThLWUkycU1HdDAtbnlhaTd1Q0xGODFIdFhTS1ZMNzRWcWFMNjBZZHpIQWhfNTlmTUZGVmFmRnJOTkMyWkxOMWV0WEl5U01pUWFaLXBzSkRNR0hxVlFyY2VkRUlFc2REN0pBQTJrNmNHT1hkZzdzZV85dw?oc=5",
+     "at": "2026-12-27T16:11Z",
      "eksik": false
     },
     {
-     "title": "Crystal Palace vs Arsenal: Lineups, Prediction, Odds & Bet Builder Tip",
-     "source": "WhoScored.com",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VRRjRWbHdsb0VDdC1IeUdCSDJLNy1pOVF2LW9pZXN0ZUdEbmhfTmFIOG5Ya2F2d21VNFVOenFfaFAyaVRsbThqNU9pc3ktSkxOYWpEVWliSW1UVFZhMUdpYUdCQ2NBZ1YxdnBGQmJyN2dFM2NNU3g0ay1HaDUwSy1xci1hWmhQUlZ4dWpPNFZIUlEzV3BlRjNDTEk5OS1EV0lIZjAxR2xRWE40bHg5NHNZa201LS1GakotdDZ2T3ExZjht?oc=5",
-     "at": "2026-12-27T11:06Z",
+     "title": "How to watch Crystal Palace vs Arsenal live: Stream, TV, team news, prediction",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGhacklZWUxNdHJRbDVJV3pZaVV0UFRNZHQxRnJiY1FhTzZRc0NsZG42b0sybUVlREY5Zm5SVFV5OUhBR19Tdl93UHljdjhPdXU4VnZQcFhTa19VWWN3d0xCLVJRZ2ZwelhVSjlQcFQ3UUNfTS1zS0hKMGdNRnZ1VzhRcmRiWnVEcEdzQi1haXc?oc=5",
+     "at": "2026-12-27T16:00Z",
      "eksik": false
     },
     {
-     "title": "Crystal Palace v Arsenal Preview: Predictions, Team News & H2H Record",
-     "source": "news.bet365.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2JWdjRQbi1JSTRKYVI0aUJyS0NqMEVUYzFrY0I1TWJKYWlfUUZkYzloUk5QS25ncmpOeTBKQ191Z2sxMThSX2ZfNVVZR1FoeHNULUpUQ1llenlzZ0hHUEVtSzk3bTFpdUQxU1loOWRXSEpvQU1yMlZPWkJLeDhoOVhGR2l4dFpOcFJILTdsdFEyVGlzRlVuN2hROU04OXNEU2ZEbVdhdkEyZnI1RWc?oc=5",
-     "at": "2026-12-27T10:47Z",
+     "title": "Crystal Palace vs Arsenal Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
+     "source": "FootballPredictions.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzZrb3hNakhUWTBFbGdEdy1PbE55VGZQWjNURXNFOG0zOWJiS2hXdWJYaDZHN09NX0dZZEw3T3NXVGYzSEtLZndUbWNsVVJ0azgwcjlZZnlNVE5ZdEJSTmludGdydWhCOHNveE1tdEtvLWRQeXU5THdfVEVNc1JMX0tBc1lNRk14X3hITTk3ZTdOWUNGaVp6VTh1VjBIQjJjNHpjUGNZbVB6blE5MW5LVDN5N2p4VWd3TzI2R2oyMjJaZ3c?oc=5",
+     "at": "2026-12-27T15:44Z",
+     "eksik": false
+    },
+    {
+     "title": "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONVJoSlBPOC1Ca0YxeGdiQkFmeHdEekNuUjVac1Mya3hrRExWNHN5bUxsS29CMkFneTZKemFBNE9xN01BQU1zMTVad3pjX0ViMUVPSVdOMTA2SUNPS0s3ZVo3cTdUb0JPU05idzhaeU1DZEIxNkZIUjFLenNqbWdTTFpwaXU4RWJZblAzZDhNOWhqYnV4SlowXzNoZHN1N1Q5ZEZ3ZURWd1BUWm1PN0QtOTJ2M0FReEVIQlY2cF9Sb2lpNUQyTUpsZVN6RWstVm15WU5mSmpubEhMdmpJZ0hOaldqQ1RCWjdscTExbEpXdDF1ZnJ5cjFz?oc=5",
+     "at": "2026-12-27T15:18Z",
+     "eksik": false
+    },
+    {
+     "title": "Crystal Palace vs Arsenal Lineups, Prediction, Betting Picks & Odds",
+     "source": "Oddschecker",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTWpCOTZPOG9iTXRqRDNXd3hfMU9KTDlGZk5PM1htNHM5U2RIaEEyY1c0WnRUeHdMaXhsY24yM3lOVURLU3dsNU5HVjBtZ2Q0c0ZDRnZkOXBfaDJXVWNUMDdtU0pvdW1UdmoxTzNVLVRkTHhPSFU4Z2k1bi1pODMxQTVYWUprczhnaW8xSWlSWlIzRTJQQkZBTWp5STZPODdxMkc1OXBiRnk1TnBTSTQ4OU16SFlWRzZGai1VNDZzMUtJTGVEZlA0eHJrcw?oc=5",
+     "at": "2026-12-27T15:07Z",
      "eksik": false
     }
    ],
    "away": [
     {
-     "title": "Crystal Palace vs Arsenal: Match Preview, Injury News and Fixture History",
-     "source": "roundtable.io",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObTY2SWR4dWR2Y2xycnU5a1lKYURiZzZhZkhkRUlIclg4dTNzdUZMQURiVHJOQV9tdG1VemowWEpMUWx6X0hvTVZrampzMDAzUGx5YnpXU0lRNzVJaWlkRVR0ZHJvVWV1OGZzNFVUSjFYeXFpN3RFdFBfUWRkbjF3Q3RaR2R3TjlybzlxeDhick5pM0pWOUZGR2dLVzF0bnFTbjBpSW1QcGdsWDdCSmhZUVB3ZklOUWZ5bXVNYkpGZ3dFSWVIU2JmU2tMWF94aHR1TGJJZHZOQ3Qtdw?oc=5",
-     "at": "2026-12-27T11:29Z",
-     "eksik": true
-    },
-    {
-     "title": "Crystal Palace News: Frank Ready for ‘Massive Challenge’ of Arsenal as Mateta Ruled Out",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCcGNBOVNwWFk4OXZibHR0LUJmRVZHTWNXdnltaWc3R3BHSmd6UFRwN1FSTEc1MW1KaUVxY0FBZlBYSTlnT29OekFsWmpmQVJPSVZuV3g5V21PMDJiV2VEWFpOQ2xSYzhoRkN6RFNENkZnaVlIamFOQ2Qxb3hmQXM?oc=5",
-     "at": "2026-12-27T11:21Z",
-     "eksik": true
-    },
-    {
-     "title": "Arsenal News: Arteta Expects ‘Really Tough’ Palace Test Tonight",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXQ19hb2w5UWdheXc3SDZUd1hQTmRQX0hPQ1ZscVMtRG5sQ2FzWHFtQ0ZEWTRLYTBCVGRJV1lxUTFwRUhoRGtyVC1lbnowQmtLbThxcERiV2ktcmVKTDRnUmUxYm9teFVMSXRsUzQydUl1R0drWDF3Yg?oc=5",
-     "at": "2026-12-27T11:13Z",
+     "title": "How to watch Crystal Palace vs Arsenal live: Stream, TV, team news, prediction",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGhacklZWUxNdHJRbDVJV3pZaVV0UFRNZHQxRnJiY1FhTzZRc0NsZG42b0sybUVlREY5Zm5SVFV5OUhBR19Tdl93UHljdjhPdXU4VnZQcFhTa19VWWN3d0xCLVJRZ2ZwelhVSjlQcFQ3UUNfTS1zS0hKMGdNRnZ1VzhRcmRiWnVEcEdzQi1haXc?oc=5",
+     "at": "2026-12-27T16:00Z",
      "eksik": false
     },
     {
-     "title": "Who pays Arsenal when Zubimendi gets injured with Spain? This is how FIFA insurance works",
-     "source": "Demócrata",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2h2ZXVUS1FvRnZNUGlxLU02VENyM2tQb0JiYVVuTnhkTzAxaEpfREJQTDRZcGZHVEN2UTVnbWJzcmVlMXBJNTQyNHVkN1RndW5hNkljOTV6bjV2V3dJME5TNnI1Q2FhQTlCNzM2ajQ5d0trS2VzNk1falBWUXNWZWxDR3BFdGN5YkJYTEJtYjA5UHgtdTVZeEYybU1lYXpSUTB1eEl0M280bU5HSW9kX3BpdGdFQ0hzaDZ0eU0tb2prcmVOU3Y0U1RBNkrSAdIBQVVfeXFMTVBzbDJpMlJaaV9xYjhqWWlPZHRTUVo3TzlKcWdJVmdPZC1RMzh2UEdsWnFQNnZLMjM3aTZ1Q3BkVXRqUlRWMWJxMHRXeDY1dVJ6ZEUzeVowc2RTQmpRZlV2MVZZVUE5WGVSVFBqZmhVcTZVblkxLUNselgzWlc2Q21BZ0szVEVMMnhtREZUU1ZHRU1WNWhRR1NrNnNHaWhQdGNFeDE4d2x4UlVBZFg1Qk1BQlFLdWp4ZTU1dnpCeldENlpkMHVrSTBBZGxHMzlvODF3?oc=5",
-     "at": "2026-12-27T11:09Z",
-     "eksik": true
+     "title": "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today",
+     "source": "London Evening Standard",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONVJoSlBPOC1Ca0YxeGdiQkFmeHdEekNuUjVac1Mya3hrRExWNHN5bUxsS29CMkFneTZKemFBNE9xN01BQU1zMTVad3pjX0ViMUVPSVdOMTA2SUNPS0s3ZVo3cTdUb0JPU05idzhaeU1DZEIxNkZIUjFLenNqbWdTTFpwaXU4RWJZblAzZDhNOWhqYnV4SlowXzNoZHN1N1Q5ZEZ3ZURWd1BUWm1PN0QtOTJ2M0FReEVIQlY2cF9Sb2lpNUQyTUpsZVN6RWstVm15WU5mSmpubEhMdmpJZ0hOaldqQ1RCWjdscTExbEpXdDF1ZnJ5cjFz?oc=5",
+     "at": "2026-12-27T15:18Z",
+     "eksik": false
     },
     {
-     "title": "Crystal Palace vs Arsenal: Lineups, Prediction, Odds & Bet Builder Tip",
-     "source": "WhoScored.com",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VRRjRWbHdsb0VDdC1IeUdCSDJLNy1pOVF2LW9pZXN0ZUdEbmhfTmFIOG5Ya2F2d21VNFVOenFfaFAyaVRsbThqNU9pc3ktSkxOYWpEVWliSW1UVFZhMUdpYUdCQ2NBZ1YxdnBGQmJyN2dFM2NNU3g0ay1HaDUwSy1xci1hWmhQUlZ4dWpPNFZIUlEzV3BlRjNDTEk5OS1EV0lIZjAxR2xRWE40bHg5NHNZa201LS1GakotdDZ2T3ExZjht?oc=5",
-     "at": "2026-12-27T11:06Z",
+     "title": "Crystal Palace vs Arsenal predictions: 7-1 Bet Builder tip, team news and odds",
+     "source": "Racing Post",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUmZDTjZIU29pQmVodHNpS21aOUVWTlk5QThseFpCdVBsZ0NkMWVYdnVKY3M1eXJ3MzI3WWUwLWgwdUg1cVVSQUtHTDZ5blBNOXVVbFpEdUJmMUoxNHFHRGVlM2xfVzRmd3d1d3B4M3hCVVdVaGVSVlkyZ1NYWV9NTWRHeTB4Rmh5clRxSmRMVWpnY1RPR3VVbUFwTjFtX2ZOeURSQmFvNEducXVMZWNtUWoxbC03SzdPZGp3T2g0eEJIMWhsdnNjdnRuZThNWjJGV0dNZTVKUEk1dXhaZnd4WHlLa0pyZnN2?oc=5",
+     "at": "2026-12-27T15:00Z",
+     "eksik": false
+    },
+    {
+     "title": "Predicted line-ups for Premier League teams in Matchweek 17",
+     "source": "Premier League",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkVHSi12Y1J4dk50d1l2aHNNUmlKNFNQQ3pLZFNLRTRiTW1qQTNIbUJTMTJHM29wZnpLUU54NU14Z0pzcUJYQ0hKTlhfREYtVG5wYWl5c1llYlh1QmdoSlFkNFFZNEZPM3NyVi0wLUNmbWF3WmJoVFFtemZIVWZnN2E4SG0zVUk5VW9WRHZKWlZvTmJrcnR4MkJoRjl3c2Rtb2I2aA?oc=5",
+     "at": "2026-12-27T14:35Z",
+     "eksik": false
+    },
+    {
+     "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
+     "source": "Football365",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXV5VlFJTlpVWTA1RXBEX2tWWDVNYVNQblVXRkhmMkFOZV9xTE1QbUhMTHU2YVhvdk1FRm13UTVBQnQ0RUxmMW5JNmMzUEJGejlzNUE3b0VveVA1T0RGSlQwY0x6S2JROUhHTUVueTQ4U3V4N1BsRFpVaXVsdl81cVR5RjBhQkdrdTRUNHE3dXVDcURiUVlKVFA4UDFqRnNES3p0emE3RnRJU2RHSUUydUpmV0RHTTRocFNTMTMxX2tYZFRm?oc=5",
+     "at": "2026-12-27T14:34Z",
      "eksik": false
     }
    ],
    "ai": {
     "home": {
-     "eksikler": [
-      {
-       "oyuncu": "Jean-Philippe Mateta",
-       "neden": "sakat",
-       "onem": "kilit"
-      }
-     ],
-     "ozet": "Crystal Palace cephesinde kilit golcü Jean-Philippe Mateta, Arsenal maçı öncesinde sakatlığı nedeniyle forma giyemeyecek."
+     "eksikler": [],
+     "ozet": "Crystal Palace cephesinde maça saatler kala güvenilir kaynaklara yansıyan güncel ve resmi bir sakatlık veya ceza raporu bulunmamaktadır."
     },
     "away": {
      "eksikler": [],
-     "ozet": "Arsenal takımında bu maç öncesinde rapore yansıyan önemli bir eksik bulunmuyor."
+     "ozet": "Arsenal takımında da bu karşılaşma öncesinde forma giyemeyeceği kesinleşen önemli bir eksik rapor edilmemiştir."
     },
     "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-27T11:40Z",
-    "hash": "02cd1f36f3ad"
+    "at": "2026-12-27T16:46Z",
+    "hash": "7644f4971d4c"
    }
   },
   "E0|2026-12-27|Man United|Nott'm Forest": {
-   "fetched_at": "2026-12-27T11:40Z",
-   "kickoff": "2026-12-27T16:30Z",
-   "home": [
-    {
-     "title": "Manchester United vs Nottingham Forest Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
-     "source": "FootballPredictions.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2UtMVlNYmVZSWVQR3hrOV9rQ2l6TzdVcFJDd2gwd1JyenlOdE5XeS1sVThRTkEybi1iZkliWnhIYVhyeXJtaDF2aXJ6YmVZUWhRYlk5WlJrdjYyOXZtRXRKcTh0elJrV2tjTlB1aERObWtYOFAzTXhZbHpldFk1MkZua0NpTnlKc0hPYXRybDJzVXRsX0FJd2J5TFJEMXQtT2x3QjRRRnVRZjAwaHg4TlJHQ1RFNEJPcEZvU0c1bUZHQ01tMVRpTGRGdEd0elFfbWhrXw?oc=5",
-     "at": "2026-12-27T11:31Z",
-     "eksik": false
-    },
-    {
-     "title": "Manchester United vs Nottingham Forest Predictions, Bet Builder Tips & Team News: Goals Tipped",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXYzM1BaWEt5b0xnS2hOQ1NMSGlxcTZfY3BZUlYydXEyOVBxaHpXZXBnUjhlZUpyN1hJSWlCWWM2eXFqUXdsOWw3LVhhdVlMWDhoLTNiU3NXQ2NmVkpZMm1FQlZKa3B3UHpleGRGdmc3Y1ozTlhxd096ZjJlVlpMcHE0ai1Cc1lSa0pNM2pIc0ozcGZldklzMFVkNTlmRGFSZGxhbmlWSnJLdEp2VzVYSlVGOXZqa1hVSWlaUWVkTXVIbzM1VWVqQy1nSzVhcEY0c1ZOczRyaGRQcHZvSUU4SmQ3c3Y1ZXc?oc=5",
-     "at": "2026-12-27T11:30Z",
-     "eksik": false
-    },
-    {
-     "title": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow",
-     "source": "The Mirror",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWZJYlhmWmV2U0dYeGNhMWJqVG51Q0tYWTlWZEFKUFJiNU9KWWNFX3R1c1hlZWplY0R4cG80WWtYY09WSXJWeS1QSUlycHFlck1qUkd4dUhlRThvVFNKcXQ3UmtqZjg0OEdwMXZMdE93ZVBHWEpPU2J2ampCTWRxVmtuaHdfVXNoUWF2Vk55OGlQd9IBlwFBVV95cUxNbFdTLUxqR3ZtbHZfNFU2SHZpbUJBUkJwcFpEVmFSdVhfUGhRdnc1bDZ3QlV2el9vVkRwbkQ3UFNsbXhoY3FqOS1zX08yWUtuUFBfTTZ4cTFVRVVmZDFTOXM5UnhYYVBIOFFoNXBxUmJLZm9uYW5oc2pjbTRITFNaMmJnUldiR2FpdnI2TXdPMmxLY1hQbXQ0?oc=5",
-     "at": "2026-12-27T10:15Z",
-     "eksik": true
-    },
-    {
-     "title": "Mauricio Pochettino confirms DOUBLE Man Utd injury blow as six stars sidelined for Nottingham Forest clash",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbklpWW5xVHRkSkdsNWt5THY0ejJnTk1MY2FYT25GcUljY05oTUhuVUc3czc2XzJqQkRpMk4zdkZYeTlIYzM0Y3pWX2JUVDdNUlVOZ3NvY3RqX2pzN2IwN0dGYlNhbl9Yd0Voc1BYa052T2lzSkN1OGpoVEJpTERBaTRJSmVrcWx5a0xhb2t5cnpULWtTN3ZoYmtoRmdNN1ctWGJQNW5JV2hUdDd2X2M4V3Q2R1Y?oc=5",
-     "at": "2026-12-27T09:21Z",
-     "eksik": true
-    },
-    {
-     "title": "Newcastle United issue ‘heavy’ Malick Thiaw injury update ahead of Nottingham Forest clash",
-     "source": "Shields Gazette",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjNqbzhqYU9tci1SU1RpUGdOODk0T2pSQkJINGhpTTVUaEgydjBBbldRcU92b2N5c3dSSkZvbkN0TVdKYVA3OXJUOWc4VGt1dWpQdy1SSFgzYVE0ZzE2LU1NVjF5aGdOWF9DSXNOWG4wTFdYUmJwMzE2akF6VDZHU3IxR1h2aU9KTWFaZW5zbGkzYXZyNVh6Ulp6cl81TjM3RGYyZW45LTZwcnBGaW93ZEpVbFFVUXlhUUYtLVJqSkJKNWZUcjF0MTNlWEc?oc=5",
-     "at": "2026-12-27T09:00Z",
-     "eksik": true
-    }
-   ],
-   "away": [
-    {
-     "title": "Manchester United vs Nottingham Forest Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
-     "source": "FootballPredictions.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2UtMVlNYmVZSWVQR3hrOV9rQ2l6TzdVcFJDd2gwd1JyenlOdE5XeS1sVThRTkEybi1iZkliWnhIYVhyeXJtaDF2aXJ6YmVZUWhRYlk5WlJrdjYyOXZtRXRKcTh0elJrV2tjTlB1aERObWtYOFAzTXhZbHpldFk1MkZua0NpTnlKc0hPYXRybDJzVXRsX0FJd2J5TFJEMXQtT2x3QjRRRnVRZjAwaHg4TlJHQ1RFNEJPcEZvU0c1bUZHQ01tMVRpTGRGdEd0elFfbWhrXw?oc=5",
-     "at": "2026-12-27T11:31Z",
-     "eksik": false
-    },
-    {
-     "title": "Manchester United vs Nottingham Forest Predictions, Bet Builder Tips & Team News: Goals Tipped",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXYzM1BaWEt5b0xnS2hOQ1NMSGlxcTZfY3BZUlYydXEyOVBxaHpXZXBnUjhlZUpyN1hJSWlCWWM2eXFqUXdsOWw3LVhhdVlMWDhoLTNiU3NXQ2NmVkpZMm1FQlZKa3B3UHpleGRGdmc3Y1ozTlhxd096ZjJlVlpMcHE0ai1Cc1lSa0pNM2pIc0ozcGZldklzMFVkNTlmRGFSZGxhbmlWSnJLdEp2VzVYSlVGOXZqa1hVSWlaUWVkTXVIbzM1VWVqQy1nSzVhcEY0c1ZOczRyaGRQcHZvSUU4SmQ3c3Y1ZXc?oc=5",
-     "at": "2026-12-27T11:30Z",
-     "eksik": false
-    },
-    {
-     "title": "Nottingham Forest get Murillo boost for Man Utd trip",
-     "source": "Dave.Sport",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeThmdjJnSTZkNmJvN0ZYeVVKZmZ0cENVeC1oSFY4c25rSjlLNXRhZ1NGRHM1dk1XdE45WjhpWkZra3k5clAzbDROTC1zWGhyUlZ0WTBYcDFKUWNzM1FVbFBqTnJrcUZCNVpQajVDaHB0WFJHenJBcFI3eVVSM0pGRw?oc=5",
-     "at": "2026-12-27T11:17Z",
-     "eksik": false
-    },
-    {
-     "title": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow",
-     "source": "The Mirror",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWZJYlhmWmV2U0dYeGNhMWJqVG51Q0tYWTlWZEFKUFJiNU9KWWNFX3R1c1hlZWplY0R4cG80WWtYY09WSXJWeS1QSUlycHFlck1qUkd4dUhlRThvVFNKcXQ3UmtqZjg0OEdwMXZMdE93ZVBHWEpPU2J2ampCTWRxVmtuaHdfVXNoUWF2Vk55OGlQd9IBlwFBVV95cUxNbFdTLUxqR3ZtbHZfNFU2SHZpbUJBUkJwcFpEVmFSdVhfUGhRdnc1bDZ3QlV2el9vVkRwbkQ3UFNsbXhoY3FqOS1zX08yWUtuUFBfTTZ4cTFVRVVmZDFTOXM5UnhYYVBIOFFoNXBxUmJLZm9uYW5oc2pjbTRITFNaMmJnUldiR2FpdnI2TXdPMmxLY1hQbXQ0?oc=5",
-     "at": "2026-12-27T10:15Z",
-     "eksik": true
-    },
-    {
-     "title": "Line-ups Newcastle vs Nottingham Forest: team news and injuries | Premier League",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rdWpvQUl0V1lwTklRRFRNYUVfUlotTDNtZUhmV0dSR094Q0ZfZDBhR0FXZXlWdENCaDNHNmNzVkhQajN4Znp6OGtVU3ZmYmExUzk1Si13?oc=5",
-     "at": "2026-12-27T09:49Z",
-     "eksik": true
-    }
-   ],
    "ai": {
-    "home": {
-     "eksikler": [],
-     "ozet": "Manchester United'ın bu maç öncesi güncel eksik oyuncu bilgisi bulunmamaktadır."
-    },
+    "at": "2026-12-27T11:40Z",
     "away": {
      "eksikler": [],
      "ozet": "Nottingham Forest'ın bu maç öncesi güncel eksik oyuncu bilgisi bulunmamaktadır."
     },
-    "model": "gemini-3.5-flash-lite (aramasız)",
-    "at": "2026-12-27T11:40Z",
-    "hash": "54508bec775f"
-   }
+    "hash": "54508bec775f",
+    "home": {
+     "eksikler": [],
+     "ozet": "Manchester United'ın bu maç öncesi güncel eksik oyuncu bilgisi bulunmamaktadır."
+    },
+    "model": "gemini-3.5-flash-lite (aramasız)"
+   },
+   "away": [
+    {
+     "at": "2026-12-27T11:31Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2UtMVlNYmVZSWVQR3hrOV9rQ2l6TzdVcFJDd2gwd1JyenlOdE5XeS1sVThRTkEybi1iZkliWnhIYVhyeXJtaDF2aXJ6YmVZUWhRYlk5WlJrdjYyOXZtRXRKcTh0elJrV2tjTlB1aERObWtYOFAzTXhZbHpldFk1MkZua0NpTnlKc0hPYXRybDJzVXRsX0FJd2J5TFJEMXQtT2x3QjRRRnVRZjAwaHg4TlJHQ1RFNEJPcEZvU0c1bUZHQ01tMVRpTGRGdEd0elFfbWhrXw?oc=5",
+     "source": "FootballPredictions.com",
+     "title": "Manchester United vs Nottingham Forest Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)"
+    },
+    {
+     "at": "2026-12-27T11:30Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXYzM1BaWEt5b0xnS2hOQ1NMSGlxcTZfY3BZUlYydXEyOVBxaHpXZXBnUjhlZUpyN1hJSWlCWWM2eXFqUXdsOWw3LVhhdVlMWDhoLTNiU3NXQ2NmVkpZMm1FQlZKa3B3UHpleGRGdmc3Y1ozTlhxd096ZjJlVlpMcHE0ai1Cc1lSa0pNM2pIc0ozcGZldklzMFVkNTlmRGFSZGxhbmlWSnJLdEp2VzVYSlVGOXZqa1hVSWlaUWVkTXVIbzM1VWVqQy1nSzVhcEY0c1ZOczRyaGRQcHZvSUU4SmQ3c3Y1ZXc?oc=5",
+     "source": "Goal.com",
+     "title": "Manchester United vs Nottingham Forest Predictions, Bet Builder Tips & Team News: Goals Tipped"
+    },
+    {
+     "at": "2026-12-27T11:17Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeThmdjJnSTZkNmJvN0ZYeVVKZmZ0cENVeC1oSFY4c25rSjlLNXRhZ1NGRHM1dk1XdE45WjhpWkZra3k5clAzbDROTC1zWGhyUlZ0WTBYcDFKUWNzM1FVbFBqTnJrcUZCNVpQajVDaHB0WFJHenJBcFI3eVVSM0pGRw?oc=5",
+     "source": "Dave.Sport",
+     "title": "Nottingham Forest get Murillo boost for Man Utd trip"
+    },
+    {
+     "at": "2026-12-27T10:15Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWZJYlhmWmV2U0dYeGNhMWJqVG51Q0tYWTlWZEFKUFJiNU9KWWNFX3R1c1hlZWplY0R4cG80WWtYY09WSXJWeS1QSUlycHFlck1qUkd4dUhlRThvVFNKcXQ3UmtqZjg0OEdwMXZMdE93ZVBHWEpPU2J2ampCTWRxVmtuaHdfVXNoUWF2Vk55OGlQd9IBlwFBVV95cUxNbFdTLUxqR3ZtbHZfNFU2SHZpbUJBUkJwcFpEVmFSdVhfUGhRdnc1bDZ3QlV2el9vVkRwbkQ3UFNsbXhoY3FqOS1zX08yWUtuUFBfTTZ4cTFVRVVmZDFTOXM5UnhYYVBIOFFoNXBxUmJLZm9uYW5oc2pjbTRITFNaMmJnUldiR2FpdnI2TXdPMmxLY1hQbXQ0?oc=5",
+     "source": "The Mirror",
+     "title": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow"
+    },
+    {
+     "at": "2026-12-27T09:49Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rdWpvQUl0V1lwTklRRFRNYUVfUlotTDNtZUhmV0dSR094Q0ZfZDBhR0FXZXlWdENCaDNHNmNzVkhQajN4Znp6OGtVU3ZmYmExUzk1Si13?oc=5",
+     "source": "懂球帝",
+     "title": "Line-ups Newcastle vs Nottingham Forest: team news and injuries | Premier League"
+    }
+   ],
+   "fetched_at": "2026-12-27T11:40Z",
+   "home": [
+    {
+     "at": "2026-12-27T11:31Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2UtMVlNYmVZSWVQR3hrOV9rQ2l6TzdVcFJDd2gwd1JyenlOdE5XeS1sVThRTkEybi1iZkliWnhIYVhyeXJtaDF2aXJ6YmVZUWhRYlk5WlJrdjYyOXZtRXRKcTh0elJrV2tjTlB1aERObWtYOFAzTXhZbHpldFk1MkZua0NpTnlKc0hPYXRybDJzVXRsX0FJd2J5TFJEMXQtT2x3QjRRRnVRZjAwaHg4TlJHQ1RFNEJPcEZvU0c1bUZHQ01tMVRpTGRGdEd0elFfbWhrXw?oc=5",
+     "source": "FootballPredictions.com",
+     "title": "Manchester United vs Nottingham Forest Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)"
+    },
+    {
+     "at": "2026-12-27T11:30Z",
+     "eksik": false,
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXYzM1BaWEt5b0xnS2hOQ1NMSGlxcTZfY3BZUlYydXEyOVBxaHpXZXBnUjhlZUpyN1hJSWlCWWM2eXFqUXdsOWw3LVhhdVlMWDhoLTNiU3NXQ2NmVkpZMm1FQlZKa3B3UHpleGRGdmc3Y1ozTlhxd096ZjJlVlpMcHE0ai1Cc1lSa0pNM2pIc0ozcGZldklzMFVkNTlmRGFSZGxhbmlWSnJLdEp2VzVYSlVGOXZqa1hVSWlaUWVkTXVIbzM1VWVqQy1nSzVhcEY0c1ZOczRyaGRQcHZvSUU4SmQ3c3Y1ZXc?oc=5",
+     "source": "Goal.com",
+     "title": "Manchester United vs Nottingham Forest Predictions, Bet Builder Tips & Team News: Goals Tipped"
+    },
+    {
+     "at": "2026-12-27T10:15Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWZJYlhmWmV2U0dYeGNhMWJqVG51Q0tYWTlWZEFKUFJiNU9KWWNFX3R1c1hlZWplY0R4cG80WWtYY09WSXJWeS1QSUlycHFlck1qUkd4dUhlRThvVFNKcXQ3UmtqZjg0OEdwMXZMdE93ZVBHWEpPU2J2ampCTWRxVmtuaHdfVXNoUWF2Vk55OGlQd9IBlwFBVV95cUxNbFdTLUxqR3ZtbHZfNFU2SHZpbUJBUkJwcFpEVmFSdVhfUGhRdnc1bDZ3QlV2el9vVkRwbkQ3UFNsbXhoY3FqOS1zX08yWUtuUFBfTTZ4cTFVRVVmZDFTOXM5UnhYYVBIOFFoNXBxUmJLZm9uYW5oc2pjbTRITFNaMmJnUldiR2FpdnI2TXdPMmxLY1hQbXQ0?oc=5",
+     "source": "The Mirror",
+     "title": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow"
+    },
+    {
+     "at": "2026-12-27T09:21Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbklpWW5xVHRkSkdsNWt5THY0ejJnTk1MY2FYT25GcUljY05oTUhuVUc3czc2XzJqQkRpMk4zdkZYeTlIYzM0Y3pWX2JUVDdNUlVOZ3NvY3RqX2pzN2IwN0dGYlNhbl9Yd0Voc1BYa052T2lzSkN1OGpoVEJpTERBaTRJSmVrcWx5a0xhb2t5cnpULWtTN3ZoYmtoRmdNN1ctWGJQNW5JV2hUdDd2X2M4V3Q2R1Y?oc=5",
+     "source": "Goal.com",
+     "title": "Mauricio Pochettino confirms DOUBLE Man Utd injury blow as six stars sidelined for Nottingham Forest clash"
+    },
+    {
+     "at": "2026-12-27T09:00Z",
+     "eksik": true,
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjNqbzhqYU9tci1SU1RpUGdOODk0T2pSQkJINGhpTTVUaEgydjBBbldRcU92b2N5c3dSSkZvbkN0TVdKYVA3OXJUOWc4VGt1dWpQdy1SSFgzYVE0ZzE2LU1NVjF5aGdOWF9DSXNOWG4wTFdYUmJwMzE2akF6VDZHU3IxR1h2aU9KTWFaZW5zbGkzYXZyNVh6Ulp6cl81TjM3RGYyZW45LTZwcnBGaW93ZEpVbFFVUXlhUUYtLVJqSkJKNWZUcjF0MTNlWEc?oc=5",
+     "source": "Shields Gazette",
+     "title": "Newcastle United issue ‘heavy’ Malick Thiaw injury update ahead of Nottingham Forest clash"
+    }
+   ],
+   "kickoff": "2026-12-27T16:30Z"
   },
   "T1|2026-10-26|Besiktas|Buyuksehyr": {
    "ai": {
@@ -31728,7 +31722,7 @@
      "market": "CS",
      "prob": 0.8348,
      "odds": 1.18,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -31783,7 +31777,7 @@
      "market": "CS",
      "prob": 0.8251,
      "odds": 1.19,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -31827,7 +31821,7 @@
      "market": "CS",
      "prob": 0.8237,
      "odds": 1.19,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -34192,7 +34186,7 @@
      "market": "1X2",
      "prob": 0.6207,
      "odds": 1.65,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -34236,7 +34230,7 @@
      "market": "1X2",
      "prob": 0.6128,
      "odds": 1.65,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
