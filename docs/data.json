@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T22:00Z",
+ "updated_at": "2026-12-28T13:59Z",
  "model": "form-piyasa-v2",
  "leagues": {
   "T1": "Süper Lig",
@@ -11,22 +11,22 @@
  },
  "stats": {
   "genel": {
-   "n": 308,
-   "correct": 154,
-   "accuracy": 0.5,
-   "rps": 0.2098,
-   "brier": 0.6048,
-   "log_loss": 1.0096,
-   "odds_accuracy": 0.526
+   "n": 311,
+   "correct": 156,
+   "accuracy": 0.5016,
+   "rps": 0.2095,
+   "brier": 0.6051,
+   "log_loss": 1.0098,
+   "odds_accuracy": 0.5273
   },
   "canli": {
-   "n": 157,
-   "correct": 84,
-   "accuracy": 0.535,
-   "rps": 0.1991,
-   "brier": 0.5914,
-   "log_loss": 0.9884,
-   "odds_accuracy": 0.535
+   "n": 160,
+   "correct": 86,
+   "accuracy": 0.5375,
+   "rps": 0.1988,
+   "brier": 0.5922,
+   "log_loss": 0.9892,
+   "odds_accuracy": 0.5375
   },
   "lig": {
    "T1": {
@@ -39,51 +39,51 @@
     "odds_accuracy": 0.5775
    },
    "E0": {
-    "n": 166,
-    "correct": 79,
-    "accuracy": 0.4759,
-    "rps": 0.2121,
-    "brier": 0.6315,
-    "log_loss": 1.048,
-    "odds_accuracy": 0.4819
+    "n": 169,
+    "correct": 81,
+    "accuracy": 0.4793,
+    "rps": 0.2115,
+    "brier": 0.6316,
+    "log_loss": 1.0477,
+    "odds_accuracy": 0.4852
    }
   },
   "son_30_gun": {
-   "n": 87,
-   "correct": 42,
-   "accuracy": 0.4828,
-   "rps": 0.1953,
-   "brier": 0.6191,
-   "log_loss": 1.0264,
-   "odds_accuracy": 0.4828
+   "n": 89,
+   "correct": 43,
+   "accuracy": 0.4831,
+   "rps": 0.1955,
+   "brier": 0.6228,
+   "log_loss": 1.0309,
+   "odds_accuracy": 0.4831
   },
   "guven": {
    "50%+": {
-    "n": 149,
-    "correct": 87,
-    "accuracy": 0.5839,
-    "rps": 0.1856,
-    "brier": 0.5491,
-    "log_loss": 0.9298,
-    "odds_accuracy": 0.5839
+    "n": 151,
+    "correct": 88,
+    "accuracy": 0.5828,
+    "rps": 0.1855,
+    "brier": 0.5516,
+    "log_loss": 0.9329,
+    "odds_accuracy": 0.5828
    },
    "60%+": {
-    "n": 75,
-    "correct": 51,
-    "accuracy": 0.68,
-    "rps": 0.1565,
-    "brier": 0.4627,
-    "log_loss": 0.8043,
-    "odds_accuracy": 0.68
+    "n": 77,
+    "correct": 52,
+    "accuracy": 0.6753,
+    "rps": 0.1572,
+    "brier": 0.47,
+    "log_loss": 0.8137,
+    "odds_accuracy": 0.6753
    },
    "70%+": {
-    "n": 31,
+    "n": 32,
     "correct": 27,
-    "accuracy": 0.871,
-    "rps": 0.0766,
-    "brier": 0.2427,
-    "log_loss": 0.4839,
-    "odds_accuracy": 0.871
+    "accuracy": 0.8438,
+    "rps": 0.083,
+    "brier": 0.2748,
+    "log_loss": 0.5267,
+    "odds_accuracy": 0.8438
    }
   }
  },
@@ -14904,15 +14904,15 @@
    "f_a_sot": 5.38,
    "f_h_rest": 8.0,
    "f_a_rest": 6.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 3.0,
+   "ftr": "A",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 1.0,
+   "kg_correct": 1.0,
    "mk_h": 0.185,
    "mk_d": 0.227,
    "mk_a": 0.5881,
@@ -14952,15 +14952,15 @@
    "f_a_sot": 4.02,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 2.0,
+   "ftag": 0.0,
+   "ftr": "H",
+   "status": "bitti",
+   "correct": 1.0,
    "odds_pick": "H",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 1.0,
+   "o25_correct": 0.0,
+   "kg_correct": 0.0,
    "mk_h": 0.4624,
    "mk_d": 0.2604,
    "mk_a": 0.2772,
@@ -15000,15 +15000,15 @@
    "f_a_sot": 5.29,
    "f_h_rest": 7.0,
    "f_a_rest": 7.0,
-   "fthg": null,
-   "ftag": null,
-   "ftr": null,
-   "status": "sonuc_bekleniyor",
-   "correct": null,
+   "fthg": 1.0,
+   "ftag": 1.0,
+   "ftr": "D",
+   "status": "bitti",
+   "correct": 0.0,
    "odds_pick": "A",
-   "odds_correct": null,
-   "o25_correct": null,
-   "kg_correct": null,
+   "odds_correct": 0.0,
+   "o25_correct": 0.0,
+   "kg_correct": 1.0,
    "mk_h": 0.1092,
    "mk_d": 0.1856,
    "mk_a": 0.7052,
@@ -31671,19 +31671,19 @@
  },
  "coupon_stats": {
   "dusuk": {
-   "n": 32,
-   "won": 19,
-   "net": -7.31
+   "n": 35,
+   "won": 22,
+   "net": -5.42
   },
   "orta": {
-   "n": 27,
+   "n": 29,
    "won": 8,
-   "net": -7.74
+   "net": -9.74
   },
   "riskli": {
-   "n": 28,
-   "won": 3,
-   "net": -3.87
+   "n": 29,
+   "won": 4,
+   "net": -0.89
   }
  },
  "coupon_stats_backfill": {
@@ -31708,7 +31708,7 @@
    "id": "dusuk-202612271140",
    "type": "dusuk",
    "created_at": "2026-12-27T11:40Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 1.7,
    "prob": 0.5517,
@@ -31722,7 +31722,7 @@
      "market": "CS",
      "prob": 0.8348,
      "odds": 1.18,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -31733,7 +31733,7 @@
      "market": "CS",
      "prob": 0.7386,
      "odds": 1.32,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -31744,7 +31744,7 @@
      "market": "CS",
      "prob": 0.8947,
      "odds": 1.09,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -31752,7 +31752,7 @@
    "id": "dusuk-202612261933",
    "type": "dusuk",
    "created_at": "2026-12-26T19:33Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 1.66,
    "prob": 0.5603,
@@ -31777,7 +31777,7 @@
      "market": "CS",
      "prob": 0.8251,
      "odds": 1.19,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -31788,7 +31788,7 @@
      "market": "CS",
      "prob": 0.8906,
      "odds": 1.09,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -31796,7 +31796,7 @@
    "id": "dusuk-202612261706",
    "type": "dusuk",
    "created_at": "2026-12-26T17:06Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 1.53,
    "prob": 0.6158,
@@ -31821,7 +31821,7 @@
      "market": "CS",
      "prob": 0.8237,
      "odds": 1.19,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -31832,7 +31832,7 @@
      "market": "CS",
      "prob": 0.8899,
      "odds": 1.09,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -34172,7 +34172,7 @@
    "id": "orta-202612271140",
    "type": "orta",
    "created_at": "2026-12-27T11:40Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 2.29,
    "prob": 0.4563,
@@ -34186,7 +34186,7 @@
      "market": "1X2",
      "prob": 0.6207,
      "odds": 1.65,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -34197,7 +34197,7 @@
      "market": "1X2",
      "prob": 0.7352,
      "odds": 1.39,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -34205,7 +34205,7 @@
    "id": "orta-202612261933",
    "type": "orta",
    "created_at": "2026-12-26T19:33Z",
-   "status": "bekliyor",
+   "status": "kaybetti",
    "backfill": false,
    "odds": 3.65,
    "prob": 0.2738,
@@ -34230,7 +34230,7 @@
      "market": "1X2",
      "prob": 0.6128,
      "odds": 1.65,
-     "result": "bekliyor"
+     "result": "kazandi"
     },
     {
      "league": "E0",
@@ -34241,7 +34241,7 @@
      "market": "1X2",
      "prob": 0.7303,
      "odds": 1.39,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -34285,7 +34285,7 @@
      "market": "1X2",
      "prob": 0.7293,
      "odds": 1.39,
-     "result": "bekliyor"
+     "result": "kaybetti"
     }
    ]
   },
@@ -35976,7 +35976,7 @@
    "id": "riskli-202612261933",
    "type": "riskli",
    "created_at": "2026-12-26T19:33Z",
-   "status": "bekliyor",
+   "status": "kazandi",
    "backfill": false,
    "odds": 3.98,
    "prob": 0.2449,
@@ -36001,7 +36001,7 @@
      "market": "1X2",
      "prob": 0.4723,
      "odds": 2.06,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
@@ -36056,7 +36056,7 @@
      "market": "1X2",
      "prob": 0.4759,
      "odds": 2.04,
-     "result": "bekliyor"
+     "result": "kazandi"
     }
    ]
   },
