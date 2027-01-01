@@ -9041,32 +9041,46 @@
  },
  "E0|2027-01-02|Arsenal|Ipswich": {
   "ai": {
-   "at": "2027-01-01T19:13Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
     "eksikler": [],
-    "ozet": "Ipswich Town'ın Arsenal maçı öncesi eksik oyuncularına dair güncel bir rapor bulunmamaktadır."
+    "ozet": "Ipswich takımında bu maç öncesi önemli bir eksik bulunmuyor."
    },
-   "hash": "0fea28094159",
+   "hash": "b3c7e4caa7ff",
    "home": {
     "eksikler": [],
-    "ozet": "Arsenal'in Ipswich maçı öncesinde güncel sakat veya cezalı oyuncu durumu resmi kaynaklara göre henüz netleşmemiştir."
+    "ozet": "Bukayo Saka sakatlığını atlattı ve Ipswich maçı kadrosunda yer alabilecek."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2027-01-01T22:40Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcEZHUEpfV1g5cExzSUNXamJPRmplUVhVYi1BYlBQTWNBcDZHRl93UmZYRUFERE90Z1JBd0tCQmducVBwZkY1Q082VlhTSHJneEtsLVJPS2xrMFRsSkcyckgxRjBJR0h1djhSZ3pTTmE0aDhXcmRkbi0weDNITm1rUmV1YUtYcXZabXZnWFM5MFkxREZjamdBanlESnMyUVZGMTFFVXE0TDc?oc=5",
+    "source": "now.arsenal",
+    "title": "Arsenal receive official injury boost ahead of Ipswich Town clash"
+   },
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUtyYUdlc2s2eHJQSUhpaGRTWXVXTDE0WnUwalJYN1dRcVhKaFpwdS1kTldVTXQ4dGRTUjFDb2xKak5pbG5fbGtKd1poaFAweXptY24wYjI5bjEzeVYzcXQ4bmR1VEk3R3RjU3JiZ3RNd2d2NVRrRU83b0dpTXlQQ1NvUTJHRHUzdlZYTlhxTDZLMFNjT3hTcUFKN3VTUQ?oc=5",
+    "source": "The Sun",
+    "title": "Saka could return for Arsenal vs Ipswich today after missing 15 games injured"
+   },
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJhd1dhd3pfRnVaX1lMTnZTQ1FobkkxVzZyZF9URXZxc0Z3VG9HWlFrM3RkVzhBZ2ZMZTRKUzQ0bko2dFk1azFsZi1NcUZMbEw5S1FsVzlIZ0Zhc0daVGJRVkkxLUFtVVIyS1NLUDd6aVlsUVJaZ3I5TExBbTVWX19FU1JZVXJaWGhUbkFDWVdSakNO?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Arteta hopeful Saka can return against Ipswich"
+   },
    {
     "at": "2027-01-01T19:48Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZE1YNlhiYlVWcFB6WEZyRlg0bFlCeTNzdWQzazAtanl4MmhVNGJWRE5BdThHLW44dk5faWU4WmNZcURmUTU1TjNBMmVqRkx4S29ibzg0c25wbmR0NkVsZGE1NUpfZXUwaUJTQ0E2WFJvdzB2VlBrSmwxa0ZzdkdPZHBUOUd4TGxEMEhvQ2s2VQ?oc=5",
     "source": "Pain in the Arsenal",
     "title": "Arsenal vs Ipswich Town: Preview, Prediction & Lineups"
-   },
-   {
-    "at": "2027-01-01T18:25Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0dmVVU5NTFTMG03RVpMaWZGVzEtRVRjUlNkVU5PQ0w1S2g2Z2U3VFBuenc3ZzNVS0JDeHRrRmpkdmFOcUJLVDhPR0JJYWxFVks3ZVlMaEtWQmViVWFsVHhYNTlaRXNkZGRiRkdNLS1JTE9qNHp2YU16YVczanZWYjNLaktLajloOEE2Y05UMDFOX3NGX2taNVJuWGlQLTlyTE5CSnRoZEdaN1Y2VDV5S3JtckpuaWdGT2hVNw?oc=5",
-    "source": "now.arsenal",
-    "title": "Arsenal predicted line-up v Ipswich Town as Mikel Arteta faces Declan Rice decision"
    },
    {
     "at": "2027-01-01T18:00Z",
@@ -9074,77 +9088,70 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGppejIza2s2X3F3M0poRE9xSV90cG1vTmxRdFZwSmEyLTQ5VHJFVEdYTDQzcEszS0V1RTdLZ1BFdjVja2NQYXZLcnlMQWp1SGNxTmJCMjNPdkVZSnpyd1hiM0FUa2UtLWxTakpVLVhSdmhvRndjZzBzUndFYzZYTHFJUWUwUWZhSDByaUZhZjUyNjRXZzhWa3d5RjNHT1JDUUt4bGNCeVMxblVldm9yTUlTM1g?oc=5",
     "source": "now.arsenal",
     "title": "Arsenal v Ipswich Town preview as Mikel Arteta targets an overdue clean sheet"
-   },
-   {
-    "at": "2027-01-01T17:20Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FV09va2JXWURTeExPNW5kOVJmQWZLeVpMZkUwYS0waUNNcEE2ekVTMnVzYXNkbS1jblk1ZktGV0w4N0piYjBFZWJZNkhiZ2dhZGcxLUNydmc4OFlUdTZiYmVn?oc=5",
-    "source": "www.compare.bet",
-    "title": "Arsenal vs Ipswich Town Betting Preview, Tips, Predictions & Odds"
-   },
-   {
-    "at": "2027-01-01T15:00Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWdyMFAxeXluV2F5aHA0T3VNOEhzZzRYbFgxM1c2a2NsUy1RYmlPTU9vQU9xcTVlb29LOUN6NzlsQThQNmxxaVpzdkNJdURHWkJFVnNVLThfQmd2QmZNV21zaUdhUmJtelVBeHdseXR3c1VnSWNPeDRkRERtdzZtc1NSbGRNMVpndURwbzNrazg4anpuX1Y2QjF2bFNodXdvWlpUUG1wWTFIclB4R2lkOWRuYXpLMndiUW1USE4yZTRHWU1WMWhtME0zUFZKWkRl?oc=5",
-    "source": "Sports Mole",
-    "title": "Team News: Arsenal vs. Ipswich injury, suspension list, predicted XIs"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
    {
-    "at": "2027-01-01T19:48Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZE1YNlhiYlVWcFB6WEZyRlg0bFlCeTNzdWQzazAtanl4MmhVNGJWRE5BdThHLW44dk5faWU4WmNZcURmUTU1TjNBMmVqRkx4S29ibzg0c25wbmR0NkVsZGE1NUpfZXUwaUJTQ0E2WFJvdzB2VlBrSmwxa0ZzdkdPZHBUOUd4TGxEMEhvQ2s2VQ?oc=5",
-    "source": "Pain in the Arsenal",
-    "title": "Arsenal vs Ipswich Town: Preview, Prediction & Lineups"
-   },
-   {
-    "at": "2027-01-01T18:51Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdjNRMldmcXZ2SFZyRE9ZQnZnN3k5VUVDVTlJak9lYmF4XzJlUnVqNUpUTmlEVXcyaFZZV2VXV3lSaFpFZU9oaGZQUUdjYTRuYnVvc0VXcm01d1pOVXY1d3c2MGtqcG5NVUtDSjZ1Uk9DX1EwLVNRRVVsNnBPMzB0Tm5ocjZkZFJYX3lMOWM5YjZZaHQ4Q3F4QloxQ0JYV3hMZndtUGlSUlplcWV6VXljMlE2QnR5R0RoX2luamxERTgyV2lQbXdQOFgxNkZSVjR4UGw3cFdXc1VUdUVabHh0REQ4TWVIZw?oc=5",
-    "source": "London Evening Standard",
-    "title": "Arsenal XI vs Ipswich: Confirmed team news and predicted lineup"
-   },
-   {
-    "at": "2027-01-01T18:47Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUE05Vk91Vmd5dXNJT3RaRnNBdy1PdkxVR2NSaE5FTHFrNG1sVzJ6UUhkaHR5ZHo3MURLcy00RF9qUm5BNVVUSnZkR1dzWmR4bFh1SU9ibVRQMnMtU1NHSlg3bHpHTjdMVkxwWDJ5dFBDd3h5N1k1dXFBWnZfUkVoNDI4bFhFME1vX21SMkpJaS04bTU3eVFrVUp5ay1rcGpnWGFPM1dzbzlKdTB2UnVXeFl6UzE?oc=5",
-    "source": "The Guardian",
-    "title": "Premier League team news: predicted lineups for the weekend action"
-   },
-   {
-    "at": "2027-01-01T17:20Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FV09va2JXWURTeExPNW5kOVJmQWZLeVpMZkUwYS0waUNNcEE2ekVTMnVzYXNkbS1jblk1ZktGV0w4N0piYjBFZWJZNkhiZ2dhZGcxLUNydmc4OFlUdTZiYmVn?oc=5",
-    "source": "www.compare.bet",
-    "title": "Arsenal vs Ipswich Town Betting Preview, Tips, Predictions & Odds"
-   },
-   {
-    "at": "2027-01-01T17:15Z",
+    "at": "2027-01-01T22:32Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSUFVNHBESGdHNlcxNTlnYms3UVZTV0prVnJFQU9zM0VTeEpEM2dUTlNqY25XVlV6eUZZNzUyY3k5aTBncjl4TGE1eTNZdFlwc3NpQTBObUdIVXppRTRqLWpPSWhETTcxaEttRVpWeEJ2dw?oc=5",
-    "source": "Arsenal Fever",
-    "title": "Arsenal Team News against Ipswich: Saka injury latest"
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc21YN2FwSUJfM2k4UC1qR0RWVkdYNFRxS1JqUXRCSUJjZ25BTkdyU25yQ1BDSm12UXltQzZ1MGpVUHdpcVo5NTI5OXo2UzFyY0JsYUFGZ3ZNOS1MNnVscVNLRDdfSi1EcFQ2TjY5ZVFwU0F2X2VhX3c2bVVXXzQ5YmhINFJRaGo4dU5Gag?oc=5",
+    "source": "Football London",
+    "title": "Arsenal handed huge Bukayo Saka injury boost as Mikel Arteta provides dream update"
+   },
+   {
+    "at": "2027-01-01T22:31Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaTB4c29aT2FOTUdTeXMxNVZUMmQ2c3BJV19nYkJBUDF4dUhObXV3S010YmRsaWxaLTQ0TWM0MXZOa2lUNlRrc1V3WE15Y0JQOHVPOUZYZmVEdF8xMmd1d0wxMGdkNk1kZERJajU5X2FXSFFIUE5zY1RSbWpnVjZhbmF1WUpuaGwzUmlTeS10c2NubVdJZjE4Mm1GQzNnbHppRXpIOVJjOUttVG04bnI2T2NWRUNzbklyTm83U2c5U09URFhFeWpoZHNXaVBYNXRmU3ZyLThwTzl1RDJ1VWlOSTMxQ3RhSWp6WHVoTWdlVTlxUUc2VHc?oc=5",
+    "source": "Sky Sports",
+    "title": "Bukayo Saka: Arsenal boss Mikel Arteta reveals England forward could return from injury against Ipswich on Saturday"
+   },
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUtyYUdlc2s2eHJQSUhpaGRTWXVXTDE0WnUwalJYN1dRcVhKaFpwdS1kTldVTXQ4dGRTUjFDb2xKak5pbG5fbGtKd1poaFAweXptY24wYjI5bjEzeVYzcXQ4bmR1VEk3R3RjU3JiZ3RNd2d2NVRrRU83b0dpTXlQQ1NvUTJHRHUzdlZYTlhxTDZLMFNjT3hTcUFKN3VTUQ?oc=5",
+    "source": "The Sun",
+    "title": "Saka could return for Arsenal vs Ipswich today after missing 15 games injured"
+   },
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3IwLTZueXNLTmtYcU9mUzVRWUhFSnYtRHBlRExIVl9KWUlaWlFuamVaSi1ScE1BcmZzMzRYNGh2Qlp2YlFBcGFqNnNYNDVVUElhRy1xLTVWQTJIaVJqYU1IQzkwUEp4LTRHdlR4N0RRaVR3RGMwYUg2MndDa3JOWWh6NEJpa3Q3TXg5dE5mWWZ3R0dDa3dv?oc=5",
+    "source": "London Evening Standard",
+    "title": "Arsenal set for huge boost with Saka in line to return against Ipswich"
+   },
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nUmVHTHZPRTdzMzA0Z2VXNW5fWjBfSElpZTh5aTY5MGNLM3BNb3JpT0NFLUJiVDlVYW1KdUVHNmdCQlhPd0VUVjNFUFI2QkFINHNEeWlTUFp4bmFpLUdtOWFZRE96dEVMLUZ0ajIxOA?oc=5",
+    "source": "Dave.Sport",
+    "title": "Arsenal vs Ipswich predicted XIs – big chance for 17-year-old?"
    }
   ],
   "kickoff": "2027-01-02T15:00Z"
  },
  "E0|2027-01-02|Bournemouth|Aston Villa": {
   "ai": {
-   "at": "2027-01-01T21:46Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
     "eksikler": [],
-    "ozet": "Aston Villa cephesinde de bu karşılaşma öncesinde resmi olarak açıklanan önemli bir eksik yer almıyor."
+    "ozet": "Aston Villa takımında bu maç öncesi resmi olarak açıklanan önemli bir eksik bulunmamaktadır."
    },
-   "hash": "63b02d5ba31d",
+   "hash": "ffd69a14ab83",
    "home": {
     "eksikler": [],
-    "ozet": "Bournemouth takımında maça saatler kala bildirilen güncel bir sakat veya cezalı oyuncu bulunmuyor."
+    "ozet": "Bournemouth takımında maça saatler kala güncel sakat veya cezalı oyuncu raporu bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2027-01-01T22:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMzFKYm1NMS14UDNfWUlxZ19vZ2JIMUJmVVJrZnAxWHVOaVZaRjRHZDlRRUF0VnlJZXppUXh1T3FER1lYRFkta1QxN0sxRHVCb2xaWUhROWNZbjZCR0hndjhFV2l0a1RteEVNcGt1azgtckktaEhJVC1FZWkzYnRUWEFXcjg4bHctVlRZTlVKUlZJVFBWbnF5WnJ6UGJtcFB3OFVBdzQtTk5QbF96NG0tV3cybEJKSlZNRTF5aENxazA3aXJ5bElhb0RDaWotSUh1LTl5a2V0bXlLVmxvZXM2a0V5YVUtOEVYSURuVUNWSFg1aDh2VGYw?oc=5",
+    "source": "Aston Villa Review",
+    "title": "Aston Villa team news, predicted line-up, TV details and match preview for Premier League visit to Bournemouth"
+   },
    {
     "at": "2027-01-01T21:30Z",
     "eksik": false,
@@ -9172,17 +9179,24 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLUW9DUERDWFRsb3NVdlVrSHFTSHF5RGxMd1hEbDRHUVFDbjR5TjJjRVJHd2dSTTZxOUFRclNoNkc4bU5kVERady1sWWhZRjNiN0hqSDhvVDQtbC1pcTlQTXh1aGoyYWd4ejhlUVJucw?oc=5",
     "source": "Dave.Sport",
     "title": "Aston Villa News Today: Garnacho Set for Early Exit"
-   },
-   {
-    "at": "2027-01-01T17:20Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbUxEbVV3Q3p1TUkxeS1RVFItcmk5TzZaZnJDbjM0RGppOFdGTExuN1ZxblBBUTN4S1JuanRXV1ZpNGJaeDMwbE1UdDl2WE1PcXZLWldfRFM3Y0VLbkdnbGR2WGNKUQ?oc=5",
-    "source": "Compare.bet",
-    "title": "AFC Bournemouth vs Aston Villa Betting Preview, Tips, Predictions & Odds"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
+   {
+    "at": "2027-01-01T22:51Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMzFKYm1NMS14UDNfWUlxZ19vZ2JIMUJmVVJrZnAxWHVOaVZaRjRHZDlRRUF0VnlJZXppUXh1T3FER1lYRFkta1QxN0sxRHVCb2xaWUhROWNZbjZCR0hndjhFV2l0a1RteEVNcGt1azgtckktaEhJVC1FZWkzYnRUWEFXcjg4bHctVlRZTlVKUlZJVFBWbnF5WnJ6UGJtcFB3OFVBdzQtTk5QbF96NG0tV3cybEJKSlZNRTF5aENxazA3aXJ5bElhb0RDaWotSUh1LTl5a2V0bXlLVmxvZXM2a0V5YVUtOEVYSURuVUNWSFg1aDh2VGYw?oc=5",
+    "source": "Aston Villa Review",
+    "title": "Aston Villa team news, predicted line-up, TV details and match preview for Premier League visit to Bournemouth"
+   },
+   {
+    "at": "2027-01-01T22:41Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM25jYzdHYkwzdTloN2dESmtFUTJ2SVlYazA5VnlEZVI1U2pqOUt1QjFkY2VvUWlRXzlGVmJ5NENNaWl2bzBkWjhwdFRlZWtzOWhyNTFqWTVZSXdTQTJKYVVFOUhkWHdFc2pJNUhmVVRMZ3hfRXFyZmNrbldCY0NCM19QcXBCT2Y4cnZqdGtJVXRWV0hlU1lySjd2aTJnQWl6dDZKSlBucWRDSW9zR0tNS1ZYb2k2Mkxo?oc=5",
+    "source": "Dailysports",
+    "title": "Bournemouth vs Aston Villa prediction and betting tips 02 January 2027"
+   },
    {
     "at": "2027-01-01T21:30Z",
     "eksik": false,
@@ -9203,35 +9217,21 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVVIweTZtVlA0UzE5bThlNVJyaHZZMWxwVjJSSy1BWnRaNkp3em96aTNDdjdYREQ1ZThTWFRJM0JOTloxVkVld1REczNxdk5UNExuSjc2bGFram5EdTQwMkxnR2laMEZYXzVLS1pSUDdwS2M2STB0ZlVDVmhPVlE2bkZiTGM1WktYNU5JNi12dDBLVnk4QUJfQWNfVnlneVl2X2lN?oc=5",
     "source": "Tu Futbolero",
     "title": "Bournemouth-Aston Villa, Saturday: Villa won 3 of their last five"
-   },
-   {
-    "at": "2027-01-01T19:16Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1NTOXZlNnkzZzYwdnhQSU1KbXROQU4xekoyUU9RVjJkeDRZaGxvRmg4WHFXTjhRZGl4TE4zTUladWxHa3o4VTk1T3RYMGdxZURwcU05ekJGcjQ0ZXBvSFQ1ODdaRFlMenlYeFdfNDNwLUVuOHQ2ZTM2ekhYR1lSU0doakp5dzNUbmJDdHlucVYxS1loT0RTTTZSQ1Q5Yy1kcHlHd042MFY5eGUxTUp2VzlSZ2N3Z1UyWEF0VW1rNFU2OGhOcDNoSG5PRDYtVlVmWWxv?oc=5",
-    "source": "TheHardTackle.com",
-    "title": "Bournemouth vs Aston Villa Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats"
-   },
-   {
-    "at": "2027-01-01T17:20Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FbUxEbVV3Q3p1TUkxeS1RVFItcmk5TzZaZnJDbjM0RGppOFdGTExuN1ZxblBBUTN4S1JuanRXV1ZpNGJaeDMwbE1UdDl2WE1PcXZLWldfRFM3Y0VLbkdnbGR2WGNKUQ?oc=5",
-    "source": "Compare.bet",
-    "title": "AFC Bournemouth vs Aston Villa Betting Preview, Tips, Predictions & Odds"
    }
   ],
   "kickoff": "2027-01-02T17:30Z"
  },
  "E0|2027-01-02|Brentford|Crystal Palace": {
   "ai": {
-   "at": "2027-01-01T21:46Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
     "eksikler": [],
-    "ozet": "Crystal Palace cephesinde de bu karşılaşma öncesi bildirilen önemli bir sakat veya cezalı oyuncu yer almamaktadır."
+    "ozet": "Maç tarihinden ötürü güncel sakatlık ve eksik raporu bulunmamaktadır."
    },
-   "hash": "9487201832a8",
+   "hash": "803e38584469",
    "home": {
     "eksikler": [],
-    "ozet": "Maç öncesinde Brentford takımında sakat veya cezalı oyuncularla ilgili güncel resmi bir eksik listesi bulunmamaktadır."
+    "ozet": "Maç tarihinden ötürü güncel sakatlık ve eksik raporu bulunmamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
@@ -9244,7 +9244,14 @@
     "title": "Brentford v Crystal Palace - Match Preview, Kick-off time & More"
    },
    {
-    "at": "2027-01-01T19:14Z",
+    "at": "2027-01-01T20:10Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zZ2JVZ0poQWUtSk80VnBLdkhFQ3Q2SENydGp1Q0ZHelRQQkt4OXJvM1FZc3kyVTFmR0V5dG85OHBRbHQ5RkZzdGIxaUF0RHFLUzRId0F1YTlsOTV4U2lGSldQNXhDZnZIWjl1bGlyMngxRDBOWVl0Qg?oc=5",
+    "source": "Transfermarkt",
+    "title": "Brentford FC - Crystal Palace, 02/01/2027 - Premier League - Match sheet"
+   },
+   {
+    "at": "2027-01-01T18:36Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUMxbDAzeEs5MGFWTDZnZmNJWmFhRURFaHJGQ2ttM1FxT3pMWDdlVW1MdzJGTEZqM0d5MzFDRnc1cVBLa2Q2ejNKY291b3poM3o5Ul9pR1RmZXRIcllYYU8zRGtnb3hJbHJtR3dOWXlIQVZHb05mcllfcEtPaGtyN0M3bXByM3JiRFktRUhFMGxadmUxMldCa1VfY0Y4dThnbUhvUkg4Z0x0V29ybmRQMWtzVnhBdGdxWV9UOG9YdXktYnNndXF2N1U5TFhOdVIxVFR0Mg?oc=5",
     "source": "TheHardTackle.com",
@@ -9263,16 +9270,9 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVE1WnB5Yy1NSEFOc3NRTXlwQkh3MDNFM3Z1RGdXWE5ic0pPU2MwaXdBUk9IUmx5ZDkwTTNSbDBiaDlwaEJscFlidnhVTy0xS2dRX19kYmNlNm80UkxDeW52bWFPOEZRZmRJbmxqMHFCYzFYOXhINTI5QU45OVVxX2ktSGlFbkdTVllaRUk1a1ZTenVQaXNKajdGVQ?oc=5",
     "source": "Tu Futbolero",
     "title": "Brentford-Crystal Palace, Saturday: Brentford with six absentees"
-   },
-   {
-    "at": "2027-01-01T17:20Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wT3RHdGtLbFFpVVNqdENPRnh2OHBPWUROZmxNZm5pZXRlRUlSdFJMYWFnUFp6a3d4M0ZKOGFaUDVKTVdUUVRuc0N1cEdrM1lDcDJxVVdnR3pJYklNVk1QUVd2TVlHcDg?oc=5",
-    "source": "www.compare.bet",
-    "title": "Brentford vs Crystal Palace Betting Preview, Tips, Predictions & Odds"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
    {
     "at": "2027-01-01T21:19Z",
@@ -9289,7 +9289,7 @@
     "title": "FPL Injuries & Suspensions – Premier League Team News & Return Dates"
    },
    {
-    "at": "2027-01-01T19:14Z",
+    "at": "2027-01-01T18:36Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUMxbDAzeEs5MGFWTDZnZmNJWmFhRURFaHJGQ2ttM1FxT3pMWDdlVW1MdzJGTEZqM0d5MzFDRnc1cVBLa2Q2ejNKY291b3poM3o5Ul9pR1RmZXRIcllYYU8zRGtnb3hJbHJtR3dOWXlIQVZHb05mcllfcEtPaGtyN0M3bXByM3JiRFktRUhFMGxadmUxMldCa1VfY0Y4dThnbUhvUkg4Z0x0V29ybmRQMWtzVnhBdGdxWV9UOG9YdXktYnNndXF2N1U5TFhOdVIxVFR0Mg?oc=5",
     "source": "TheHardTackle.com",
@@ -9334,6 +9334,20 @@
   },
   "away": [
    {
+    "at": "2027-01-01T23:13Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUy1EdUJoVHpxVnNXUTRPZEM0dUpLX245YnpISDZrY3JuV1JfRlBOZHhWcW1uODdISExuZTBnaktKZWd0Y1RyRTdsREE3S3B2dzVEUXpxa0UwcUluUVh5SnVORWYxX2h6TnAtWmdHY0VxRDVpeUhrYkd3U1VMVWpVcnF5dHdYV2dZSVlVRjhoSjlXSWdVazlVVUNIakhxd3lVZm5IaXFpdF8tS1BOS01PaUsyV1k2YmVs?oc=5",
+    "source": "KarloBag.eu",
+    "title": "Manchester United vs Brighton: injury news and team updates"
+   },
+   {
+    "at": "2027-01-01T21:17Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TWnZkdXAwOHVyNmdOZWtsdVlzQ0xUeHdQeFI4azI4SnRxbC1VemxscGpOWnVaYVhNTndZV3pXR29OcHFqMTZxMWdla3dCOEU?oc=5",
+    "source": "懂球帝",
+    "title": "Man United hit by six absences as Sesko, Mount and suspended Santos miss Brighton clash"
+   },
+   {
     "at": "2027-01-01T20:54Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT2VpdG9yLTF3enpBdjAtcHlfWHRrSU9ETDhfNWVNZDZUZmhsRktRd0RXWTRJbk0tdENTa2JzWFBvSDBaRjcyYU9RYVNPTmhHX19OZHJaVDN3Y3p2NVNRWVNuZWtqZllsOC1SOUJSMFNfQmF1ZVV2MlJiaHpwUlhRNU1yckRxampNbWljR3hyUEVNR3hwTF9ibw?oc=5",
@@ -9341,36 +9355,29 @@
     "title": "Manchester United transfer business underway as ‘approach made’ for star"
    },
    {
+    "at": "2027-01-01T20:42Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWV0MEdSa3RzcnB1ZVFWc2RWbExGT09ZNURXeE9wN3RUc1NKRldIQXp3NlM4UkVDei1QOEhqR2tfc2hPOHpVSkk0SzBkWERiM0hyRTdIWUVXUG9tdG9rR3p6WGUybkpXeml2OVNHdDdfMkhoMHJoYUFFYWQ0TFhRbXplZGs4TFZv?oc=5",
+    "source": "Yahoo",
+    "title": "Manchester United star ‘in transfer U-turn’ amid Mauricio Pochettino demand"
+   },
+   {
     "at": "2027-01-01T20:36Z",
     "eksik": true,
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVZEb01RTHZmdTl2U1hHUFBadnVGZW9jUVRQNVhWVWpmNTFrQnFkZXNxeENvMGVWSWFJZkVGUGI4UFc3Q0xUWjlEdlB0bmtZNmhRRnBRQzlvOHpQN0JsZ2NkcDBUUXd5SFA0MmQ3OGJ2WjZLYVhfOUVjVC12YkVWUlB0alBNc002NHJ1R0VLMXJueGtaMzZtaUxtM3piQkNfTy1yY21IZ1NUaHRVNWtvTEc3RndmUXhzd3lzTWU3WXd3SHBVRU11OHJKUkRvR2QtaXFid3Nn?oc=5",
     "source": "Sports Mole",
     "title": "Team News: Brighton & Hove Albion vs. Man United injury, suspension list, predicted XIs"
-   },
-   {
-    "at": "2027-01-01T20:22Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEg4ZW9RVUlrSVVJU1lfazNIb0pBWVh1c2IySTQ3bTg3Ry1sR1Q4bHQxTE03ckUySWNqLThsME9kY1dCbU1ycUZmRGFZcEhoYzE3SWFlSmljWnhmWE52Qzd4ZmM1OGdhbGRCZ25DT2tONDFZbmJfNEpWd2dCR0tYTlV6MC16TTN0MWR4VS1aZjV6MEFvZ1MxY2t6SV9uZlJjRnJtWVBjdjFXaldqTW1lRTZ2bnoxbnZQZmk5OA?oc=5",
-    "source": "TNT Sports",
-    "title": "Brighton vs Manchester United: Prediction, Tips and Odds | Premier League"
-   },
-   {
-    "at": "2027-01-01T19:36Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGZIS2xwcHU4SGJWMjU0SzZINjJ1R0Jmb083QVlqNDRueWVXWWl6cVNROVJmUC1UcWlqMkFmTTJBQmZsNmlBMDU3UXRwTU01U01vbnc3SmhaTFlSQzVJa3QwN2F2NzdKbkl4Yld0a29LUlJLUmZPRzc3TU1Qc016WXRUc1FidFlkRUJSbFhzdThteGN5S19rUFlGMXRKR0l5Wk1KMFZMQXEyVktENFHSAbMBQVVfeXFMTWt3ZS1KQ2RIdURmMU1famlUcjVKYlZ4a29MNUktZTVOTFByeGFsRlViZG84b0VCRmRNcUJRWkI2ZlhFU1JHdkhGVWpIdnllMG05UHhhNVhVM0FXLXh4WHJqWHA4UWRkUXhDM2xzMzhIMVJYcTI2UFJwaVQ0Yi0tZzFYRmRDLVBicjZRbWN4SVE3dGNadmtxaWtjOU5oZGlQSE5rSVRjYmlSM2lZSUJHUmtGekU?oc=5",
-    "source": "Manchester Evening News",
-    "title": "Man United confirm first January transfer decision as statement released"
-   },
-   {
-    "at": "2027-01-01T19:03Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jSVJESDJHUEMwejhoWndWZGh3NXBMN2d2XzBXb1ljWk1ONzNkZkI0YmVORDNnMHZIOTM0Sk14RXpKdmQwQ18xMTRscEd5d1U?oc=5",
-    "source": "懂球帝",
-    "title": "Man United face 7 top-nine foes in a row after 2-0 wins; Andrey Santos out for Brighton"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
+   {
+    "at": "2027-01-01T23:13Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUy1EdUJoVHpxVnNXUTRPZEM0dUpLX245YnpISDZrY3JuV1JfRlBOZHhWcW1uODdISExuZTBnaktKZWd0Y1RyRTdsREE3S3B2dzVEUXpxa0UwcUluUVh5SnVORWYxX2h6TnAtWmdHY0VxRDVpeUhrYkd3U1VMVWpVcnF5dHdYV2dZSVlVRjhoSjlXSWdVazlVVUNIakhxd3lVZm5IaXFpdF8tS1BOS01PaUsyV1k2YmVs?oc=5",
+    "source": "KarloBag.eu",
+    "title": "Manchester United vs Brighton: injury news and team updates"
+   },
    {
     "at": "2027-01-01T21:31Z",
     "eksik": false,
@@ -9379,6 +9386,13 @@
     "title": "Brighton vs Man United Opposition View: Pochettino’s Revival Tested"
    },
    {
+    "at": "2027-01-01T21:17Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TWnZkdXAwOHVyNmdOZWtsdVlzQ0xUeHdQeFI4azI4SnRxbC1VemxscGpOWnVaYVhNTndZV3pXR29OcHFqMTZxMWdla3dCOEU?oc=5",
+    "source": "懂球帝",
+    "title": "Man United hit by six absences as Sesko, Mount and suspended Santos miss Brighton clash"
+   },
+   {
     "at": "2027-01-01T20:36Z",
     "eksik": true,
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVZEb01RTHZmdTl2U1hHUFBadnVGZW9jUVRQNVhWVWpmNTFrQnFkZXNxeENvMGVWSWFJZkVGUGI4UFc3Q0xUWjlEdlB0bmtZNmhRRnBRQzlvOHpQN0JsZ2NkcDBUUXd5SFA0MmQ3OGJ2WjZLYVhfOUVjVC12YkVWUlB0alBNc002NHJ1R0VLMXJueGtaMzZtaUxtM3piQkNfTy1yY21IZ1NUaHRVNWtvTEc3RndmUXhzd3lzTWU3WXd3SHBVRU11OHJKUkRvR2QtaXFid3Nn?oc=5",
@@ -9391,39 +9405,32 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEg4ZW9RVUlrSVVJU1lfazNIb0pBWVh1c2IySTQ3bTg3Ry1sR1Q4bHQxTE03ckUySWNqLThsME9kY1dCbU1ycUZmRGFZcEhoYzE3SWFlSmljWnhmWE52Qzd4ZmM1OGdhbGRCZ25DT2tONDFZbmJfNEpWd2dCR0tYTlV6MC16TTN0MWR4VS1aZjV6MEFvZ1MxY2t6SV9uZlJjRnJtWVBjdjFXaldqTW1lRTZ2bnoxbnZQZmk5OA?oc=5",
     "source": "TNT Sports",
     "title": "Brighton vs Manchester United: Prediction, Tips and Odds | Premier League"
-   },
-   {
-    "at": "2027-01-01T20:01Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnJud0VhMEpnR3IzZVdjVnJJUHRFczN1MGx3MTFQWkp5dlRLV25XQkxRVnMxRGpLaDNvbm1YRXdwVXFLanlJNzdaREJocF82UE9IcjNOSnk4bWpmdDUwR2VfTVF0S0lQa1FRWWFrRkZmdXpYUGhpRFc5NHJUaERiNWlZdWFkdHlJYlhQekNUR050eVB6UUNLUUdn?oc=5",
-    "source": "Football-Talk",
-    "title": "Brighton vs Man Utd: Preview, team news, H2H & score prediction"
-   },
-   {
-    "at": "2027-01-01T19:03Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jSVJESDJHUEMwejhoWndWZGh3NXBMN2d2XzBXb1ljWk1ONzNkZkI0YmVORDNnMHZIOTM0Sk14RXpKdmQwQ18xMTRscEd5d1U?oc=5",
-    "source": "懂球帝",
-    "title": "Man United face 7 top-nine foes in a row after 2-0 wins; Andrey Santos out for Brighton"
    }
   ],
   "kickoff": "2027-01-02T12:30Z"
  },
  "E0|2027-01-02|Liverpool|Coventry": {
   "ai": {
-   "at": "2027-01-01T21:46Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
     "eksikler": [],
-    "ozet": "Coventry City'nin bu karşılaşma öncesinde resmi olarak bildirilen önemli bir eksik oyuncusu bulunmuyor."
+    "ozet": ""
    },
-   "hash": "6f62e7274fb3",
+   "hash": "aaf289659cc8",
    "home": {
     "eksikler": [],
-    "ozet": "Liverpool'un Coventry maçı öncesinde güncel sakatlık veya ceza durumu raporu bulunmamaktadır."
+    "ozet": ""
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdzNqbWE4bmJQN0FqSlo5U1ZNZFlTTnljTWQ3U0lTY0J2WWw2ZWhvcWluU0lvWE5RanNMM2RGcTZCSG5tZGtCRFI4enVqZVhSX3Vya1pKSkdJeHZqSmV5M0RPUHpDVGQ3ZWc?oc=5",
+    "source": "Dave.Sport",
+    "title": "Liverpool vs Coventry injury news – 3 Reds ruled out"
+   },
    {
     "at": "2027-01-01T21:02Z",
     "eksik": false,
@@ -9451,17 +9458,24 @@
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SaUx1dUJ6andrN3Q5LU1tZEVZX01rUlEtd2l3WlFRV1lTQmdwcVY3aFdtQ2ZvUHNwMVVlcktsdmJLbGF0RVB6S0tobTR4OWtUazVjUmg3NjIyRjhMUGJaMGtwZko1Zw?oc=5",
     "source": "www.compare.bet",
     "title": "Liverpool vs Coventry City Betting Preview, Tips, Predictions & Odds"
-   },
-   {
-    "at": "2027-01-01T17:19Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2pyaFJjb1Yzb1Frb3k4cFptZS1MUWlHY1lvRi04cUZCSlNUQmtYdDhBY21FQWp5U3NDalJJU1haaExhRzJVNHJoNmxlVEFwNTRxdUJWTlZEdy1ESFlHOGl4SWxqMU1FMElWTEpMdWg1NnNjdWJ6M01EMGhHa25sN3RCN1l4M3U1cDFMVklpa1ZDNUJ3YTFUOUk2MWxkRmFqOGRIWGNRTVF3d9IBrwFBVV95cUxNdzEwSEFKZVhRTTNOOFdYNVhZT05MMWNWZm5nSGp6UGxCLW9rU3FlLThFbEUzVWJIMmNTWUh1ZTBBRHFUUnJmdHdJbExmaE9tN1pyeWROUXd6Z0c0TlVhdXRpM1JVYkRlZnNsUklHNUJ3UjJmZGRXVzVKS2wzUDBDMmJwS2tKSjBnZnEwejNkWktpZmF3MlBvOUpPTV9ETHNwTmZEQm1IMmdUY2M5RVQ4?oc=5",
-    "source": "Liverpool Echo",
-    "title": "Five players guaranteed to miss Liverpool vs Coventry and new doubt after illness ravages squad"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
+   {
+    "at": "2027-01-01T22:52Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1RPRjRYLVd2eDZpTlZIc2c4M18tQUx3aTNKSXdDS3B2QUtwbmpIVGVJUndRaWExYW5sZmpUdzBuaFJONDBxMHVpOTJLSEFfRHlyOFE2RUlEa1dVMkpSQ3dYcXJBSDhXb1d6V0dib2Vxa3hSRzJYOHhWQTdvbnZOWVZLZHYydkdWcVdsZnY1dG1pZFM2UDlDZWlidlV6VFpV0gGmAUFVX3lxTFB2ckllR1c2ZmVvWlpjSm1KVGlyd04yOXhBLXc1WnVXRGtKRjhMc2JCbWFRRGIxQmx4S24wLVpDMVkzWnBuZnhucG1DOFNodFdKalE1VzJDbG5sNmViR3BSRlM0Mi1lanVOWTRBRnhDMzNUUkRKOERwMzBsQk1zRWZZVDlZZUNkTHBwaUR3c0dUNWZnRDZWU1hrUEhQRUlpSG5YQmZCOGc?oc=5",
+    "source": "Liverpool.com",
+    "title": "Ex-Liverpool star says Alexander Isak must learn from Darwin Nunez amid goal drought"
+   },
+   {
+    "at": "2027-01-01T22:30Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdzNqbWE4bmJQN0FqSlo5U1ZNZFlTTnljTWQ3U0lTY0J2WWw2ZWhvcWluU0lvWE5RanNMM2RGcTZCSG5tZGtCRFI4enVqZVhSX3Vya1pKSkdJeHZqSmV5M0RPUHpDVGQ3ZWc?oc=5",
+    "source": "Dave.Sport",
+    "title": "Liverpool vs Coventry injury news – 3 Reds ruled out"
+   },
    {
     "at": "2027-01-01T21:38Z",
     "eksik": false,
@@ -9472,30 +9486,16 @@
    {
     "at": "2027-01-01T21:02Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGxudnd2M3VJcVhkbThlZmstV2owanpoVkNrZ3pIcXlMLWNkZnFMZ3JTemZXRG5vWkdiMm1sUHJfaTA0ZEt2eFEtUzRIY2NKQUg3Rkd6ZnpnMWhmWk5OSmJfc1FsdXJ4d0x4QVRYdTRfcGxFNWwwM0tDVTc2WjZoZzhBZGFndm00QzIyS21oXzlGeENt?oc=5",
-    "source": "Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWng4X3ZQTmZxSkhlcXVyUE1hU2ZaUTVqYkdvTS12YWZ1M0FzQXZMQnMxLS1FUVJUNnh0aElQQVotZ1FISTZVeXRWVUVka2ZNZmE5LS1lcnpXS0RXZy13NW1sVG9WNGRQNF9zcHhvd2Y0blRPRVhqSWVBV0lRZldhNTJGM2llRWZmRGMydFFTTGJnemlRM250bDZiQ2dhTmR4bmtoM0g3ajJRRlh1YVd4enpGRHFEQ2o0TS1NZXYzWlZpb05nb3hNMmFUUWpSYTA3NXg3ZFZ3?oc=5",
+    "source": "The Liverpool Offside",
     "title": "Liverpool vs. Coventry City: Premier League 2026-27 Preview & Team News"
    },
    {
-    "at": "2027-01-01T19:50Z",
+    "at": "2027-01-01T19:45Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43eXNwVmpFZVR3Q3JZZFVJc29ObTNuOE9weDA2OUNPSlQybUVQeGZ4MlAzeE5JTU1mYWhYX0gyVGJfMnBFTFJYa2Q2N2NfSUh6S0pRY2JwNUZaM0w5TWx0M1NJUjhqMXdDRW5XaTBRZUpCYzhTeElydHB3?oc=5",
-    "source": "Yahoo",
-    "title": "DJ Moore ruled out for Week 17 game"
-   },
-   {
-    "at": "2027-01-01T18:37Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkZ1lLLUNVTVptamhvU3QtR0xrNDkyMnl6ZGpGc1hzS0hDcjdlQTN6akpwM052MmluZDVzV2otOXBDZEtxU3BBMUpJV3ZsT3hQLU14SmpHa2FaOXhsMTByOTdEcmpKbGdQX2FpUFVrcWxWNHVBRUxUVGlaQzVJUmM?oc=5",
-    "source": "Yahoo",
-    "title": "Bijan Robinson not on Week 17 injury report"
-   },
-   {
-    "at": "2027-01-01T18:00Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTnVpR3Q2Wjhxb1JpcnNpYTZMamEyUDdPOTFxVGlPQ0c2Vk1XUUo2VTAxSjZSZU15MS1SVG0yTk45ZjFadDJXdGgwdEJLVTllcXEyUGVjaXk1OUF1Nlc1UjFWQmhEYnJsWG9wTFhyckxrYktlbTlucE5YR20zeVlYV0t0STAyeFk?oc=5",
-    "source": "Sports Illustrated",
-    "title": "New Virgil van Dijk ‘Injury Return Date’ Set at Crucial Time for Liverpool"
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVRVM1JTVUNJeERyRjZrNld4dS1Icy1GWXFXUDJmOVVQYS0wSlVtbkxZbFMtZUJBZVFoN3Z0X2Y3NzlMZjVKZGNLcUxaZVFjTzFDMzJIUWk3T3FvVmFNOE91RTlmbURwY0tTWnFiQnZHRktWNFJXSE0tNlRjMzc1VFd6bE5pTGlnY2FFXy1Zc3pKdktkd1pLMFRMQmJaTHNi?oc=5",
+    "source": "London Evening Standard",
+    "title": "Liverpool get major Barcola injury boost as Van Dijk drops return hint"
    }
   ],
   "kickoff": "2027-01-02T15:00Z"
@@ -9526,7 +9526,7 @@
     "at": "2027-01-01T17:20Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CT3gwbk1VWVpsR09lbkh0dUR1c2lRRHhwc1I2eFdBc3I2MVMwVmVyTVluUXN2VGY0Wkp5Tkk3ZzlpYWowMTRCUVc1X0dBOHh1RVBCZFhDTmFGRXlfeFFTcncyWlNvYm8?oc=5",
-    "source": "www.compare.bet",
+    "source": "Compare.bet",
     "title": "Nottingham Forest vs Fulham Betting Preview, Tips, Predictions & Odds"
    },
    {
@@ -9551,7 +9551,7 @@
     "title": "Team News: Liverpool vs. Coventry City injury, suspension list, predicted XIs"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
    {
     "at": "2027-01-01T19:14Z",
@@ -9571,7 +9571,7 @@
     "at": "2027-01-01T17:20Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CT3gwbk1VWVpsR09lbkh0dUR1c2lRRHhwc1I2eFdBc3I2MVMwVmVyTVluUXN2VGY0Wkp5Tkk3ZzlpYWowMTRCUVc1X0dBOHh1RVBCZFhDTmFGRXlfeFFTcncyWlNvYm8?oc=5",
-    "source": "www.compare.bet",
+    "source": "Compare.bet",
     "title": "Nottingham Forest vs Fulham Betting Preview, Tips, Predictions & Odds"
    },
    {
@@ -9593,34 +9593,35 @@
  },
  "E0|2027-01-02|Sunderland|Hull": {
   "ai": {
-   "at": "2027-01-01T21:46Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
     "eksikler": [],
-    "ozet": "Hull City cephesinde maç öncesi öne çıkan güncel bir eksik oyuncu raporu bulunmuyor."
+    "ozet": "Hull City cephesinde de maçı kaçıracağı kesinleşen önemli bir eksik rapor edilmedi."
    },
-   "hash": "213fe01b6c43",
+   "hash": "ff28d6886291",
    "home": {
-    "eksikler": [
-     {
-      "neden": "belirsiz",
-      "onem": "ilk11",
-      "oyuncu": "Chris Rigg"
-     }
-    ],
-    "ozet": "Sunderland'de Chris Rigg'in son üç maç kaçırdıktan sonra Hull City karşısında sahalara dönmesi bekleniyor, ancak maç öncesi takımda önemli eksikler bulunuyor."
+    "eksikler": [],
+    "ozet": "Sunderland takımında maça saatler kala doğrulanmış önemli bir eksik bulunmuyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2027-01-01T19:23Z",
+    "at": "2027-01-01T22:36Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcF9MVUFjWExxY3pxc0NtMV9Fa3FYYnNlRlVKak5rVVJmUENRWUE1MENwek1OZS00UWpLLTZwcjYyM29SS2J3RWs2eHhTUHhxZzFvM2FrRUJFQzFpWWctS1hOREJWTW4xd082enR4VkJpTVlSYnJ0bG1ZOE9LVmZPaGVyVm5SZXR1emdUY0N1dHIwQjQ2Z1lBN2xFa3NrSlZ2UmFMMV9UYnNiNUFHc2c?oc=5",
+    "source": "Dailysports",
+    "title": "Sunderland vs Hull prediction and betting tips 02 January 2027"
+   },
+   {
+    "at": "2027-01-01T22:28Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXdwV1lDQXFrbUxqeGQtc2FqTTgxVnUxbUxXbWpmV0ozZTQzMnBxSzRxaHJQMkJVVThCd0xuWTIxel80aVJEOTZ6UE02eTV6MUQ2Sk00MW5IR3RIOE1RZ2Z5XzVHN2hHN0poaHU4SU5yc2tMV0wwUUpUU09ydENSVlB1eTBWVUhJcEdqQ2h6U3FWd2pTX1NlSXpJeVZWZWZHWlByOUFEd3VCVHJ1VjlaSGRUaUhsTVpYZ2x5al9NX1o?oc=5",
     "source": "FootballPredictions.com",
     "title": "Sunderland vs Hull City Prediction, Betting Tips, Odds & Lineups (2 Jan 2027)"
    },
    {
-    "at": "2027-01-01T19:16Z",
+    "at": "2027-01-01T19:14Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVTFDSUNoR3JveXBWRDBlYXBKZkF3eHFIUGhoSGVoRFhKLTBxa3FZNDZVUXozald6NDRjeTlhODlhOEdMNk9qbWxSY0RYOGhRY3RoU1UwbnFDR0QxX3o2VXNzYlNicllVN0ZJTFFDbFNJcmREVWktNF9GaUYzbjZubGlPVG81eVpDTDAyM25KaGE1allvb3JqR0JQMVRHZG5ibDZrSjNVcHRWTjhYaGpnODZ4bjFOWDhVTlNBZHl1UmwwdnpKWGV0WE1pMzUxYTA?oc=5",
     "source": "TheHardTackle.com",
@@ -9639,16 +9640,9 @@
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94U3EtWTBSTkpsMV8tcmhjOUVwQTFoUFJlcGtGN2JBa0EybW54dFlaMlJRSEc2eFlLX2lDWUhmdE5pNWk2clA1a2l2blZvQlVPNy1hZjhzNUxscW1ITEVmbGl3?oc=5",
     "source": "Compare.bet",
     "title": "Sunderland vs Hull City Betting Preview, Tips, Predictions & Odds"
-   },
-   {
-    "at": "2027-01-01T16:35Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mZU9MUm9SaU5CWWhpaTJWbHJCMnc1Zjloem5nQjNPdXJPSDVzRlhjelEyMlZIWWlDR3RXOU1RaDRPa0xLMWJmbTFZNGZDeGM?oc=5",
-    "source": "懂球帝",
-    "title": "Sunderland's Chris Rigg set to return vs Hull City after missing three Premier League games"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
    {
     "at": "2027-01-01T20:00Z",
@@ -9656,6 +9650,13 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVRzUFZmVW5VQVNYYkJfcWdiaUp3UzlPT0lFSElQeXExZzBFa0tuWWFkYk16M0Q3c0xUYjhMc0NlNTVrT2R3TXFTcGJuZFhPSHFLcmdYbU1IMTFoTXFRMWlyM0VYYVA0UW11aEpFdlA5QzloX19feU1ndW5seG91ODExYm1ab1p3a3pfQTEybzdacmxfaWc5aE9GcGtVZFQxSTdhbUtSSV80QQ?oc=5",
     "source": "Sunderland Echo",
     "title": "How 16 players that left Sunderland last summer are faring this season"
+   },
+   {
+    "at": "2027-01-01T19:00Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSERrNmJscHBNTFdRZ3ltOXM1b3RPR0E3X0pabllVd19PV1hyQUpJdG1SLTc4V3NBYWhQd0hzOE1ZZUkzdUVoRVZ0Um1XOGhxOWlrZVQ3LWlaQlVXTWJYQkVsd2lKdmUzNkxJcGZ4S0lmVTVXUlc1eVdwOGFzT194TzgyREF5TnhoTkxfa2sxVWl3VzBIcWFlMThITnV4aHZIZ0d5ckxES01RaG05aHg4cWxKc3hucVFrUHJZT2lGYlMxY0E?oc=5",
+    "source": "Sunderland Echo",
+    "title": "Sunderland transfers: Black Cats linked with loan move for highly-rated Ivory Coast forward"
    },
    {
     "at": "2027-01-01T17:24Z",
@@ -9677,65 +9678,21 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVRobjJjV3lnTDYxMjFjZWExemZsa1pYRzVfQXhwWGVJMmF6MG1SUmdtUDRwMzAtTTNiVnQtN1ROZWFiYTk5U2ZrYnN0bnhIendEUHFUaTk2dDJJYzhfNGw5bDc4SzVwenlka09ZR1dRbTRhV3BoSm1wb3Rlb0FmY09Lakp0b1VuaDk2NmN3WkIyNjV0SkJOczg4RQ?oc=5",
     "source": "Yahoo Sports",
     "title": "Manchester United predicted XI at Brighton: One suspension could undo Pochettino’s Sunderland tweak"
-   },
-   {
-    "at": "2027-01-01T16:35Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mZU9MUm9SaU5CWWhpaTJWbHJCMnc1Zjloem5nQjNPdXJPSDVzRlhjelEyMlZIWWlDR3RXOU1RaDRPa0xLMWJmbTFZNGZDeGM?oc=5",
-    "source": "懂球帝",
-    "title": "Sunderland's Chris Rigg set to return vs Hull City after missing three Premier League games"
    }
   ],
   "kickoff": "2027-01-02T15:00Z"
  },
  "E0|2027-01-03|Chelsea|Newcastle": {
   "ai": {
-   "at": "2027-01-01T21:46Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
-    "eksikler": [
-     {
-      "neden": "sakat",
-      "onem": "ilk11",
-      "oyuncu": "Tino Livramento"
-     },
-     {
-      "neden": "belirsiz",
-      "onem": "kilit",
-      "oyuncu": "Sven Botman"
-     },
-     {
-      "neden": "belirsiz",
-      "onem": "ilk11",
-      "oyuncu": "Dan Burn"
-     }
-    ],
-    "ozet": "Newcastle United'da Tino Livramento'nun forma giyemeyeceği belirtilirken, savunmanın önemli isimleri Sven Botman ve Dan Burn'ün durumları maç öncesi belirsizliğini koruyor. Konuk ekip Stamford Bridge deplasmanına eksiklerle çıkma tehlikesi yaşıyor."
+    "eksikler": [],
+    "ozet": "Newcastle United cephesinde bu maç öncesi resmi olarak bildirilen eksik veya sakat oyuncu yer almıyor."
    },
-   "hash": "e29cea54178a",
+   "hash": "8f992d07da07",
    "home": {
-    "eksikler": [
-     {
-      "neden": "belirsiz",
-      "onem": "kilit",
-      "oyuncu": "Reece James"
-     },
-     {
-      "neden": "belirsiz",
-      "onem": "ilk11",
-      "oyuncu": "Jorrel Hato"
-     },
-     {
-      "neden": "belirsiz",
-      "onem": "rotasyon",
-      "oyuncu": "Danny Welbeck"
-     },
-     {
-      "neden": "belirsiz",
-      "onem": "rotasyon",
-      "oyuncu": "Marco Palestra"
-     }
-    ],
-    "ozet": "Chelsea'de Reece James ve Jorrel Hato gibi isimlerin Newcastle maçı öncesi durumları belirsizliğini koruyor. Teknik direktör Xabi Alonso yönetimindeki ev sahibi ekipte sakatlık şüphesi bulunan oyuncuların maç saatindeki durumları netleşecek."
+    "eksikler": [],
+    "ozet": "Chelsea takımında maça çıkamayacak veya durumu belirsiz önemli bir oyuncu bulunmuyor."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
@@ -9746,6 +9703,13 @@
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZjZ6cjJwLXVHNTFSR2tvMmFGcXJ2RmJqdk5oc0o3OS1PdHpDUnFnSjlKRmVOV0FxSVhUb1RnUkNmUFFUa3p0emc1ekdzajlOdnNOZFc2ME5KOGVTdjByLV90YXB3WWktcC1kSXVmb3JmUWtyUTR6SjZpVjlIYXZxTVJDTVhuYS1EcHhzSEhNOTFvSS1ZWkttQWZZRjZUT0VGc2xPV0VGUEZnRjU3SklxOTZhQ25KS2NOVFU1bmtfc2dENUQ0LVdPZkEwVjZ0cWNTRkhwOGszbmxyZHBGY3ZpczMzdkJzY2daYWhyTHFZT1J2a3JYY3c?oc=5",
     "source": "Sports Mole",
     "title": "Newcastle predicted lineup vs. Chelsea: Sven Botman partners Malick Thiaw as Tino Livramento sits out"
+   },
+   {
+    "at": "2027-01-01T21:11Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSHR3alZxbEhRVk5qU2J3aUZQTmFZSXhGcmNJd2VlX0dfZ1FRV2Rkb3hyMDhQOHZjbndWZ1pOMGNPc1ZmclhKUDRQanY5TVBCT2J3SHZOWVZvaTdqN2o1TkQyOHBQOWROSW9mM2N1eVF2SWVXaWtZdmtLWTZUZWRoTlZhTHZ0SVpHQUxyemNWa1hvbUQ3S0lYQzIyeU5DcnE2QmtTOWpVeldRUVRaTUNZSXlMdnBTX29PYXMxZ3dlMC1zVHQ0aVlybmR6aFI2WHBtNWs0NWtRNEZmZnNpTXZLNFRFakp0NzlRZ1hyR0o1WmZQT1p3?oc=5",
+    "source": "Sports Mole",
+    "title": "Chelsea predicted lineup vs. Newcastle: Joao Pedro set to start as Estevao Willian's involvement hangs in the balance"
    },
    {
     "at": "2027-01-01T20:55Z",
@@ -9767,16 +9731,9 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1heG1famtadXo3WEhVMk9iVXFTVmVyNVF1VTZCZk92S25xcC1BNzlmb2FBcm0zd2s3UHhDM2FvTlpNeVYyU1VkN0tKRTFjUDFIb2pmN05vN2o5UEt2X1pFaUVMSTdEZEUyZVJUME1GSHFWcDJqSTdTaU9n?oc=5",
     "source": "The Sports Bank",
     "title": "Chelsea Team News vs Newcastle: Danny Welbeck, Marco Palestra, Reece James, Jorrel Hato"
-   },
-   {
-    "at": "2027-01-01T20:02Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXk4U21JM1hhOW1tU3F5T3E4OWZzcDBabGRrMVhSVXY2TUlHbmptYURIQkhGdldGRTMwYzFsSi1CM1pWOEhwTEtBWHYxTm96cXBrSnZWRnQ5YVV6UTA2LVdJaTdOcmZramlnOGdOYUotcThTc2RRc2ZpWGZvYnhyWmdjc3BHYjNwTjlXY2sxUzBTUzB4M19WVUNSb0dnXzFuX2twaTdIdld2Ynl3OElJTmphVE4yTC1EaHYtdkpGaEM1dHE2cGY4ZA?oc=5",
-    "source": "Sports Mole",
-    "title": "Preview: Chelsea vs. Newcastle United - prediction, team news, lineups"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
    {
     "at": "2027-01-01T20:02Z",
@@ -9793,13 +9750,6 @@
     "title": "Chelsea vs Newcastle predictions: 7-2 Bet Builder tip, team news and odds"
    },
    {
-    "at": "2027-01-01T17:16Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ25MU0JRbUNwWVh3OWJkYmJ6MFBTWlNKR2pLM2I0VDgwZ0J4ekVETU1WLXkyWWdKUFhQSnV1RUVuQ1N6S2FUMVNXakRFNEdsdXVVSmNoc1FzZ3lfZ0R3OC1raGtGc3BRRUd3dXNvTWdJbWR2eHZLR3U2UDZ5Ql93dlVzblV0dlhOWGs0bUpXUEx6X1F6VDViMEZkcVE3SDQ4TlJVWUdRVUdrOHgxSlI0N3NKTUFWZ1MtTE0zbEFGWjJzdlNfZ0MxUFg3M1NUdHU1NE5wdGJXd1dEZF9EeVZQNVJSZXRSUmFfLVkyTFZYLVJNTVZSRzFn?oc=5",
-    "source": "roundtable.io",
-    "title": "'Has The Mentality': Xabi Alonso Praises Chelsea Attacker For Willing To Play More Solid Whenever Asked"
-   },
-   {
     "at": "2027-01-01T16:00Z",
     "eksik": true,
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0g4czZJZVQ5dVdSdHFCWEZPbkxkT3hmTXVVMmtPSTE0Q09PUGhIVi1tYlFxMGFHZ003amxPYUZNRWt6bnNnSHZrcTVQRTd3Q2NZNWxBWjVtbjFoTzlpdmEzM3BzaXRBalQtb0xmTUlDX3JKN3BlTWw0SGRtcXE2N1VVbVRVcFJvbFZpUlNyVXc4eEhBS1YtdlZacHZlSUnSAaQBQVVfeXFMTThuSmpLbUxMNEdkdlhxenJ2dGt0N1FDOU51UHpKbFlDcko5N0Z5M1dwbGwwcXF0My1lZlZQZFZHdXg0c185V3ZBdzJfQkpmNlg2cjJCRWttUEhyUGE5TmwwbGd5dmlrUlBjZVJaR29DeDI0NzZkZDlwc3RBMEZWZHdRbWdTamppcG5zSjItZ0w0WGhyNUtTdGxQTEowTzZFbUxHbTA?oc=5",
@@ -9812,31 +9762,38 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlFLWWg0c1JWdVhVU01VUXh3OFVIelpIVjhhNGllOVFmRjlIQXJudFBDT01QYkJtaWdGN3p2YmYwOHpxaFVfcGFPWC1pdENwRGdKOXRVU3d5aDB6Rjlad0NnM1otLURaOV9WcTF6T0p5Z1lwMXBHXzFqSVNNVFRYWmN2MEFoUVBIQjFOdEljUE11djdFLWI4UGZRVQ?oc=5",
     "source": "Goal.com",
     "title": "Wesley Fofana's going nowhere! Chelsea exit ruled out as Xabi Alonso hails 'important' apology after unauthorised interview drama"
+   },
+   {
+    "at": "2027-01-01T14:48Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHJDY1AwMnpfSnhVeXotMUp2cXl3SlRUUlZYbVdQekJGeGVCS0FMaUVzcUlYWE1GUnFzWk5EMlV3SkRiVGtXTkhndFVLOHp6MlV0ellEa2RkdXdrYTZqZlVEV1NEZk8zMDFVWUhMa2E4dFR6N25pdVlZNXJndEFrakZMMA?oc=5",
+    "source": "London Evening Standard",
+    "title": "Xabi Alonso confirms FPL ban for Chelsea players after leaked team news"
    }
   ],
   "kickoff": "2027-01-03T14:00Z"
  },
  "E0|2027-01-03|Man City|Tottenham": {
   "ai": {
-   "at": "2027-01-01T19:13Z",
+   "at": "2027-01-01T23:26Z",
    "away": {
     "eksikler": [],
-    "ozet": "Tottenham cephesinde bu maç öncesinde resmi olarak açıklanan önemli bir eksik bulunmamaktadır."
+    "ozet": ""
    },
-   "hash": "3d9227595b08",
+   "hash": "158e3d3c0207",
    "home": {
     "eksikler": [],
-    "ozet": "Manchester City ile Tottenham arasında 3 Ocak 2027 tarihinde oynanacak Premier Lig maçı için henüz güncel sakat veya cezalı oyuncu listesi doğrulanmamıştır."
+    "ozet": "Manchester City - Tottenham maçı için güncel sakat, cezalı veya durumu belirsiz oyuncu bilgisi henüz güvenilir kaynaklarda yer almamaktadır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2027-01-01T19:51Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGdOSDVWN0dfY08wcTdUeUM0SkVzZi1Ib3hQT3hjNE5ZbXVIWEJuR0h1ZUFHd2J3bnpyNGpPQ1QtMXZDUjdGSEhJQXc5Wl8ySXMzcVY3dWtNTzhJSHYycWlnaGFlTElpMkhjZ1gwTXNBTHRjZFhPc0steC1uVzQ5X0V3U2N1QXFXMUFoQWFaeU9xSVpQWkRHdG4zWm5LWmZGOXJPOEYzT0lhMDBVQnRNd0VISkc3ZXQ3anY1eHZ4clBRNWN3b0xNcDBYc2RJb2loanFzeTZZVGdWdmFtNmFlbE5PMi1JZw?oc=5",
-    "source": "London Evening Standard",
-    "title": "Tottenham XI vs Man City: Confirmed team news and predicted lineup"
+    "at": "2027-01-01T20:41Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uaGFvWDU2dWs4LVVpSXBXcTJjNFRlTFpfbjB4b240Tml5cmZqQ3loeUM1S1FXcjZaVy1hLWxMRjF6aDdMX3NOUjRUUXRmYTFtalhnTFExRXJDNVNSTElRSzAzdVBjbUVGYmZVT2t6ZkFfaHd0WXU5czd2Zw?oc=5",
+    "source": "Sportsgambler",
+    "title": "Premier League Injuries & Suspensions"
    },
    {
     "at": "2027-01-01T19:02Z",
@@ -9853,10 +9810,10 @@
     "title": "Man City vs Tottenham predictions: 13-2 Bet Builder tip, team news and odds"
    },
    {
-    "at": "2027-01-01T16:35Z",
+    "at": "2027-01-01T16:34Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWDh4X2hMN0RUV1JpUGFaRHh4ZUlzR25Zbk1EMHlzaldmTTh2SEVJeVVyUV8wQ2d1ZzdnTjZRZzdtd296QjM4SVowTkZkZzZfZmdmWUUwVGhsUEtyTlNwSW9CTGgzSldXclRoc09PeTBmamFhLVZuMDRQY1pWXy1GdW1ZN29aWG1xX19sQmFNZUlDa2dXT1cxWTU2dzl6Y3U1ZF9qTEx4NHU5ZFh6bFFjZHpyUm9vY1ozYlRTdHluUHZlcDZyRmlFOExObw?oc=5",
-    "source": "playmakerstats.com",
+    "source": "Playmakerstats",
     "title": "PREVIEW | Manchester City vs Tottenham: team news, lineups, predictions (Premier League 03/01)"
    },
    {
@@ -9867,15 +9824,8 @@
     "title": "Seven players could miss Man City vs Tottenham as Roberto De Zerbi handed triple boost"
    }
   ],
-  "fetched_at": "2027-01-01T21:46Z",
+  "fetched_at": "2027-01-01T23:26Z",
   "home": [
-   {
-    "at": "2027-01-01T19:51Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGdOSDVWN0dfY08wcTdUeUM0SkVzZi1Ib3hQT3hjNE5ZbXVIWEJuR0h1ZUFHd2J3bnpyNGpPQ1QtMXZDUjdGSEhJQXc5Wl8ySXMzcVY3dWtNTzhJSHYycWlnaGFlTElpMkhjZ1gwTXNBTHRjZFhPc0steC1uVzQ5X0V3U2N1QXFXMUFoQWFaeU9xSVpQWkRHdG4zWm5LWmZGOXJPOEYzT0lhMDBVQnRNd0VISkc3ZXQ3anY1eHZ4clBRNWN3b0xNcDBYc2RJb2loanFzeTZZVGdWdmFtNmFlbE5PMi1JZw?oc=5",
-    "source": "London Evening Standard",
-    "title": "Tottenham XI vs Man City: Confirmed team news and predicted lineup"
-   },
    {
     "at": "2027-01-01T19:02Z",
     "eksik": false,
@@ -9891,18 +9841,25 @@
     "title": "Premier League team news: predicted lineups for the weekend action"
    },
    {
-    "at": "2027-01-01T16:35Z",
+    "at": "2027-01-01T16:34Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWDh4X2hMN0RUV1JpUGFaRHh4ZUlzR25Zbk1EMHlzaldmTTh2SEVJeVVyUV8wQ2d1ZzdnTjZRZzdtd296QjM4SVowTkZkZzZfZmdmWUUwVGhsUEtyTlNwSW9CTGgzSldXclRoc09PeTBmamFhLVZuMDRQY1pWXy1GdW1ZN29aWG1xX19sQmFNZUlDa2dXT1cxWTU2dzl6Y3U1ZF9qTEx4NHU5ZFh6bFFjZHpyUm9vY1ozYlRTdHluUHZlcDZyRmlFOExObw?oc=5",
-    "source": "playmakerstats.com",
+    "source": "Playmakerstats",
     "title": "PREVIEW | Manchester City vs Tottenham: team news, lineups, predictions (Premier League 03/01)"
    },
    {
-    "at": "2027-01-01T15:59Z",
+    "at": "2027-01-01T16:06Z",
     "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OWGJSeThGOHltb094ZGU5ZURodkN5WkVzU3hVYUtsc0xya3hNTWJZT3lHdlVaOWJqM1pRLUhaSWZhendDMWxvUHYtNmY1Q0xRSHRfdFczUDVzTmZDOWszM1RUaGpWV0NzVjVTdjNDV3RwVml4R3NZZHEzTkRoelU?oc=5",
-    "source": "AOL.co.uk",
-    "title": "Seven players could miss Man City vs Tottenham as Roberto De Zerbi handed triple boos"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmVoWmRLaDRvX285T1hCcEo2c2tUdXA4MVBnWUo2U0N3VGdTMXpwSnd3U3VXeFZoRDlLeXNvUWxGMDhtLUlvSThVT1lnWlczNlNKeEtpU2tJX0psSmJMdHVKckFKd2ZpTUdmVl9VS3A1QWV1MWEzU2U0MVVTSGducXpVT0FldWVYWDU1OTN6aTRFQjlxRXfSAZsBQVVfeXFMTkhMT285Y2dvazF3VWZRRlYyaFpQdXVZNGxhenNtb0Yzamk3elctZVNQSElBdjVicnhXbUFGcmlJZ2hmTnN4b0ktX3QwMkxRVUh3dzVtejJqemg5MUFjMmdhY0c3NFFEaVJobEotUVRmNXdPS3VWMDRwSmE2VFlpTTdVSDNWTUZ2ZzY2d25UMnpiTTFoNXVNTUJsWkE?oc=5",
+    "source": "Football London",
+    "title": "Seven players could miss Man City vs Tottenham as Roberto De Zerbi handed triple boost"
+   },
+   {
+    "at": "2027-01-01T15:30Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUNPdmotSDY0bHctaWRZckpiaGVSMnRLWWR1RVFpOU9peUNsLXFJbmVaRWtjVkkwM0xuMmJGQm5rXzBVRFRGa01TcXNtVUhqazBodGxIcUhoVGlNS3ZJYzhYcDBZcmhTWlNySGdvRnpGLWRLUUl6WlN0cEVkaUYyWHprQXAtUFpIZ3BNaXRDRXJYOXh5cnNV?oc=5",
+    "source": "Yahoo Sports",
+    "title": "PREVIEW | Manchester City vs Tottenham: team news, lineups, predictions (Premier League 03/01)"
    }
   ],
   "kickoff": "2027-01-03T16:30Z"
