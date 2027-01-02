@@ -9690,19 +9690,33 @@
  },
  "E0|2027-01-03|Chelsea|Newcastle": {
   "ai": {
-   "at": "2027-01-02T16:44Z",
+   "at": "2027-01-02T17:40Z",
    "away": {
     "eksikler": [],
-    "ozet": "Newcastle United'ın Chelsea maçı öncesinde güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Bugünkü tarih itibarıyla Newcastle United'ın Chelsea maçı öncesi eksik oyuncularına dair son güncel raporlar henüz yansımamıştır."
    },
-   "hash": "56ebe582b911",
+   "hash": "e07a9d3c079d",
    "home": {
     "eksikler": [],
-    "ozet": "Chelsea'nin Newcastle maçı öncesinde güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Bugünkü tarih itibarıyla Chelsea'nin Newcastle maçı öncesi güncel sakat veya cezalı oyuncu durumu güvenilir kaynaklarda henüz netlik kazanmamıştır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
+   {
+    "at": "2027-01-02T17:12Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXlCd0UtLXZfSU9XRjZpMFd2c29BREQ1MFlWTnRvek5ZT0tJSy05dXF2czJqRXRRUXpVNngwb0RWWWJmRk1FNnU2VEcwUndWTlNSRG9pNmZvQTliVjU5UEp1NFdSemotcVBKcUhPZ0FGNWgxR1ROaEsyek0wZTY5c0tsQTJTVEptSEtlQnJCbmxNT3BMbF9rUi1vdUhsNmxnN19TNDRld3dDd0VSUVU1UU1TTmNsMThTZm1teWJ5TkFpdw?oc=5",
+    "source": "Mozzart Sport Kenya",
+    "title": "BETTING GUIDE: Chelsea vs Newcastle, match preview, team news and prediction"
+   },
+   {
+    "at": "2027-01-02T16:42Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2o0THVWRDhQd2J5aEFyNFRjdXlMTVFzaDZwWXd0eDhqam85UGt5NWJ3YllWamgyVXJRTmNiZkNoSFIyR1Q0Yzg3c2ZydEZrbE5qVWpZdGVSdmw4d2MzUGVMdTQ3TnhSTDh0MlVnY21oYzNRSEoyc3NkbjIzVzFNdGVjdGlucFk2TVJ3VUg0NjlWMS1jZkdUalFJVk9TMlp4TU1Qd2ZXeWdLYzhPZnZNaA?oc=5",
+    "source": "news.bet365.com",
+    "title": "Chelsea v Newcastle United Predictions, Team News & H2H Record"
+   },
    {
     "at": "2027-01-02T16:30Z",
     "eksik": true,
@@ -9711,127 +9725,96 @@
     "title": "‘A big loss’ - Matthias Jaissle honest as NUFC star ruled out v Chelsea & Man Utd"
    },
    {
+    "at": "2027-01-02T16:00Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaktUM2xVOFROVnRjTzlUZEJ1SkRBTTZ1cjNmaWxJWFNHbkhINW9XVEpQZlk5U0pxcGU5UjFPNTN5UDNfUkZHbUxHRDI3LUhvNEhTZ3dyZ3FqQ1lDVzZFYS1yZlZ2cENsU1pyamlZVWVOcFBwRVNWQjhQNVdpbGdRUXFQQlBKRHVfVEVwMV80aDlHdUdiN2NlR214UVJYby1SWXlCbmF3?oc=5",
+    "source": "Shields Gazette",
+    "title": "Newcastle United make bold striker decision just 48 hours into January transfer window"
+   },
+   {
     "at": "2027-01-02T14:33Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUzdILW10OU1xclpaU3FGVmlQdVJiUk1YaGRpUloxR21DSjNnQS1MemR5WkV6OU1kOWNYbHZHV0tmU0FfTjREU1h2MXAzMEp3RmZra2d0SGppNlNOOWUtVzExX3ZfREhtZHRuQ3A4XzhReVNyMmZHMnFGZDNhVnVzWkxEVEZtWXh3dEFYdUY2MExsQzhVVllmdE9KWDFRUEV1dWJOV21kLXplSjkzR1F2U0xR?oc=5",
     "source": "Goal.com",
     "title": "Chelsea vs Newcastle United: Where to Watch, Kick-off Time, Team News and Live Stream"
-   },
-   {
-    "at": "2027-01-02T14:00Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMEdPQVB3bXhqQTBkdEhHdmptOEdnOU5IaFJsUlhiRkQxQXFrMGJ2LTV0c2VmWHFpYkVTbElCUmFoQjBRRUtGcVRkS2MwOUFIbzBzWUhXVnNnTHdtbWZBLW4wRXptTWk0c2FJcXpXZDRCVHpUVWtwR3EzX0hmOHZ0bUVNTU1DTzR2dDRGUVNTcDE1MU10TzVvQ2ZiN1hzTXgyWUVNdmVKWTRNNEZGNTFvTnNqVk1JZHp5QnU3djE1WTBuVVViNkJ2cXFNQlAxVnI0NDJv?oc=5",
-    "source": "Sports Mole",
-    "title": "Team News: Chelsea vs. Newcastle United injury, suspension list, predicted XIs"
-   },
-   {
-    "at": "2027-01-02T14:00Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGxRVzhFclJMbVZLNlBnS0E4ZE91VF9IRThhcmlsOGhqbXpsQTRVcHpCeGU1b3lMQ1gtTVNEQWsydkxCWi1yN1lTd1NrWUlRdUgwWmYzamxGdk1rTnk3ekxmNEg1RWdNZlo1RXBnQ2JvbGx5TWpyRXdsVG1LNllFdC1rY0RpRjNWWXl4bEItbFFFYXA3WkVteTltY3FJbVhDYXl4RjN0WXNvSzgyOEM5YURnT3NWZw?oc=5",
-    "source": "Shields Gazette",
-    "title": "FPL managers sweat after Joao Pedro injury update before Chelsea vs Newcastle United"
-   },
-   {
-    "at": "2027-01-02T13:30Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHRFVl9naWt1WXhqaWJEdkRURU5rY29GTXJ5aTRZaHd0VEtUdlVaeGlQa0FZMEEwc2Vqc1FweE9uVnhvSHVOQ1NhVk1IcjFEd3owMVRTcjEzcjMydGlrZ05qc1J6TWRPRkNNazlHNEVRN0xsY1EzRXhBYlk2dEJsWDBhUTMtOWJDS0xUT3YxRQ?oc=5",
-    "source": "Six Sports",
-    "title": "Chelsea vs Newcastle United: Predicted lineups, team news, injuries"
    }
   ],
-  "fetched_at": "2027-01-02T16:44Z",
+  "fetched_at": "2027-01-02T17:40Z",
   "home": [
+   {
+    "at": "2027-01-02T17:13Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNzhKMjA1bFppOTFmZVhUTWRmQmtRMzlBM19PbGVoTkNYOGJLR0VUbllPZ1UtcnE1ZVB5ZFRtNDhQa0drem5ESGxxaFYwYks1eDVZdUhmSnRtTHNPcGRDeVFpVm9LbUJqaUdJNUlwWG1nX1V4ci1nQ2tlcG5KdGN1d0owYmhJeVdxMGR3SHhiUC1laElDVS1hX3JONl9PX1dDdG5GbkJWNjI4aGRnbldRUWJ3TWxtRGtvb185UXE3Z0M0STlsMlM1aWtsNWc5Zw?oc=5",
+    "source": "Mozzart Sport Kenya",
+    "title": "News Comments BETTING GUIDE: Chelsea vs Newcastle, match preview, team news and prediction"
+   },
+   {
+    "at": "2027-01-02T17:12Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXlCd0UtLXZfSU9XRjZpMFd2c29BREQ1MFlWTnRvek5ZT0tJSy05dXF2czJqRXRRUXpVNngwb0RWWWJmRk1FNnU2VEcwUndWTlNSRG9pNmZvQTliVjU5UEp1NFdSemotcVBKcUhPZ0FGNWgxR1ROaEsyek0wZTY5c0tsQTJTVEptSEtlQnJCbmxNT3BMbF9rUi1vdUhsNmxnN19TNDRld3dDd0VSUVU1UU1TTmNsMThTZm1teWJ5TkFpdw?oc=5",
+    "source": "Mozzart Sport Kenya",
+    "title": "BETTING GUIDE: Chelsea vs Newcastle, match preview, team news and prediction"
+   },
+   {
+    "at": "2027-01-02T17:07Z",
+    "eksik": true,
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFpBQTlESkdtak1HaC1mLVIySEtsQ2N4VUVZWWFXMVdiQ3N6MHBfVE1ra05FZW9GTlpSdnI4WEdJZnBxbTFzVWVZWlgzNFhWdVlxS1IzdmVUM3NDbGktRnpuS2JGbHNIRWNTN0gxQXJ3OTZZeEdCSTNuX0hlUVY3NzJxQWoyc2pGZUZtYi1OZjhqSm92WG01Qjd6Nk9kd3dOVnhGU2gxVXh1NHlvN2traElvSWdqV2tBZ0hqV0VMZzI3UkZkektDUURnTjBjbE1pWjFqeEJNUXJxS0RncmllUjc0ejdERHda?oc=5",
+    "source": "London Evening Standard",
+    "title": "Chelsea XI vs Newcastle: Confirmed team news, predicted lineup and injury latest for Premier League"
+   },
+   {
+    "at": "2027-01-02T16:42Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2o0THVWRDhQd2J5aEFyNFRjdXlMTVFzaDZwWXd0eDhqam85UGt5NWJ3YllWamgyVXJRTmNiZkNoSFIyR1Q0Yzg3c2ZydEZrbE5qVWpZdGVSdmw4d2MzUGVMdTQ3TnhSTDh0MlVnY21oYzNRSEoyc3NkbjIzVzFNdGVjdGlucFk2TVJ3VUg0NjlWMS1jZkdUalFJVk9TMlp4TU1Qd2ZXeWdLYzhPZnZNaA?oc=5",
+    "source": "news.bet365.com",
+    "title": "Chelsea v Newcastle United Predictions, Team News & H2H Record"
+   },
    {
     "at": "2027-01-02T14:00Z",
     "eksik": true,
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMEdPQVB3bXhqQTBkdEhHdmptOEdnOU5IaFJsUlhiRkQxQXFrMGJ2LTV0c2VmWHFpYkVTbElCUmFoQjBRRUtGcVRkS2MwOUFIbzBzWUhXVnNnTHdtbWZBLW4wRXptTWk0c2FJcXpXZDRCVHpUVWtwR3EzX0hmOHZ0bUVNTU1DTzR2dDRGUVNTcDE1MU10TzVvQ2ZiN1hzTXgyWUVNdmVKWTRNNEZGNTFvTnNqVk1JZHp5QnU3djE1WTBuVVViNkJ2cXFNQlAxVnI0NDJv?oc=5",
     "source": "Sports Mole",
     "title": "Team News: Chelsea vs. Newcastle United injury, suspension list, predicted XIs"
-   },
-   {
-    "at": "2027-01-02T14:00Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGxRVzhFclJMbVZLNlBnS0E4ZE91VF9IRThhcmlsOGhqbXpsQTRVcHpCeGU1b3lMQ1gtTVNEQWsydkxCWi1yN1lTd1NrWUlRdUgwWmYzamxGdk1rTnk3ekxmNEg1RWdNZlo1RXBnQ2JvbGx5TWpyRXdsVG1LNllFdC1rY0RpRjNWWXl4bEItbFFFYXA3WkVteTltY3FJbVhDYXl4RjN0WXNvSzgyOEM5YURnT3NWZw?oc=5",
-    "source": "Shields Gazette",
-    "title": "FPL managers sweat after Joao Pedro injury update before Chelsea vs Newcastle United"
-   },
-   {
-    "at": "2027-01-02T14:00Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb2djdDlzbkdoVy0wcFRaSEoyQnpqYkxZYk1UdUJNRFNSNFVfWk92SXlsTnhSQlYzQmZlX3A2d1BlWjdlS0JxYVNmYUpTbWpEbU5Oa1FqTEpITlpBcldWLUdqQmxzWWkxVlNtTXppaXVrUUZBN19qdm9uQTEzMk5tdUZWUi1XYWtyaHdGbjI2dXdpdHp6MDdMcFFkTTBEY0JxS0JJVUxPLU1tYlVxTURHdi1vU1lidHNaMU9DMnpQcERsWHlEek5UeDdhLTRpMlRiQ0ZueFBGRU5HM1pMWWJ1NEtR?oc=5",
-    "source": "Racing Post",
-    "title": "Chelsea vs Newcastle predictions: 7-2 Bet Builder tip, team news and odds"
-   },
-   {
-    "at": "2027-01-02T13:01Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOHVRZEpBbTUtbTdnMHU4a3BzajdEOG1oWUo3cDRJb0o4YnFad0VtVVkwdWkwTWVNMkgzSjVJc242X2RzX2tEQm1nMzBtRmx2RjBxWlN0a1NTUDVjRzlFbm56VFRUQTdmSVkwWHRyMHR6WkU5X2pya2o2S2RuMEZtY05sX3JaR1dNUk5lVTF6d2tuUDZHanh2S0tDRl95dklqZ2VWeENIeFpZQQ?oc=5",
-    "source": "The Sun",
-    "title": "Leeds vs Chelsea FREE: Live stream, TV channel, kick-off time and team news"
-   },
-   {
-    "at": "2027-01-02T12:49Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUlILTlBWDhqUTRjaHZhVy1JLXJyZHVCYzR1SkNYMXdwZ3VqYjlHTlh3OFJ3UTVWZTNueTJwR05DcnV2VFBWT1k5ZXFZdS16SXJ1TnVsbXUxaW5MQ1BlYlQzaG53ZDd3RGlCSkNXUmdSQjV3cmtLSHFKejhMS3U1bDF5OWJ2VTlrVVFlYV9DU09veWtOTXRCNE8yZGlDSmRHQ3FxcHAyMU5FRTBWd3c?oc=5",
-    "source": "3 Added Minutes",
-    "title": "Chelsea predicted line-up vs Newcastle United: big double change made as £60m star returns"
    }
   ],
   "kickoff": "2027-01-03T14:00Z"
  },
  "E0|2027-01-03|Man City|Tottenham": {
   "ai": {
-   "at": "2027-01-02T16:44Z",
+   "at": "2027-01-02T17:40Z",
    "away": {
     "eksikler": [],
-    "ozet": "Tottenham Hotspur'un bu karşılaşma öncesi güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Maç tarihine henüz 1 gün olduğu ve güncel canlı arama verilerine ulaşılamadığı için Tottenham'ın sakat veya cezalı oyuncu bilgisi doğrulanamamıştır."
    },
-   "hash": "059e9996533f",
+   "hash": "1901ef084948",
    "home": {
     "eksikler": [],
-    "ozet": "Manchester City'nin bu karşılaşma öncesi güncel sakat veya cezalı oyuncu bilgisi bulunmamaktadır."
+    "ozet": "Maç tarihine henüz 1 gün olduğu ve güncel canlı arama verilerine ulaşılamadığı için Manchester City'nin sakat veya cezalı oyuncu bilgisi doğrulanamamıştır."
    },
    "model": "gemini-3.5-flash-lite (aramasız)"
   },
   "away": [
    {
-    "at": "2027-01-02T16:30Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUM5LUg3WWN1YXlOTnlIbzlSZTM1OXJ3TFJ4OUVCNE9Hdm1wTjVfd1ByUkFwc3pUbWdodHdMMUZxUmxiVFlINXpMUE5TNk42Z2Q1QktsZDRiUmdTN1JPUnBpR0hCUGFrTy1QREdKZVk2QTNUenVXanVIcVA0c2JmTGs4SWRTY09vMFM4cS1XSFhsRlhMLXdKZUxxQXZBX0E0eHRpX2ZZV2pHTDJBYXktUXBZZFZ3UHdBQ0JYcnIzeXB5WFJta3dfWU9MU2taNTVz?oc=5",
-    "source": "Sports Mole",
-    "title": "Team News: Man City vs. Tottenham injury, suspension list, predicted XIs"
+    "at": "2027-01-02T17:21Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sclFaVlVWV05vRjV2RmNSZVpfQUgtbi16VmsyWVFBcU1odWNHaVgxY1J1VnZObloyTGNTLVhtODlxb0RTcWwyWDRiZWxiNWpJT1JTdnJIWmlRM0tBLXpINWFidFhwM1NZc0xralZtZzlIUFE?oc=5",
+    "source": "Compare.bet",
+    "title": "Manchester City vs Tottenham Hotspur Betting Preview, Tips, Predictions & Odds"
    },
    {
-    "at": "2027-01-02T15:45Z",
+    "at": "2027-01-02T17:13Z",
     "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDBCS0l6WGV1NnVOam8zMTRTOTFQcm1HMUgyV3FqXzExajR3aDdJUFMxZFJOT25ZY1lNQ3pRQ3E2Q2FKYXR6ZTNXejdmVnpTbU03WjU2b0FCbnpONVYzblpMVklFVGkyc0ctZDJsbTFrOGhlMktYWDMwQ3hRTzNSUnNucVhlQm5yVW1fV3M0dXJqQV80QVFJOEYyVWFmZFNXa0h1aVhQUFFDR0kx0gGyAUFVX3lxTE00WUtydmh3NHNuSVJuYUZEdDIwaGdTU3k4QkVXSklJWWkzaU1kOC1BMnZhbmt1cEZ1Q3lBUVlmazNiNGNVdjBhZkdObEpNbmpGc0JXR25JYTE4dU5FVW5ERU9sMnZnYjF3WEhaVTZQcGFYVm1xdVZxLTJOZkFLTjNkLVRPeTM1b3N0UG1kRGk2d2JVa2JUOUd5UElyaVNRQjBQV3d6NzA4VXphQXBxbkpNLXc?oc=5",
-    "source": "Al Jazeera",
-    "title": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups"
-   },
-   {
-    "at": "2027-01-02T14:47Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2QtRjkwU2pVOGp4LWpzWF9IUkpqejRzS3h1d0MtUjhtdk0tQ2JYblVZbFQwRTJBQTVEci02Njg3elZ4a3Nnd3JhcUJDcDdCX2Y4VkV4WmFobUJLUVNjN20yTTZZYjU4RlNQeng5TEZoaTNKOGx2NWFUd003a05RVEJIcFJPVk5BLWdvNkVpZmp1aWd1RHh3SXN4MHdwSk42N250dkl2bko1aDNhMV9GWG9mSDBWaDRVUGNGb0xFakdtN0ZhX0dvYmhBOHlsOXpsLTZwRlBOTkh1SmNmWUk2bXAwbXJtdw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOODE4V3NMQklUU2VRa1hNOF9RVzBZM2lxLXBzdEJRZV9lQnRKVllMX285VDJvNUVNUXRZcDhKeldWU1oyRzBsYXU0eG5ZSldLa1JMM21VTElzaVl6MjhtbWFiNkRDclRUM1JTZU1OaWhLcGJKU19kRE9DTXdhNXNPWmNQNkxZV05UMG5wbFhCSWk1Qjd1VnNIdkVtYUZBQUxIU2s4MnA4UHM4UkpZbzNIalJxal90QmFDNUNYR01KaUs2WVhTcUUyU0I4VVNlc2NqeUZ3bkZXSWVVXzhpV2EtNE9UT3JCQQ?oc=5",
     "source": "London Evening Standard",
-    "title": "Tottenham XI vs Man City: Confirmed team news and predicted lineup"
+    "title": "Man City XI vs Tottenham: Confirmed team news and predicted lineup"
    },
    {
-    "at": "2027-01-02T14:26Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWFCMWNMdFQyZjFNbEhKR2V2cVhOZVdJcERyWDE2dGk4eW9IQ2g2aV96U3JRdEtPbkZtNE9sX09WUTVENGRIclpfNkZzdDJzZC1WZ3hRY1FBUW1McU01XzQ1R0NUZmlRYmtnRXZYcUl1MHB2ZWU4NE92SVJLV2xXWEhPdEh3eXhHSDJ5Y0hZejBmLUxnMEdMTno5TWhuQW8?oc=5",
-    "source": "Football London",
-    "title": "Roberto De Zerbi confirms double injury boost in seven-player Tottenham update for Man City"
+    "at": "2027-01-02T16:53Z",
+    "eksik": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10UnJUZjMwYTcxY0NXR1F3b2dZaVdEblBNTS1QaVBqcmF4VmtBeUVtRE5tNUxmMkZybnp6RGh0Rk1YZWEwVGdwZS05SDctWk9WdEtfcDJMQnNfYjZuSi02U2dfc0o3am4t?oc=5",
+    "source": "Dave.Sport",
+    "title": "How To Watch Fulham vs Tottenham"
    },
-   {
-    "at": "2027-01-02T14:25Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVkVINGVWdnZnNTdCcUIwdG14TW9pVmpETlZjTGNpUWRhOTgta1FtMDBrTEJELWZvdzR6NkFjR1VRd0NlcHpmWS13QkR4Y1hOWWtYaU43WmU4Ql9ZRktGbWw2NTNTSmpIb0FsVV9kODJaeEJMa3FuanNiTHRjUmxOeHk1N28tX1V3dXRnWjUyR202Rm5YMVlxR2lnX2VfVGpYTGFfaVZTMkpjRjlVUHpVMERHTVJXNTVwU0ZsSHN1eWQtYllyS2RiMjBVb3M5aGh0?oc=5",
-    "source": "Sports Mole",
-    "title": "Roberto De Zerbi triggers Sandro Tonali doubt in Spurs fitness update for Man City"
-   }
-  ],
-  "fetched_at": "2027-01-02T16:44Z",
-  "home": [
    {
     "at": "2027-01-02T16:30Z",
     "eksik": true,
@@ -9840,34 +9823,15 @@
     "title": "Team News: Man City vs. Tottenham injury, suspension list, predicted XIs"
    },
    {
-    "at": "2027-01-02T16:30Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmVXTkVoUnU2Y2l5TUtkYi12ZmV1bnFnSFFoS1JIMUpSOE83dzRDa0pxSnlaWl9oMFdlOTg4ZjdINEZLTWM1U24tajZSRkttWlpwQ2RabGduT1FoMmpkTDFncTNSbGowY3h0bjdleHRyY0NnRThPVFRzQzQ2UFVIVjI3SmpiempieHhDdVpmaWhIeGZtWGhV?oc=5",
-    "source": "Six Sports",
-    "title": "Manchester City vs Tottenham Hotspur: Preview, prediction, where to watch"
-   },
-   {
-    "at": "2027-01-02T15:45Z",
+    "at": "2027-01-02T15:48Z",
     "eksik": false,
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDBCS0l6WGV1NnVOam8zMTRTOTFQcm1HMUgyV3FqXzExajR3aDdJUFMxZFJOT25ZY1lNQ3pRQ3E2Q2FKYXR6ZTNXejdmVnpTbU03WjU2b0FCbnpONVYzblpMVklFVGkyc0ctZDJsbTFrOGhlMktYWDMwQ3hRTzNSUnNucVhlQm5yVW1fV3M0dXJqQV80QVFJOEYyVWFmZFNXa0h1aVhQUFFDR0kx0gGyAUFVX3lxTE00WUtydmh3NHNuSVJuYUZEdDIwaGdTU3k4QkVXSklJWWkzaU1kOC1BMnZhbmt1cEZ1Q3lBUVlmazNiNGNVdjBhZkdObEpNbmpGc0JXR25JYTE4dU5FVW5ERU9sMnZnYjF3WEhaVTZQcGFYVm1xdVZxLTJOZkFLTjNkLVRPeTM1b3N0UG1kRGk2d2JVa2JUOUd5UElyaVNRQjBQV3d6NzA4VXphQXBxbkpNLXc?oc=5",
     "source": "Al Jazeera",
     "title": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups"
-   },
-   {
-    "at": "2027-01-02T14:47Z",
-    "eksik": false,
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2QtRjkwU2pVOGp4LWpzWF9IUkpqejRzS3h1d0MtUjhtdk0tQ2JYblVZbFQwRTJBQTVEci02Njg3elZ4a3Nnd3JhcUJDcDdCX2Y4VkV4WmFobUJLUVNjN20yTTZZYjU4RlNQeng5TEZoaTNKOGx2NWFUd003a05RVEJIcFJPVk5BLWdvNkVpZmp1aWd1RHh3SXN4MHdwSk42N250dkl2bko1aDNhMV9GWG9mSDBWaDRVUGNGb0xFakdtN0ZhX0dvYmhBOHlsOXpsLTZwRlBOTkh1SmNmWUk2bXAwbXJtdw?oc=5",
-    "source": "London Evening Standard",
-    "title": "Tottenham XI vs Man City: Confirmed team news and predicted lineup"
-   },
-   {
-    "at": "2027-01-02T14:25Z",
-    "eksik": true,
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVkVINGVWdnZnNTdCcUIwdG14TW9pVmpETlZjTGNpUWRhOTgta1FtMDBrTEJELWZvdzR6NkFjR1VRd0NlcHpmWS13QkR4Y1hOWWtYaU43WmU4Ql9ZRktGbWw2NTNTSmpIb0FsVV9kODJaeEJMa3FuanNiTHRjUmxOeHk1N28tX1V3dXRnWjUyR202Rm5YMVlxR2lnX2VfVGpYTGFfaVZTMkpjRjlVUHpVMERHTVJXNTVwU0ZsSHN1eWQtYllyS2RiMjBVb3M5aGh0?oc=5",
-    "source": "Sports Mole",
-    "title": "Roberto De Zerbi triggers Sandro Tonali doubt in Spurs fitness update for Man City"
    }
   ],
+  "fetched_at": "2027-01-02T17:40Z",
+  "home": [],
   "kickoff": "2027-01-03T16:30Z"
  },
  "T1|2026-10-26|Besiktas|Buyuksehyr": {
